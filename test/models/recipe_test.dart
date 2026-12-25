@@ -145,10 +145,10 @@ void main() {
     });
 
     test('catalogue has the expected complete coverage across all six sections', () {
-      expect(starterRecipes.length, greaterThanOrEqualTo(125));
+      expect(starterRecipes.length, greaterThanOrEqualTo(145));
       const categories = ['iraqi', 'eastern', 'western', 'desserts', 'appetizers', 'pastries'];
       for (final category in categories) {
-        expect(starterRecipes.where((recipe) => recipe.categoryId == category).length, greaterThanOrEqualTo(category == 'iraqi' ? 55 : 5),
+        expect(starterRecipes.where((recipe) => recipe.categoryId == category).length, greaterThanOrEqualTo(category == 'iraqi' ? 100 : 9),
             reason: 'The $category section must contain recipes');
       }
     });
