@@ -89,6 +89,15 @@ void main() {
       expect(ids.toSet().length, ids.length, reason: 'Recipe IDs must be unique');
     });
 
+    test('every Iraqi recipe has an editorial meal-type classification', () {
+      final iraqiRecipes = starterRecipes.where((recipe) => recipe.categoryId == 'iraqi');
+      expect(iraqiRecipes, isNotEmpty);
+      for (final recipe in iraqiRecipes) {
+        expect(recipe.mealType, isNotNull, reason: recipe.id);
+        expect(recipe.mealType!.trim(), isNotEmpty, reason: recipe.id);
+      }
+    });
+
     test('every recipe uses a supported category and valid durations', () {
       const categories = {
         'iraqi',
