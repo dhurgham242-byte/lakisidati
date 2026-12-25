@@ -82,5 +82,28 @@ void main() {
         expect(recipe.servings, greaterThan(0), reason: recipe.id);
       }
     });
+
+    test('recipe IDs are unique and non-empty', () {
+      final ids = starterRecipes.map((recipe) => recipe.id).toList();
+      expect(ids, everyElement(isNotEmpty));
+      expect(ids.toSet().length, ids.length, reason: 'Recipe IDs must be unique');
+    });
+
+    test('every recipe uses a supported category and valid durations', () {
+      const categories = {
+        'iraqi',
+        'eastern',
+        'western',
+        'desserts',
+        'appetizers',
+        'pastries',
+      };
+      for (final recipe in starterRecipes) {
+        expect(categories, contains(recipe.categoryId), reason: recipe.id);
+        expect(recipe.preparationMinutes, greaterThanOrEqualTo(0), reason: recipe.id);
+        expect(recipe.cookingMinutes, greaterThanOrEqualTo(0), reason: recipe.id);
+        expect(recipe.servings, greaterThan(0), reason: recipe.id);
+      }
+    });
   });
 }
