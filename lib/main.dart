@@ -252,10 +252,9 @@ class _HomeScreenState extends State<HomeScreen> {
     final categories = <_Category>[
       _Category('iraqi', strings.iraqi, Icons.rice_bowl_outlined),
       _Category('eastern', strings.eastern, Icons.restaurant_menu),
-      _Category('western', strings.western, Icons.dinner_dining),
       _Category('desserts', strings.desserts, Icons.cake_outlined),
-      _Category('appetizers', strings.appetizers, Icons.tapas_outlined),
       _Category('pastries', strings.pastries, Icons.bakery_dining_outlined),
+      _Category('appetizers', strings.appetizers, Icons.tapas_outlined),
     ];
     final recipes = _filteredRecipes();
     return ListView(
