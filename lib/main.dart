@@ -476,10 +476,14 @@ class _RecipeTile extends StatelessWidget {
       child: ListTile(
         onTap: onTap,
         contentPadding: const EdgeInsets.symmetric(horizontal: 15, vertical: 7),
-        leading: Container(
-          width: 52, height: 52,
-          decoration: BoxDecoration(color: _cream, borderRadius: BorderRadius.circular(13)),
-          child: const Icon(Icons.restaurant, color: _rose, size: 27),
+        leading: ClipRRect(
+          borderRadius: BorderRadius.circular(13),
+          child: _RecipeArtwork(
+            imageUrl: recipe.imageUrl,
+            width: 52,
+            height: 52,
+            iconSize: 27,
+          ),
         ),
         title: Text(data.name, style: const TextStyle(color: _forest, fontWeight: FontWeight.bold)),
         subtitle: Text(data.description, maxLines: 2, overflow: TextOverflow.ellipsis),
@@ -527,13 +531,14 @@ class _RecipeDetailsPageState extends State<RecipeDetailsPage> {
         ],
       ),
       body: ListView(padding: const EdgeInsets.all(18), children: [
-        Container(
-          height: 150,
-          decoration: BoxDecoration(
-            gradient: const LinearGradient(colors: [_forest, Color(0xFF668477)]),
-            borderRadius: BorderRadius.circular(22),
+        ClipRRect(
+          borderRadius: BorderRadius.circular(22),
+          child: _RecipeArtwork(
+            imageUrl: recipe.imageUrl,
+            width: double.infinity,
+            height: 190,
+            iconSize: 62,
           ),
-          child: const Icon(Icons.restaurant_menu, color: _gold, size: 62),
         ),
         const SizedBox(height: 16),
         Text(data.name, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold, color: _forest)),
@@ -555,6 +560,52 @@ class _RecipeDetailsPageState extends State<RecipeDetailsPage> {
         Center(child: Text(strings.founder, textAlign: TextAlign.center, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700))),
       ]),
     );
+  }
+}
+
+class _RecipeArtwork extends StatelessWidget {
+  const _RecipeArtwork({
+    required this.imageUrl,
+    required this.width,
+    required this.height,
+    required this.iconSize,
+  });
+
+  final String? imageUrl;
+  final double width;
+  final double height;
+  final double iconSize;
+
+  @override
+  Widget build(BuildContext context) {
+    final source = imageUrl?.trim();
+    final fallback = Container(
+      width: width,
+      height: height,
+      color: _cream,
+      alignment: Alignment.center,
+      child: Icon(Icons.restaurant_menu, color: _rose, size: iconSize),
+    );
+
+    if (source == null || source.isEmpty) return fallback;
+
+    final image = source.startsWith('https://') || source.startsWith('http://')
+        ? Image.network(
+            source,
+            width: width,
+            height: height,
+            fit: BoxFit.cover,
+            errorBuilder: (_, __, ___) => fallback,
+          )
+        : Image.asset(
+            source,
+            width: width,
+            height: height,
+            fit: BoxFit.cover,
+            errorBuilder: (_, __, ___) => fallback,
+          );
+
+    return SizedBox(width: width, height: height, child: image);
   }
 }
 
