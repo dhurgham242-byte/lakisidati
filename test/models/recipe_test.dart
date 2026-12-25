@@ -139,5 +139,44 @@ void main() {
         expect(recipe.servings, greaterThan(0), reason: recipe.id);
       }
     });
+
+    test('catalogue has the expected complete coverage across all six sections', () {
+      expect(starterRecipes.length, greaterThanOrEqualTo(85));
+      const categories = ['iraqi', 'eastern', 'western', 'desserts', 'appetizers', 'pastries'];
+      for (final category in categories) {
+        expect(starterRecipes.where((recipe) => recipe.categoryId == category), isNotEmpty,
+            reason: 'The $category section must contain recipes');
+      }
+    });
+
+    test('all Arabic recipe details contain meaningful non-empty entries', () {
+      for (final recipe in starterRecipes) {
+        final content = recipe.translations['ar']!;
+        for (final ingredient in content.ingredients) {
+          expect(ingredient.trim(), isNotEmpty, reason: '${recipe.id}: empty ingredient');
+        }
+        for (final step in content.steps) {
+          expect(step.trim(), isNotEmpty, reason: '${recipe.id}: empty preparation step');
+        }
+        for (final tip in content.tips) {
+          expect(tip.trim(), isNotEmpty, reason: '${recipe.id}: empty cooking tip');
+        }
+        expect(recipe.preparationMinutes + recipe.cookingMinutes, greaterThan(0),
+            reason: recipe.id);
+      }
+    });
+
+    test('recipe translations have non-empty language keys and valid content', () {
+      for (final recipe in starterRecipes) {
+        for (final entry in recipe.translations.entries) {
+          expect(entry.key.trim(), isNotEmpty, reason: recipe.id);
+          expect(entry.value.name.trim(), isNotEmpty, reason: recipe.id);
+          expect(entry.value.description.trim(), isNotEmpty, reason: recipe.id);
+          expect(entry.value.ingredients, isNotEmpty, reason: recipe.id);
+          expect(entry.value.steps, isNotEmpty, reason: recipe.id);
+          expect(entry.value.tips, isNotEmpty, reason: recipe.id);
+        }
+      }
+    });
   });
 }
