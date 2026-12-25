@@ -1,8 +1,7 @@
 /// Multilingual recipe content model.
 ///
-/// Store a translation for each supported locale code (ar, en, fr, tr,
-/// de, es, ku, fa). Add real translated content before publishing a recipe
-/// in a language; this model does not perform automatic translation.
+/// Store a real translation for each supported locale code (ar, en, fr, tr,
+/// de, es, ku, fa). This model does not perform automatic translation.
 class Recipe {
   const Recipe({
     required this.id,
@@ -10,20 +9,29 @@ class Recipe {
     required this.preparationMinutes,
     required this.cookingMinutes,
     required this.servings,
+    this.categoryId = 'iraqi',
     this.imageUrl,
   });
 
   final String id;
+  final String categoryId;
   final Map<String, RecipeTranslation> translations;
   final int preparationMinutes;
   final int cookingMinutes;
   final int servings;
   final String? imageUrl;
 
+  /// Returns the requested translation, or Arabic as an explicit fallback.
   RecipeTranslation? translationFor(String languageCode) {
     return translations[languageCode] ??
         translations[languageCode.split('_').first] ??
         translations['ar'];
+  }
+
+  /// True only when the recipe has a translation written for this language.
+  bool hasTranslation(String languageCode) {
+    return translations.containsKey(languageCode) ||
+        translations.containsKey(languageCode.split('_').first);
   }
 }
 
