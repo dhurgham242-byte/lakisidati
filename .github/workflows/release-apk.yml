@@ -31,6 +31,12 @@ jobs:
       - name: Generate Android platform
         run: flutter create --platforms=android --org com.lakisidati --project-name lakisidati .
 
+      # flutter create also adds a sample widget test for its default counter
+      # app. It does not belong to this project and references a nonexistent
+      # sample app, so remove only that generated sample.
+      - name: Remove generated sample test
+        run: rm -f test/widget_test.dart
+
       - name: Install dependencies
         run: flutter pub get
 
