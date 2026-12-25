@@ -115,6 +115,14 @@ void main() {
       expect(qaliya.mealType, 'أكلات شعبية');
     });
 
+    test('Iraqi catalogue contains the expanded recipe batch', () {
+      final iraqiRecipes = starterRecipes.where((recipe) => recipe.categoryId == 'iraqi');
+      expect(iraqiRecipes.length, greaterThanOrEqualTo(40));
+      for (final recipe in iraqiRecipes) {
+        expect(recipe.hasTranslation('ar'), isTrue, reason: recipe.id);
+      }
+    });
+
     test('every recipe uses a supported category and valid durations', () {
       const categories = {
         'iraqi',
