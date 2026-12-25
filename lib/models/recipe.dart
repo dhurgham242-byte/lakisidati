@@ -10,11 +10,14 @@ class Recipe {
     required this.cookingMinutes,
     required this.servings,
     this.categoryId = 'iraqi',
+    this.mealType,
     this.imageUrl,
   });
 
   final String id;
   final String categoryId;
+  /// Arabic editorial classification; show only with Arabic recipe content.
+  final String? mealType;
   final Map<String, RecipeTranslation> translations;
   final int preparationMinutes;
   final int cookingMinutes;
