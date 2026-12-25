@@ -57,7 +57,6 @@ void main() {
       expect(untranslated.translationFor('en'), isNull);
     });
   });
-}
 
   group('Starter recipe catalogue', () {
     test('provides at least one Arabic recipe for every app category', () {
