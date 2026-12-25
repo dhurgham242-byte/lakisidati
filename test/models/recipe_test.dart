@@ -60,7 +60,7 @@ void main() {
 
   group('Starter recipe catalogue', () {
     test('provides at least one Arabic recipe for every app category', () {
-      const categories = ['iraqi', 'eastern', 'western', 'desserts', 'appetizers', 'pastries'];
+      const categories = ['iraqi', 'eastern', 'desserts', 'pastries', 'appetizers'];
       for (final category in categories) {
         expect(
           starterRecipes.any((recipe) => recipe.categoryId == category && recipe.hasTranslation('ar')),
@@ -131,7 +131,6 @@ void main() {
       const categories = {
         'iraqi',
         'eastern',
-        'western',
         'desserts',
         'appetizers',
         'pastries',
@@ -144,9 +143,9 @@ void main() {
       }
     });
 
-    test('catalogue has the expected complete coverage across all six sections', () {
-      expect(starterRecipes.length, greaterThanOrEqualTo(145));
-      const categories = ['iraqi', 'eastern', 'western', 'desserts', 'appetizers', 'pastries'];
+    test('catalogue has the expected complete coverage across the five active sections', () {
+      expect(starterRecipes.length, greaterThanOrEqualTo(136));
+      const categories = ['iraqi', 'eastern', 'desserts', 'pastries', 'appetizers'];
       for (final category in categories) {
         expect(starterRecipes.where((recipe) => recipe.categoryId == category).length, greaterThanOrEqualTo(category == 'iraqi' ? 100 : 9),
             reason: 'The $category section must contain recipes');
