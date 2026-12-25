@@ -39,6 +39,13 @@ const List<Recipe> starterRecipes = [
           'وازني دبس الرمان والليمون حسب درجة الحموضة التي تفضلينها.',
         ],
       ),
+      'en': RecipeTranslation(
+        name: "Iraqi Dolma",
+        description: "Iraqi-style stuffed vegetables and grape leaves filled with seasoned rice and minced meat.",
+        ingredients: ["Grape leaves, chard leaves, eggplants, peppers and zucchini as desired","2 cups rice, rinsed and drained","250 g minced meat","2 onions, finely chopped","2 tomatoes, chopped","2 tbsp tomato paste","60 ml pomegranate molasses","Juice of 1 lemon","Salt, black pepper, mixed spices and dried mint","3 tbsp oil"],
+        steps: ["Mix the rice with the meat, onion, tomatoes, tomato paste, oil and seasonings.","Stir in the pomegranate molasses and lemon juice until evenly combined.","Fill the vegetables and roll the leaves firmly, leaving a little room for the rice to expand.","Arrange the stuffed vegetables snugly in a pot and place a small heatproof plate on top.","Add hot water until it nearly reaches the dolma, then cover and cook gently until the rice and vegetables are tender.","Rest for 10 minutes before turning out and serving."],
+        tips: ["Do not overfill the leaves; the rice expands as it cooks.","Adjust the pomegranate molasses and lemon to balance the acidity."],
+      ),
     },
   ),
   Recipe(
@@ -76,6 +83,13 @@ const List<Recipe> starterRecipes = [
           'حمّصي المكسرات منفصلة للحفاظ على قرمشتها.',
         ],
       ),
+      'en': RecipeTranslation(
+        name: "Iraqi Biryani",
+        description: "Fragrant spiced rice layered with chicken, vegetables, potatoes and toasted nuts.",
+        ingredients: ["3 cups basmati rice","500 g chicken pieces","1 cup peas and diced carrots","1 potato, diced and fried","1 large onion","2 tbsp oil","1 tsp biryani spice blend","Turmeric, cinnamon, cardamom and salt to taste","60 ml raisins and toasted almonds"],
+        steps: ["Rinse and soak the rice for 20 minutes, then boil until nearly cooked; drain well.","Heat the oil, brown the onion, then add the chicken and spices and cook until the outside changes colour.","Add the peas and carrots with a little water; simmer until the chicken is fully cooked.","Layer the rice over the chicken mixture, then add the fried potato, raisins and toasted almonds.","Cover and cook over low heat until the rice is tender and the flavours combine.","Fluff gently and serve hot."],
+        tips: ["Do not fully cook the rice during the initial boiling stage, or it may become mushy.","Toast the nuts separately and add them near the end to keep their crunch."],
+      ),
     },
   ),
   Recipe(
@@ -108,6 +122,13 @@ const List<Recipe> starterRecipes = [
           'اختاري سمكة طازجة وموحّدة السماكة قدر الإمكان.',
           'حافظي على حرارة متوسطة حتى ينضج الداخل دون احتراق الخارج.',
         ],
+      ),
+      'en': RecipeTranslation(
+        name: "Masgouf (Iraqi Grilled Carp)",
+        description: "Traditional Iraqi carp seasoned with tomato, lemon and spices, then grilled until tender.",
+        ingredients: ["1 large cleaned carp, butterflied","3 tbsp olive oil","2 tomatoes, grated","1 tbsp tomato paste","Juice of 1 lemon","2 garlic cloves, crushed","Salt, black pepper and turmeric to taste"],
+        steps: ["Mix the olive oil, grated tomatoes, tomato paste, lemon juice, garlic and seasonings.","Coat both sides of the fish with the mixture and leave to marinate for 20 minutes in the refrigerator.","Secure the fish safely for grilling over a moderate heat source.","Grill, turning as needed, until the thickest part is opaque and flakes easily and the fish is thoroughly cooked.","Serve with onion, sumac and lemon wedges."],
+        tips: ["Choose fresh fish of an even thickness so it cooks evenly.","Use moderate heat to cook the centre without burning the outside; refrigerate fish during marinating."],
       ),
     },
   ),
