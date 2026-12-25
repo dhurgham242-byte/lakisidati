@@ -23,7 +23,7 @@ const Map<String, String> _languageNames = {
 
 const Map<String, Map<String, String>> _ui = {
   'ar': {
-    'recipes': 'الوصفات', 'ingredients': 'المقادير', 'steps': 'طريقة التحضير',
+    'recipes': 'الوصفات', 'mealType': 'نوع الطبق', 'ingredients': 'المقادير', 'steps': 'طريقة التحضير',
     'tips': 'نصائح وأسرار', 'prep': 'التحضير', 'cook': 'الطبخ',
     'minutes': 'دقيقة', 'servings': 'أشخاص', 'save': 'إضافة للمفضلة',
     'remove': 'إزالة من المفضلة', 'emptySearch': 'لم نعثر على وصفات مطابقة.',
@@ -32,7 +32,7 @@ const Map<String, Map<String, String>> _ui = {
     'all': 'كل الوصفات', 'searchResults': 'نتائج البحث',
   },
   'en': {
-    'recipes': 'Recipes', 'ingredients': 'Ingredients', 'steps': 'Preparation',
+    'recipes': 'Recipes', 'mealType': 'Dish type', 'ingredients': 'Ingredients', 'steps': 'Preparation',
     'tips': 'Tips & secrets', 'prep': 'Prep', 'cook': 'Cook',
     'minutes': 'min', 'servings': 'servings', 'save': 'Add to favorites',
     'remove': 'Remove from favorites', 'emptySearch': 'No matching recipes found.',
@@ -41,7 +41,7 @@ const Map<String, Map<String, String>> _ui = {
     'all': 'All recipes', 'searchResults': 'Search results',
   },
   'fr': {
-    'recipes': 'Recettes', 'ingredients': 'Ingrédients', 'steps': 'Préparation',
+    'recipes': 'Recettes', 'mealType': 'Type de plat', 'ingredients': 'Ingrédients', 'steps': 'Préparation',
     'tips': 'Conseils', 'prep': 'Préparation', 'cook': 'Cuisson',
     'minutes': 'min', 'servings': 'personnes', 'save': 'Ajouter aux favoris',
     'remove': 'Retirer des favoris', 'emptySearch': 'Aucune recette trouvée.',
@@ -50,7 +50,7 @@ const Map<String, Map<String, String>> _ui = {
     'all': 'Toutes les recettes', 'searchResults': 'Résultats',
   },
   'tr': {
-    'recipes': 'Tarifler', 'ingredients': 'Malzemeler', 'steps': 'Hazırlanışı',
+    'recipes': 'Tarifler', 'mealType': 'Yemek türü', 'ingredients': 'Malzemeler', 'steps': 'Hazırlanışı',
     'tips': 'İpuçları', 'prep': 'Hazırlık', 'cook': 'Pişirme',
     'minutes': 'dk', 'servings': 'kişilik', 'save': 'Favorilere ekle',
     'remove': 'Favorilerden çıkar', 'emptySearch': 'Eşleşen tarif bulunamadı.',
@@ -59,7 +59,7 @@ const Map<String, Map<String, String>> _ui = {
     'all': 'Tüm tarifler', 'searchResults': 'Arama sonuçları',
   },
   'de': {
-    'recipes': 'Rezepte', 'ingredients': 'Zutaten', 'steps': 'Zubereitung',
+    'recipes': 'Rezepte', 'mealType': 'Gerichttyp', 'ingredients': 'Zutaten', 'steps': 'Zubereitung',
     'tips': 'Tipps', 'prep': 'Vorbereitung', 'cook': 'Kochzeit',
     'minutes': 'Min.', 'servings': 'Portionen', 'save': 'Zu Favoriten',
     'remove': 'Aus Favoriten entfernen', 'emptySearch': 'Keine passenden Rezepte.',
@@ -68,7 +68,7 @@ const Map<String, Map<String, String>> _ui = {
     'all': 'Alle Rezepte', 'searchResults': 'Suchergebnisse',
   },
   'es': {
-    'recipes': 'Recetas', 'ingredients': 'Ingredientes', 'steps': 'Preparación',
+    'recipes': 'Recetas', 'mealType': 'Tipo de plato', 'ingredients': 'Ingredientes', 'steps': 'Preparación',
     'tips': 'Consejos', 'prep': 'Preparación', 'cook': 'Cocción',
     'minutes': 'min', 'servings': 'porciones', 'save': 'Añadir a favoritos',
     'remove': 'Quitar de favoritos', 'emptySearch': 'No se encontraron recetas.',
@@ -77,7 +77,7 @@ const Map<String, Map<String, String>> _ui = {
     'all': 'Todas las recetas', 'searchResults': 'Resultados',
   },
   'ku': {
-    'recipes': 'چێشتەکان', 'ingredients': 'پێکهاتەکان', 'steps': 'ئامادەکردن',
+    'recipes': 'چێشتەکان', 'mealType': 'جۆری خواردن', 'ingredients': 'پێکهاتەکان', 'steps': 'ئامادەکردن',
     'tips': 'ئامۆژگاری', 'prep': 'ئامادەکردن', 'cook': 'لێنان',
     'minutes': 'خولەک', 'servings': 'کەس', 'save': 'زیادکردن بۆ دڵخوازەکان',
     'remove': 'لابردن لە دڵخوازەکان', 'emptySearch': 'هیچ چێشتێک نەدۆزرایەوە.',
@@ -86,7 +86,7 @@ const Map<String, Map<String, String>> _ui = {
     'all': 'هەموو چێشتەکان', 'searchResults': 'ئەنجامی گەڕان',
   },
   'fa': {
-    'recipes': 'دستورها', 'ingredients': 'مواد لازم', 'steps': 'طرز تهیه',
+    'recipes': 'دستورها', 'mealType': 'نوع غذا', 'ingredients': 'مواد لازم', 'steps': 'طرز تهیه',
     'tips': 'نکته‌ها', 'prep': 'آماده‌سازی', 'cook': 'پخت',
     'minutes': 'دقیقه', 'servings': 'نفر', 'save': 'افزودن به علاقه‌مندی‌ها',
     'remove': 'حذف از علاقه‌مندی‌ها', 'emptySearch': 'دستور مشابهی پیدا نشد.',
@@ -454,6 +454,8 @@ class RecipeDetailsPage extends StatelessWidget {
         Text(data.description, style: const TextStyle(fontSize: 15)),
         const SizedBox(height: 16),
         Wrap(spacing: 9, runSpacing: 9, children: [
+          if (recipe.mealType != null && locale.languageCode == 'ar')
+            _InfoChip(label: '${_text(locale, 'mealType')}: ${recipe.mealType}'),
           _InfoChip(label: '${_text(locale, 'prep')}: ${recipe.preparationMinutes} ${_text(locale, 'minutes')}'),
           _InfoChip(label: '${_text(locale, 'cook')}: ${recipe.cookingMinutes} ${_text(locale, 'minutes')}'),
           _InfoChip(label: '${recipe.servings} ${_text(locale, 'servings')}'),
