@@ -1,5 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
 import 'package:lakisidati/models/recipe.dart';
+import 'package:lakisidati/data/recipe_catalog.dart';
 
 void main() {
   const arabic = RecipeTranslation(
@@ -57,3 +58,29 @@ void main() {
     });
   });
 }
+
+  group('Starter recipe catalogue', () {
+    test('provides at least one Arabic recipe for every app category', () {
+      const categories = ['iraqi', 'eastern', 'western', 'desserts', 'appetizers', 'pastries'];
+      for (final category in categories) {
+        expect(
+          starterRecipes.any((recipe) => recipe.categoryId == category && recipe.hasTranslation('ar')),
+          isTrue,
+          reason: 'Expected at least one Arabic recipe in $category',
+        );
+      }
+    });
+
+    test('every starter recipe has complete Arabic cooking details', () {
+      for (final recipe in starterRecipes) {
+        final content = recipe.translations['ar'];
+        expect(content, isNotNull, reason: recipe.id);
+        expect(content!.name.trim(), isNotEmpty, reason: recipe.id);
+        expect(content.description.trim(), isNotEmpty, reason: recipe.id);
+        expect(content.ingredients, isNotEmpty, reason: recipe.id);
+        expect(content.steps, isNotEmpty, reason: recipe.id);
+        expect(content.tips, isNotEmpty, reason: recipe.id);
+        expect(recipe.servings, greaterThan(0), reason: recipe.id);
+      }
+    });
+  });
