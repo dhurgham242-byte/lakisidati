@@ -27,6 +27,24 @@ void main() {
       expect(recipe.translationFor('fr')?.name, 'دولمة عراقية');
     });
 
+    test('reports whether a real translation exists without using fallback', () {
+      expect(recipe.hasTranslation('ar'), isTrue);
+      expect(recipe.hasTranslation('fr'), isFalse);
+    });
+
+    test('uses the Iraqi category by default and supports explicit categories', () {
+      expect(recipe.categoryId, 'iraqi');
+      const dessert = Recipe(
+        id: 'dessert',
+        categoryId: 'desserts',
+        translations: {'ar': arabic},
+        preparationMinutes: 5,
+        cookingMinutes: 20,
+        servings: 4,
+      );
+      expect(dessert.categoryId, 'desserts');
+    });
+
     test('returns null when neither requested nor Arabic translation exists', () {
       const untranslated = Recipe(
         id: 'empty',
