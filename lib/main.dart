@@ -423,7 +423,7 @@ class _RecipeTile extends StatelessWidget {
   }
 }
 
-class RecipeDetailsPage extends StatelessWidget {
+class RecipeDetailsPage extends StatefulWidget {
   const RecipeDetailsPage({super.key, required this.recipe, required this.locale, required this.isFavorite, required this.onFavoriteTap});
   final Recipe recipe;
   final Locale locale;
@@ -431,13 +431,30 @@ class RecipeDetailsPage extends StatelessWidget {
   final VoidCallback onFavoriteTap;
 
   @override
+  State<RecipeDetailsPage> createState() => _RecipeDetailsPageState();
+}
+
+class _RecipeDetailsPageState extends State<RecipeDetailsPage> {
+  late bool _isFavorite = widget.isFavorite;
+
+  @override
   Widget build(BuildContext context) {
+    final recipe = widget.recipe;
+    final locale = widget.locale;
     final data = recipe.translationFor(locale.languageCode)!;
     final strings = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
         title: Text(data.name),
-        actions: [IconButton(onPressed: onFavoriteTap, icon: Icon(isFavorite ? Icons.favorite : Icons.favorite_border, color: _rose))],
+        actions: [
+          IconButton(
+            onPressed: () {
+              setState(() => _isFavorite = !_isFavorite);
+              widget.onFavoriteTap();
+            },
+            icon: Icon(_isFavorite ? Icons.favorite : Icons.favorite_border, color: _rose),
+          ),
+        ],
       ),
       body: ListView(padding: const EdgeInsets.all(18), children: [
         Container(
