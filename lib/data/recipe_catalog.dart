@@ -6,6 +6,7 @@ import '../models/recipe.dart';
 const List<Recipe> starterRecipes = [
   Recipe(
     id: 'iraqi_dolma',
+    mealType: 'طبق رئيسي',
     categoryId: 'iraqi',
     preparationMinutes: 50,
     cookingMinutes: 100,
@@ -42,6 +43,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_biryani',
+    mealType: 'طبق أرز رئيسي',
     categoryId: 'iraqi',
     preparationMinutes: 25,
     cookingMinutes: 45,
@@ -78,6 +80,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_masgoof',
+    mealType: 'أكلات السمك',
     categoryId: 'iraqi',
     preparationMinutes: 20,
     cookingMinutes: 60,
@@ -280,6 +283,7 @@ const List<Recipe> starterRecipes = [
 
   Recipe(
     id: 'iraqi_tashreeb_chicken',
+    mealType: 'أكلات شعبية',
     categoryId: 'iraqi',
     preparationMinutes: 20,
     cookingMinutes: 55,
@@ -319,6 +323,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_qeema_rice',
+    mealType: 'أطباق الرز والمرق',
     categoryId: 'iraqi',
     preparationMinutes: 20,
     cookingMinutes: 60,
@@ -357,6 +362,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_bamya_stew',
+    mealType: 'مرق',
     categoryId: 'iraqi',
     preparationMinutes: 20,
     cookingMinutes: 65,
@@ -395,6 +401,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_fasolia_stew',
+    mealType: 'مرق',
     categoryId: 'iraqi',
     preparationMinutes: 15,
     cookingMinutes: 70,
@@ -432,6 +439,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_baqilla_dihin',
+    mealType: 'فطور شعبي',
     categoryId: 'iraqi',
     preparationMinutes: 10,
     cookingMinutes: 25,
@@ -468,6 +476,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_tepsi_baytinijan',
+    mealType: 'صواني وأطباق الفرن',
     categoryId: 'iraqi',
     preparationMinutes: 30,
     cookingMinutes: 45,
@@ -505,6 +514,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_quzi',
+    mealType: 'أطباق المناسبات',
     categoryId: 'iraqi',
     preparationMinutes: 35,
     cookingMinutes: 150,
@@ -543,6 +553,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_kubba_halab',
+    mealType: 'كبة ومقبلات ساخنة',
     categoryId: 'iraqi',
     preparationMinutes: 55,
     cookingMinutes: 25,
