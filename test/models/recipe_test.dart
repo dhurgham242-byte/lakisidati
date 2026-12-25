@@ -98,6 +98,23 @@ void main() {
       }
     });
 
+
+    test('Iraqi recipe titles use dish names without forced regional labels', () {
+      final iraqiRecipes = starterRecipes.where((recipe) => recipe.categoryId == 'iraqi');
+      for (final recipe in iraqiRecipes) {
+        final name = recipe.translations['ar']!.name;
+        expect(name, isNot(contains(' عراقية')), reason: recipe.id);
+        expect(name, isNot(contains(' عراقي')), reason: recipe.id);
+      }
+    });
+
+    test('qaliya keeps its dish name and documents its known heritage in the description', () {
+      final qaliya = starterRecipes.firstWhere((recipe) => recipe.id == 'iraqi_qaliya');
+      expect(qaliya.translations['ar']!.name, 'القلية');
+      expect(qaliya.translations['ar']!.description, contains('الموصل'));
+      expect(qaliya.mealType, 'أكلات شعبية');
+    });
+
     test('every recipe uses a supported category and valid durations', () {
       const categories = {
         'iraqi',
