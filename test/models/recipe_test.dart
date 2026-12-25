@@ -184,6 +184,28 @@ void main() {
       }
     });
 
+
+    test('a locale is available only when all recipe translation fields are complete', () {
+      const incomplete = Recipe(
+        id: 'incomplete_translation_test',
+        categoryId: 'iraqi',
+        preparationMinutes: 5,
+        cookingMinutes: 10,
+        servings: 2,
+        translations: {
+          'en': RecipeTranslation(
+            name: 'Test recipe',
+            description: '',
+            ingredients: ['1 cup flour'],
+            steps: ['Mix ingredients'],
+            tips: ['Serve warm'],
+          ),
+        },
+      );
+      expect(incomplete.hasTranslation('en'), isFalse);
+      expect(incomplete.hasTranslation('ar'), isFalse);
+    });
+
     test('recipe translations have non-empty language keys and valid content', () {
       for (final recipe in starterRecipes) {
         for (final entry in recipe.translations.entries) {
