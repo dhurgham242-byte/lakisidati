@@ -83,6 +83,10 @@ void main() {
       }
     });
 
+    test('only languages with complete translations for the entire catalogue are marked ready', () {
+      expect(fullyTranslatedLanguageCodes, {'ar'});
+    });
+
     test('recipe IDs are unique and non-empty', () {
       final ids = starterRecipes.map((recipe) => recipe.id).toList();
       expect(ids, everyElement(isNotEmpty));
