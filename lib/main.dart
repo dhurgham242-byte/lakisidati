@@ -337,7 +337,26 @@ class _HomeScreenState extends State<HomeScreen> {
     return ListView(padding: const EdgeInsets.all(18), children: [
       Text(strings.favoritesTitle, style: const TextStyle(color: _forest, fontSize: 21, fontWeight: FontWeight.bold)),
       const SizedBox(height: 12),
-      if (recipes.isEmpty) _EmptyMessage(message: _text(widget.locale, 'noFavorites'))
+      TextField(
+        onChanged: (value) => setState(() => _query = value),
+        textInputAction: TextInputAction.search,
+        decoration: InputDecoration(
+          hintText: strings.searchHint,
+          prefixIcon: const Icon(Icons.search, color: _rose),
+          filled: true,
+          fillColor: Colors.white,
+          border: OutlineInputBorder(
+            borderRadius: BorderRadius.circular(16),
+            borderSide: BorderSide.none,
+          ),
+        ),
+      ),
+      const SizedBox(height: 12),
+      if (recipes.isEmpty) _EmptyMessage(
+        message: _favorites.isEmpty
+            ? _text(widget.locale, 'noFavorites')
+            : _text(widget.locale, 'emptySearch'),
+      )
       else ...recipes.map((recipe) => _RecipeTile(
         recipe: recipe, locale: widget.locale, isFavorite: true,
         onTap: () => _openRecipe(recipe), onFavoriteTap: () => _toggleFavorite(recipe),
