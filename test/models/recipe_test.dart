@@ -166,6 +166,24 @@ void main() {
       }
     });
 
+    test('every provided translation uses a supported locale and complete non-empty fields', () {
+      const supportedLocales = {'ar', 'en', 'fr', 'tr', 'de', 'es', 'ku', 'fa'};
+      for (final recipe in starterRecipes) {
+        for (final entry in recipe.translations.entries) {
+          expect(supportedLocales, contains(entry.key), reason: recipe.id);
+          final translation = entry.value;
+          expect(translation.name.trim(), isNotEmpty, reason: '${recipe.id}/${entry.key}: name');
+          expect(translation.description.trim(), isNotEmpty, reason: '${recipe.id}/${entry.key}: description');
+          expect(translation.ingredients, isNotEmpty, reason: '${recipe.id}/${entry.key}: ingredients');
+          expect(translation.steps, isNotEmpty, reason: '${recipe.id}/${entry.key}: steps');
+          expect(translation.tips, isNotEmpty, reason: '${recipe.id}/${entry.key}: tips');
+          for (final item in [...translation.ingredients, ...translation.steps, ...translation.tips]) {
+            expect(item.trim(), isNotEmpty, reason: '${recipe.id}/${entry.key}: empty content item');
+          }
+        }
+      }
+    });
+
     test('recipe translations have non-empty language keys and valid content', () {
       for (final recipe in starterRecipes) {
         for (final entry in recipe.translations.entries) {
