@@ -542,7 +542,7 @@ const List<Recipe> starterRecipes = [
     },
   ),
   Recipe(
-    id: 'iraqi_kubba_h alab',
+    id: 'iraqi_kubba_halab',
     categoryId: 'iraqi',
     preparationMinutes: 55,
     cookingMinutes: 25,
