@@ -15,6 +15,10 @@ const List<Locale> _supportedLocales = [
   Locale('de'), Locale('es'), Locale('ku'), Locale('fa'),
 ];
 
+final List<Locale> _contentReadyLocales = _supportedLocales
+    .where((locale) => fullyTranslatedLanguageCodes.contains(locale.languageCode))
+    .toList(growable: false);
+
 const Map<String, String> _languageNames = {
   'ar': 'العربية', 'en': 'English', 'fr': 'Français',
   'tr': 'Türkçe', 'de': 'Deutsch', 'es': 'Español',
@@ -103,7 +107,7 @@ Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
   final prefs = await SharedPreferences.getInstance();
   final code = prefs.getString('app_language') ?? 'ar';
-  final locale = _supportedLocales.firstWhere(
+  final locale = _contentReadyLocales.firstWhere(
     (item) => item.languageCode == code,
     orElse: () => const Locale('ar'),
   );
@@ -122,7 +126,7 @@ class _LakiSidatiAppState extends State<LakiSidatiApp> {
   late Locale _locale = widget.initialLocale;
 
   Future<void> _changeLanguage(String code) async {
-    final selected = _supportedLocales.firstWhere((item) => item.languageCode == code);
+    final selected = _contentReadyLocales.firstWhere((item) => item.languageCode == code);
     setState(() => _locale = selected);
     final prefs = await SharedPreferences.getInstance();
     await prefs.setString('app_language', code);
@@ -392,7 +396,7 @@ class _HomeScreenState extends State<HomeScreen> {
     DropdownButtonFormField<String>(
       initialValue: widget.locale.languageCode,
       decoration: InputDecoration(labelText: strings.language, filled: true, fillColor: Colors.white, border: OutlineInputBorder(borderRadius: BorderRadius.circular(14))),
-      items: _supportedLocales.map((locale) => DropdownMenuItem(value: locale.languageCode, child: Text(_languageNames[locale.languageCode]!))).toList(),
+      items: _contentReadyLocales.map((locale) => DropdownMenuItem(value: locale.languageCode, child: Text(_languageNames[locale.languageCode]!))).toList(),
       onChanged: (code) { if (code != null) widget.onLanguageChanged(code); },
     ),
     const SizedBox(height: 28),
