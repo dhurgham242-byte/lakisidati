@@ -2136,3 +2136,13 @@ const List<Recipe> starterRecipes = [
     },
   ),
 ];
+
+
+/// Languages that have complete, real translations for every catalogue recipe.
+/// A language is not offered as ready until the entire catalogue is translated.
+Set<String> get fullyTranslatedLanguageCodes {
+  const supported = {'ar', 'en', 'fr', 'tr', 'de', 'es', 'ku', 'fa'};
+  return supported
+      .where((code) => starterRecipes.every((recipe) => recipe.hasTranslation(code)))
+      .toSet();
+}
