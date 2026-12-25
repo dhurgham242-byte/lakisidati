@@ -117,7 +117,7 @@ void main() {
 
     test('Iraqi catalogue contains the expanded recipe batch', () {
       final iraqiRecipes = starterRecipes.where((recipe) => recipe.categoryId == 'iraqi');
-      expect(iraqiRecipes.length, greaterThanOrEqualTo(35));
+      expect(iraqiRecipes.length, greaterThanOrEqualTo(55));
       for (final recipe in iraqiRecipes) {
         expect(recipe.hasTranslation('ar'), isTrue, reason: recipe.id);
       }
