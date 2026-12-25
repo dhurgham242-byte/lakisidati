@@ -297,7 +297,21 @@ class _HomeScreenState extends State<HomeScreen> {
               color: Colors.white, borderRadius: BorderRadius.circular(18),
               child: InkWell(
                 borderRadius: BorderRadius.circular(18),
-                onTap: () => setState(() { _category = item.id; _query = ''; }),
+                onTap: () {
+                  final categoryRecipes = _availableRecipes
+                      .where((recipe) => recipe.categoryId == item.id)
+                      .toList();
+                  Navigator.of(context).push(MaterialPageRoute(
+                    builder: (_) => CategoryRecipesPage(
+                      title: item.name,
+                      recipes: categoryRecipes,
+                      locale: widget.locale,
+                      favorites: _favorites,
+                      onRecipeTap: _openRecipe,
+                      onFavoriteTap: _toggleFavorite,
+                    ),
+                  ));
+                },
                 child: Container(
                   decoration: BoxDecoration(borderRadius: BorderRadius.circular(18), border: Border.all(color: _gold.withValues(alpha: .45))),
                   padding: const EdgeInsets.all(12),
@@ -312,20 +326,24 @@ class _HomeScreenState extends State<HomeScreen> {
             );
           },
         ),
-        const SizedBox(height: 24),
-        Row(children: [
-          Expanded(child: Text(_category == null ? _text(widget.locale, 'recipes') : categories.firstWhere((item) => item.id == _category).name,
-            style: const TextStyle(color: _forest, fontSize: 19, fontWeight: FontWeight.bold))),
-          if (_category != null) TextButton(onPressed: () => setState(() => _category = null), child: Text(_text(widget.locale, 'all'))),
-        ]),
-        if (recipes.isEmpty) _EmptyMessage(message: _availableRecipes.isEmpty ? _text(widget.locale, 'notTranslated') : _text(widget.locale, 'emptySearch'))
-        else ...recipes.map((recipe) => _RecipeTile(
-          recipe: recipe,
-          locale: widget.locale,
-          isFavorite: _favorites.contains(recipe.id),
-          onTap: () => _openRecipe(recipe),
-          onFavoriteTap: () => _toggleFavorite(recipe),
-        )),
+        if (_query.trim().isNotEmpty) ...[
+          const SizedBox(height: 24),
+          Text(_text(widget.locale, 'searchResults'),
+            style: const TextStyle(color: _forest, fontSize: 19, fontWeight: FontWeight.bold)),
+          const SizedBox(height: 12),
+          if (recipes.isEmpty)
+            _EmptyMessage(message: _availableRecipes.isEmpty
+                ? _text(widget.locale, 'notTranslated')
+                : _text(widget.locale, 'emptySearch'))
+          else
+            ...recipes.map((recipe) => _RecipeTile(
+              recipe: recipe,
+              locale: widget.locale,
+              isFavorite: _favorites.contains(recipe.id),
+              onTap: () => _openRecipe(recipe),
+              onFavoriteTap: () => _toggleFavorite(recipe),
+            )),
+        ],
         const SizedBox(height: 24),
         Center(child: Text(strings.founder, textAlign: TextAlign.center, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700))),
       ],
@@ -380,6 +398,54 @@ class _HomeScreenState extends State<HomeScreen> {
     const SizedBox(height: 28),
     Center(child: Text(strings.founder, textAlign: TextAlign.center, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700))),
   ]);
+}
+
+class CategoryRecipesPage extends StatelessWidget {
+  const CategoryRecipesPage({
+    super.key,
+    required this.title,
+    required this.recipes,
+    required this.locale,
+    required this.favorites,
+    required this.onRecipeTap,
+    required this.onFavoriteTap,
+  });
+
+  final String title;
+  final List<Recipe> recipes;
+  final Locale locale;
+  final Set<String> favorites;
+  final ValueChanged<Recipe> onRecipeTap;
+  final ValueChanged<Recipe> onFavoriteTap;
+
+  @override
+  Widget build(BuildContext context) {
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(title, style: const TextStyle(color: _forest, fontWeight: FontWeight.w800)),
+        backgroundColor: _cream,
+      ),
+      body: recipes.isEmpty
+          ? _EmptyMessage(message: _text(locale, 'notTranslated'))
+          : ListView(
+              padding: const EdgeInsets.all(18),
+              children: [
+                Text(
+                  '${recipes.length} ${_text(locale, 'recipes')}',
+                  style: const TextStyle(color: _forest, fontWeight: FontWeight.w600),
+                ),
+                const SizedBox(height: 14),
+                ...recipes.map((recipe) => _RecipeTile(
+                  recipe: recipe,
+                  locale: locale,
+                  isFavorite: favorites.contains(recipe.id),
+                  onTap: () => onRecipeTap(recipe),
+                  onFavoriteTap: () => onFavoriteTap(recipe),
+                )),
+              ],
+            ),
+    );
+  }
 }
 
 class _Category {
