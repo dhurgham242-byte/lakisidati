@@ -1,8 +1,9 @@
 import 'package:flutter/material.dart';
-import 'package:flutter_localizations/flutter_localizations.dart';
 import 'package:shared_preferences/shared_preferences.dart';
 
+import 'data/recipe_catalog.dart';
 import 'l10n/app_localizations.dart';
+import 'models/recipe.dart';
 
 const Color _forest = Color(0xFF29483D);
 const Color _rose = Color(0xFFB97883);
@@ -10,41 +11,107 @@ const Color _cream = Color(0xFFFFF9F5);
 const Color _gold = Color(0xFFC5A36A);
 
 const List<Locale> _supportedLocales = [
-  Locale('ar'),
-  Locale('en'),
-  Locale('fr'),
-  Locale('tr'),
-  Locale('de'),
-  Locale('es'),
-  Locale('ku'),
-  Locale('fa'),
+  Locale('ar'), Locale('en'), Locale('fr'), Locale('tr'),
+  Locale('de'), Locale('es'), Locale('ku'), Locale('fa'),
 ];
 
 const Map<String, String> _languageNames = {
-  'ar': 'العربية',
-  'en': 'English',
-  'fr': 'Français',
-  'tr': 'Türkçe',
-  'de': 'Deutsch',
-  'es': 'Español',
-  'ku': 'کوردی (سۆرانی)',
-  'fa': 'فارسی',
+  'ar': 'العربية', 'en': 'English', 'fr': 'Français',
+  'tr': 'Türkçe', 'de': 'Deutsch', 'es': 'Español',
+  'ku': 'کوردی (سۆرانی)', 'fa': 'فارسی',
 };
+
+const Map<String, Map<String, String>> _ui = {
+  'ar': {
+    'recipes': 'الوصفات', 'ingredients': 'المقادير', 'steps': 'طريقة التحضير',
+    'tips': 'نصائح وأسرار', 'prep': 'التحضير', 'cook': 'الطبخ',
+    'minutes': 'دقيقة', 'servings': 'أشخاص', 'save': 'إضافة للمفضلة',
+    'remove': 'إزالة من المفضلة', 'emptySearch': 'لم نعثر على وصفات مطابقة.',
+    'notTranslated': 'لا تتوفر وصفات مترجمة إلى هذه اللغة حالياً.',
+    'noFavorites': 'لم تحفظي وصفات بعد. اختاري قلب الوصفة لإضافتها هنا.',
+    'all': 'كل الوصفات', 'searchResults': 'نتائج البحث',
+  },
+  'en': {
+    'recipes': 'Recipes', 'ingredients': 'Ingredients', 'steps': 'Preparation',
+    'tips': 'Tips & secrets', 'prep': 'Prep', 'cook': 'Cook',
+    'minutes': 'min', 'servings': 'servings', 'save': 'Add to favorites',
+    'remove': 'Remove from favorites', 'emptySearch': 'No matching recipes found.',
+    'notTranslated': 'Recipes are not translated into this language yet.',
+    'noFavorites': 'No saved recipes yet. Tap a heart to save one here.',
+    'all': 'All recipes', 'searchResults': 'Search results',
+  },
+  'fr': {
+    'recipes': 'Recettes', 'ingredients': 'Ingrédients', 'steps': 'Préparation',
+    'tips': 'Conseils', 'prep': 'Préparation', 'cook': 'Cuisson',
+    'minutes': 'min', 'servings': 'personnes', 'save': 'Ajouter aux favoris',
+    'remove': 'Retirer des favoris', 'emptySearch': 'Aucune recette trouvée.',
+    'notTranslated': 'Les recettes ne sont pas encore traduites dans cette langue.',
+    'noFavorites': 'Aucune recette enregistrée. Touchez le cœur pour en ajouter.',
+    'all': 'Toutes les recettes', 'searchResults': 'Résultats',
+  },
+  'tr': {
+    'recipes': 'Tarifler', 'ingredients': 'Malzemeler', 'steps': 'Hazırlanışı',
+    'tips': 'İpuçları', 'prep': 'Hazırlık', 'cook': 'Pişirme',
+    'minutes': 'dk', 'servings': 'kişilik', 'save': 'Favorilere ekle',
+    'remove': 'Favorilerden çıkar', 'emptySearch': 'Eşleşen tarif bulunamadı.',
+    'notTranslated': 'Bu dilde henüz çevrilmiş tarif yok.',
+    'noFavorites': 'Henüz favori tarif yok. Kalbe dokunarak kaydedin.',
+    'all': 'Tüm tarifler', 'searchResults': 'Arama sonuçları',
+  },
+  'de': {
+    'recipes': 'Rezepte', 'ingredients': 'Zutaten', 'steps': 'Zubereitung',
+    'tips': 'Tipps', 'prep': 'Vorbereitung', 'cook': 'Kochzeit',
+    'minutes': 'Min.', 'servings': 'Portionen', 'save': 'Zu Favoriten',
+    'remove': 'Aus Favoriten entfernen', 'emptySearch': 'Keine passenden Rezepte.',
+    'notTranslated': 'Für diese Sprache gibt es noch keine übersetzten Rezepte.',
+    'noFavorites': 'Noch keine Favoriten. Tippe auf das Herz zum Speichern.',
+    'all': 'Alle Rezepte', 'searchResults': 'Suchergebnisse',
+  },
+  'es': {
+    'recipes': 'Recetas', 'ingredients': 'Ingredientes', 'steps': 'Preparación',
+    'tips': 'Consejos', 'prep': 'Preparación', 'cook': 'Cocción',
+    'minutes': 'min', 'servings': 'porciones', 'save': 'Añadir a favoritos',
+    'remove': 'Quitar de favoritos', 'emptySearch': 'No se encontraron recetas.',
+    'notTranslated': 'Aún no hay recetas traducidas a este idioma.',
+    'noFavorites': 'Aún no hay favoritos. Pulsa el corazón para guardar.',
+    'all': 'Todas las recetas', 'searchResults': 'Resultados',
+  },
+  'ku': {
+    'recipes': 'چێشتەکان', 'ingredients': 'پێکهاتەکان', 'steps': 'ئامادەکردن',
+    'tips': 'ئامۆژگاری', 'prep': 'ئامادەکردن', 'cook': 'لێنان',
+    'minutes': 'خولەک', 'servings': 'کەس', 'save': 'زیادکردن بۆ دڵخوازەکان',
+    'remove': 'لابردن لە دڵخوازەکان', 'emptySearch': 'هیچ چێشتێک نەدۆزرایەوە.',
+    'notTranslated': 'هێشتا چێشتی وەرگێڕدراو بەردەست نییە.',
+    'noFavorites': 'هێشتا چێشتی دڵخوازت نییە.',
+    'all': 'هەموو چێشتەکان', 'searchResults': 'ئەنجامی گەڕان',
+  },
+  'fa': {
+    'recipes': 'دستورها', 'ingredients': 'مواد لازم', 'steps': 'طرز تهیه',
+    'tips': 'نکته‌ها', 'prep': 'آماده‌سازی', 'cook': 'پخت',
+    'minutes': 'دقیقه', 'servings': 'نفر', 'save': 'افزودن به علاقه‌مندی‌ها',
+    'remove': 'حذف از علاقه‌مندی‌ها', 'emptySearch': 'دستور مشابهی پیدا نشد.',
+    'notTranslated': 'هنوز دستوری به این زبان ترجمه نشده است.',
+    'noFavorites': 'هنوز دستور موردعلاقه‌ای ذخیره نکرده‌اید.',
+    'all': 'همه دستورها', 'searchResults': 'نتایج جستجو',
+  },
+};
+
+String _text(Locale locale, String key) =>
+    _ui[locale.languageCode]?[key] ?? _ui['en']![key]!;
 
 Future<void> main() async {
   WidgetsFlutterBinding.ensureInitialized();
-  final preferences = await SharedPreferences.getInstance();
-  final savedLanguage = preferences.getString('app_language') ?? 'ar';
-  final initialLocale = _supportedLocales.firstWhere(
-    (locale) => locale.languageCode == savedLanguage,
+  final prefs = await SharedPreferences.getInstance();
+  final code = prefs.getString('app_language') ?? 'ar';
+  final locale = _supportedLocales.firstWhere(
+    (item) => item.languageCode == code,
     orElse: () => const Locale('ar'),
   );
-  runApp(LakiSidatiApp(initialLocale: initialLocale));
+  runApp(LakiSidatiApp(initialLocale: locale));
 }
 
 class LakiSidatiApp extends StatefulWidget {
   const LakiSidatiApp({super.key, required this.initialLocale});
-
   final Locale initialLocale;
 
   @override
@@ -54,61 +121,40 @@ class LakiSidatiApp extends StatefulWidget {
 class _LakiSidatiAppState extends State<LakiSidatiApp> {
   late Locale _locale = widget.initialLocale;
 
-  Future<void> _changeLanguage(String languageCode) async {
-    final selected = _supportedLocales.firstWhere(
-      (locale) => locale.languageCode == languageCode,
-    );
+  Future<void> _changeLanguage(String code) async {
+    final selected = _supportedLocales.firstWhere((item) => item.languageCode == code);
     setState(() => _locale = selected);
-    final preferences = await SharedPreferences.getInstance();
-    await preferences.setString('app_language', languageCode);
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setString('app_language', code);
   }
 
   @override
   Widget build(BuildContext context) {
+    final rtl = const ['ar', 'ku', 'fa'].contains(_locale.languageCode);
     return MaterialApp(
-      onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
       debugShowCheckedModeBanner: false,
+      onGenerateTitle: (context) => AppLocalizations.of(context).appTitle,
       locale: _locale,
       supportedLocales: _supportedLocales,
-      localizationsDelegates: const [
-        AppLocalizations.delegate,
-        GlobalMaterialLocalizations.delegate,
-        GlobalWidgetsLocalizations.delegate,
-        GlobalCupertinoLocalizations.delegate,
-      ],
-      builder: (context, child) {
-        final code = _locale.languageCode;
-        final isRtl = code == 'ar' || code == 'fa' || code == 'ku';
-        return Directionality(
-          textDirection: isRtl ? TextDirection.rtl : TextDirection.ltr,
-          child: child ?? const SizedBox.shrink(),
-        );
-      },
+      localizationsDelegates: AppLocalizations.localizationsDelegates,
+      builder: (context, child) => Directionality(
+        textDirection: rtl ? TextDirection.rtl : TextDirection.ltr,
+        child: child ?? const SizedBox.shrink(),
+      ),
       theme: ThemeData(
         useMaterial3: true,
         scaffoldBackgroundColor: _cream,
         colorScheme: ColorScheme.fromSeed(
-          seedColor: _forest,
-          primary: _forest,
-          secondary: _rose,
-          surface: _cream,
+          seedColor: _forest, primary: _forest, secondary: _rose, surface: _cream,
         ),
       ),
-      home: HomeScreen(
-        locale: _locale,
-        onLanguageChanged: _changeLanguage,
-      ),
+      home: HomeScreen(locale: _locale, onLanguageChanged: _changeLanguage),
     );
   }
 }
 
 class HomeScreen extends StatefulWidget {
-  const HomeScreen({
-    super.key,
-    required this.locale,
-    required this.onLanguageChanged,
-  });
-
+  const HomeScreen({super.key, required this.locale, required this.onLanguageChanged});
   final Locale locale;
   final ValueChanged<String> onLanguageChanged;
 
@@ -117,7 +163,58 @@ class HomeScreen extends StatefulWidget {
 }
 
 class _HomeScreenState extends State<HomeScreen> {
-  int _selectedIndex = 0;
+  int _tab = 0;
+  String _query = '';
+  String? _category;
+  Set<String> _favorites = {};
+
+  @override
+  void initState() {
+    super.initState();
+    _loadFavorites();
+  }
+
+  Future<void> _loadFavorites() async {
+    final prefs = await SharedPreferences.getInstance();
+    if (mounted) setState(() => _favorites = (prefs.getStringList('favorite_recipe_ids') ?? []).toSet());
+  }
+
+  Future<void> _toggleFavorite(Recipe recipe) async {
+    final next = Set<String>.from(_favorites);
+    if (!next.add(recipe.id)) next.remove(recipe.id);
+    setState(() => _favorites = next);
+    final prefs = await SharedPreferences.getInstance();
+    await prefs.setStringList('favorite_recipe_ids', next.toList());
+  }
+
+  List<Recipe> get _availableRecipes => starterRecipes
+      .where((recipe) => recipe.hasTranslation(widget.locale.languageCode))
+      .toList();
+
+  List<Recipe> _filteredRecipes({bool favoritesOnly = false}) {
+    final normalized = _query.trim().toLowerCase();
+    return _availableRecipes.where((recipe) {
+      final translation = recipe.translationFor(widget.locale.languageCode)!;
+      final inCategory = _category == null || recipe.categoryId == _category;
+      final inFavorites = !favoritesOnly || _favorites.contains(recipe.id);
+      final matches = normalized.isEmpty ||
+          translation.name.toLowerCase().contains(normalized) ||
+          translation.description.toLowerCase().contains(normalized) ||
+          translation.ingredients.any((item) => item.toLowerCase().contains(normalized));
+      return inCategory && inFavorites && matches;
+    }).toList();
+  }
+
+  void _openRecipe(Recipe recipe) {
+    Navigator.of(context).push(MaterialPageRoute(
+      builder: (_) => RecipeDetailsPage(
+        recipe: recipe,
+        locale: widget.locale,
+        isFavorite: _favorites.contains(recipe.id),
+        onFavoriteTap: () => _toggleFavorite(recipe),
+      ),
+    )).then((_) { if (mounted) setState(() {}); });
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -125,292 +222,300 @@ class _HomeScreenState extends State<HomeScreen> {
     return Scaffold(
       appBar: AppBar(
         backgroundColor: _cream,
-        surfaceTintColor: Colors.transparent,
-        title: Text(
-          strings.appTitle,
-          style: const TextStyle(
-            color: _forest,
-            fontSize: 25,
-            fontWeight: FontWeight.w800,
-          ),
-        ),
+        title: Text(strings.appTitle, style: const TextStyle(color: _forest, fontWeight: FontWeight.w800)),
         actions: [
           IconButton(
             tooltip: strings.favorites,
-            onPressed: () => setState(() => _selectedIndex = 1),
+            onPressed: () => setState(() => _tab = 1),
             icon: const Icon(Icons.favorite_border, color: _rose),
           ),
-          const SizedBox(width: 8),
         ],
       ),
-      body: _selectedIndex == 0
-          ? _buildHomeContent(strings)
-          : _selectedIndex == 1
-              ? _PlaceholderPage(
-                  icon: Icons.favorite_border,
-                  title: strings.favoritesTitle,
-                  subtitle: strings.favoritesSubtitle,
-                )
-              : _buildSettings(strings),
+      body: _tab == 0 ? _home(strings) : _tab == 1 ? _favoritesPage(strings) : _settings(strings),
       bottomNavigationBar: NavigationBar(
-        selectedIndex: _selectedIndex,
-        onDestinationSelected: (index) {
-          setState(() => _selectedIndex = index);
-        },
-        backgroundColor: Colors.white,
-        indicatorColor: _rose.withValues(alpha: 0.14),
+        selectedIndex: _tab,
+        onDestinationSelected: (value) => setState(() => _tab = value),
         destinations: [
-          NavigationDestination(
-            icon: const Icon(Icons.home_outlined),
-            selectedIcon: const Icon(Icons.home),
-            label: strings.home,
-          ),
-          NavigationDestination(
-            icon: const Icon(Icons.favorite_border),
-            selectedIcon: const Icon(Icons.favorite),
-            label: strings.favorites,
-          ),
-          NavigationDestination(
-            icon: const Icon(Icons.tune),
-            label: strings.settings,
-          ),
+          NavigationDestination(icon: const Icon(Icons.home_outlined), selectedIcon: const Icon(Icons.home), label: strings.home),
+          NavigationDestination(icon: const Icon(Icons.favorite_border), selectedIcon: const Icon(Icons.favorite), label: strings.favorites),
+          NavigationDestination(icon: const Icon(Icons.tune), label: strings.settings),
         ],
       ),
     );
   }
 
-  Widget _buildHomeContent(AppLocalizations strings) {
-    final categories = <_RecipeCategory>[
-      _RecipeCategory(strings.iraqi, Icons.rice_bowl_outlined),
-      _RecipeCategory(strings.eastern, Icons.restaurant_menu),
-      _RecipeCategory(strings.western, Icons.dinner_dining),
-      _RecipeCategory(strings.desserts, Icons.cake_outlined),
-      _RecipeCategory(strings.appetizers, Icons.tapas_outlined),
-      _RecipeCategory(strings.pastries, Icons.bakery_dining_outlined),
+  Widget _home(AppLocalizations strings) {
+    final categories = <_Category>[
+      _Category('iraqi', strings.iraqi, Icons.rice_bowl_outlined),
+      _Category('eastern', strings.eastern, Icons.restaurant_menu),
+      _Category('western', strings.western, Icons.dinner_dining),
+      _Category('desserts', strings.desserts, Icons.cake_outlined),
+      _Category('appetizers', strings.appetizers, Icons.tapas_outlined),
+      _Category('pastries', strings.pastries, Icons.bakery_dining_outlined),
     ];
-
+    final recipes = _filteredRecipes();
     return ListView(
-      padding: const EdgeInsets.fromLTRB(18, 8, 18, 28),
+      padding: const EdgeInsets.fromLTRB(18, 8, 18, 26),
       children: [
         Container(
           padding: const EdgeInsets.all(22),
           decoration: BoxDecoration(
-            gradient: const LinearGradient(
-              begin: Alignment.topRight,
-              end: Alignment.bottomLeft,
-              colors: [_forest, Color(0xFF45685A)],
-            ),
+            gradient: const LinearGradient(begin: Alignment.topRight, end: Alignment.bottomLeft, colors: [_forest, Color(0xFF45685A)]),
             borderRadius: BorderRadius.circular(24),
             border: Border.all(color: _gold, width: 1.2),
           ),
-          child: Column(
-            crossAxisAlignment: CrossAxisAlignment.start,
-            children: [
-              Text(
-                strings.welcomeTitle,
-                style: const TextStyle(
-                  color: Colors.white,
-                  fontSize: 21,
-                  fontWeight: FontWeight.bold,
-                ),
-              ),
-              const SizedBox(height: 9),
-              Text(
-                strings.welcomeSubtitle,
-                style: const TextStyle(color: Color(0xFFF4E9DF), fontSize: 14),
-              ),
-              const SizedBox(height: 16),
-              const Align(
-                alignment: AlignmentDirectional.centerEnd,
-                child: Icon(Icons.spa_outlined, color: _gold, size: 34),
-              ),
-            ],
-          ),
+          child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+            Text(strings.welcomeTitle, style: const TextStyle(color: Colors.white, fontSize: 21, fontWeight: FontWeight.bold)),
+            const SizedBox(height: 9),
+            Text(strings.welcomeSubtitle, style: const TextStyle(color: Color(0xFFF4E9DF))),
+            const SizedBox(height: 14),
+            const Align(alignment: AlignmentDirectional.centerEnd, child: Icon(Icons.spa_outlined, color: _gold, size: 34)),
+          ]),
         ),
-        const SizedBox(height: 22),
+        const SizedBox(height: 20),
         TextField(
+          onChanged: (value) => setState(() { _query = value; _category = null; }),
           textInputAction: TextInputAction.search,
           decoration: InputDecoration(
             hintText: strings.searchHint,
             prefixIcon: const Icon(Icons.search, color: _rose),
-            filled: true,
-            fillColor: Colors.white,
-            contentPadding: const EdgeInsets.symmetric(vertical: 15),
-            border: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(16),
-              borderSide: BorderSide.none,
-            ),
+            filled: true, fillColor: Colors.white,
+            border: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: BorderSide.none),
           ),
         ),
-        const SizedBox(height: 26),
-        Text(
-          strings.categoriesTitle,
-          style: const TextStyle(
-            color: _forest,
-            fontSize: 19,
-            fontWeight: FontWeight.bold,
-          ),
-        ),
-        const SizedBox(height: 14),
+        const SizedBox(height: 24),
+        Text(strings.categoriesTitle, style: const TextStyle(color: _forest, fontSize: 19, fontWeight: FontWeight.bold)),
+        const SizedBox(height: 12),
         GridView.builder(
-          shrinkWrap: true,
-          physics: const NeverScrollableScrollPhysics(),
+          shrinkWrap: true, physics: const NeverScrollableScrollPhysics(),
           itemCount: categories.length,
-          gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(
-            crossAxisCount: 2,
-            mainAxisSpacing: 12,
-            crossAxisSpacing: 12,
-            childAspectRatio: 1.45,
-          ),
+          gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2, mainAxisSpacing: 12, crossAxisSpacing: 12, childAspectRatio: 1.55),
           itemBuilder: (context, index) {
-            final category = categories[index];
+            final item = categories[index];
+            final count = _availableRecipes.where((recipe) => recipe.categoryId == item.id).length;
             return Material(
-              color: Colors.white,
-              borderRadius: BorderRadius.circular(18),
+              color: Colors.white, borderRadius: BorderRadius.circular(18),
               child: InkWell(
                 borderRadius: BorderRadius.circular(18),
-                onTap: () {},
+                onTap: () => setState(() { _category = item.id; _query = ''; }),
                 child: Container(
-                  decoration: BoxDecoration(
-                    borderRadius: BorderRadius.circular(18),
-                    border: Border.all(color: _gold.withValues(alpha: 0.45)),
-                  ),
+                  decoration: BoxDecoration(borderRadius: BorderRadius.circular(18), border: Border.all(color: _gold.withValues(alpha: .45))),
                   padding: const EdgeInsets.all(12),
-                  child: Column(
-                    mainAxisAlignment: MainAxisAlignment.center,
-                    children: [
-                      Icon(category.icon, color: _rose, size: 29),
-                      const SizedBox(height: 9),
-                      Text(
-                        category.name,
-                        textAlign: TextAlign.center,
-                        style: const TextStyle(
-                          color: _forest,
-                          fontWeight: FontWeight.w700,
-                          fontSize: 14,
-                        ),
-                      ),
-                    ],
-                  ),
+                  child: Column(mainAxisAlignment: MainAxisAlignment.center, children: [
+                    Icon(item.icon, color: _rose, size: 28),
+                    const SizedBox(height: 7),
+                    Text(item.name, textAlign: TextAlign.center, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700)),
+                    Text('$count', style: const TextStyle(color: Colors.black54, fontSize: 12)),
+                  ]),
                 ),
               ),
             );
           },
         ),
-        const SizedBox(height: 28),
-        Center(
-          child: Text(
-            strings.founder,
-            textAlign: TextAlign.center,
-            style: const TextStyle(
-              color: _forest,
-              fontWeight: FontWeight.w700,
-              fontSize: 13,
-            ),
-          ),
-        ),
+        const SizedBox(height: 24),
+        Row(children: [
+          Expanded(child: Text(_category == null ? _text(widget.locale, 'recipes') : categories.firstWhere((item) => item.id == _category).name,
+            style: const TextStyle(color: _forest, fontSize: 19, fontWeight: FontWeight.bold))),
+          if (_category != null) TextButton(onPressed: () => setState(() => _category = null), child: Text(_text(widget.locale, 'all'))),
+        ]),
+        if (recipes.isEmpty) _EmptyMessage(message: _availableRecipes.isEmpty ? _text(widget.locale, 'notTranslated') : _text(widget.locale, 'emptySearch'))
+        else ...recipes.map((recipe) => _RecipeTile(
+          recipe: recipe,
+          locale: widget.locale,
+          isFavorite: _favorites.contains(recipe.id),
+          onTap: () => _openRecipe(recipe),
+          onFavoriteTap: () => _toggleFavorite(recipe),
+        )),
+        const SizedBox(height: 24),
+        Center(child: Text(strings.founder, textAlign: TextAlign.center, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700))),
       ],
     );
   }
 
-  Widget _buildSettings(AppLocalizations strings) {
-    return ListView(
-      padding: const EdgeInsets.all(20),
-      children: [
-        Text(
-          strings.settingsTitle,
-          style: const TextStyle(
-            color: _forest,
-            fontSize: 21,
-            fontWeight: FontWeight.bold,
-          ),
-        ),
-        const SizedBox(height: 8),
-        Text(strings.languageHelp),
-        const SizedBox(height: 18),
-        DropdownButtonFormField<String>(
-          value: widget.locale.languageCode,
-          decoration: InputDecoration(
-            labelText: strings.language,
-            filled: true,
-            fillColor: Colors.white,
-            border: OutlineInputBorder(
-              borderRadius: BorderRadius.circular(14),
-            ),
-          ),
-          items: _supportedLocales.map((locale) {
-            final code = locale.languageCode;
-            return DropdownMenuItem<String>(
-              value: code,
-              child: Text(_languageNames[code]!),
-            );
-          }).toList(),
-          onChanged: (code) {
-            if (code != null) widget.onLanguageChanged(code);
-          },
-        ),
-        const SizedBox(height: 28),
-        Center(
-          child: Text(
-            strings.founder,
-            textAlign: TextAlign.center,
-            style: const TextStyle(
-              color: _forest,
-              fontWeight: FontWeight.w700,
-            ),
-          ),
-        ),
-      ],
-    );
+  Widget _favoritesPage(AppLocalizations strings) {
+    final recipes = _filteredRecipes(favoritesOnly: true);
+    return ListView(padding: const EdgeInsets.all(18), children: [
+      Text(strings.favoritesTitle, style: const TextStyle(color: _forest, fontSize: 21, fontWeight: FontWeight.bold)),
+      const SizedBox(height: 12),
+      if (recipes.isEmpty) _EmptyMessage(message: _text(widget.locale, 'noFavorites'))
+      else ...recipes.map((recipe) => _RecipeTile(
+        recipe: recipe, locale: widget.locale, isFavorite: true,
+        onTap: () => _openRecipe(recipe), onFavoriteTap: () => _toggleFavorite(recipe),
+      )),
+      const SizedBox(height: 24),
+      Center(child: Text(strings.founder, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700))),
+    ]);
   }
+
+  Widget _settings(AppLocalizations strings) => ListView(padding: const EdgeInsets.all(20), children: [
+    Text(strings.settingsTitle, style: const TextStyle(color: _forest, fontSize: 21, fontWeight: FontWeight.bold)),
+    const SizedBox(height: 8),
+    Text(strings.languageHelp),
+    const SizedBox(height: 18),
+    DropdownButtonFormField<String>(
+      initialValue: widget.locale.languageCode,
+      decoration: InputDecoration(labelText: strings.language, filled: true, fillColor: Colors.white, border: OutlineInputBorder(borderRadius: BorderRadius.circular(14))),
+      items: _supportedLocales.map((locale) => DropdownMenuItem(value: locale.languageCode, child: Text(_languageNames[locale.languageCode]!))).toList(),
+      onChanged: (code) { if (code != null) widget.onLanguageChanged(code); },
+    ),
+    const SizedBox(height: 28),
+    Center(child: Text(strings.founder, textAlign: TextAlign.center, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700))),
+  ]);
 }
 
-class _RecipeCategory {
-  const _RecipeCategory(this.name, this.icon);
-
+class _Category {
+  const _Category(this.id, this.name, this.icon);
+  final String id;
   final String name;
   final IconData icon;
 }
 
-class _PlaceholderPage extends StatelessWidget {
-  const _PlaceholderPage({
-    required this.icon,
-    required this.title,
-    required this.subtitle,
-  });
-
-  final IconData icon;
-  final String title;
-  final String subtitle;
+class _RecipeTile extends StatelessWidget {
+  const _RecipeTile({required this.recipe, required this.locale, required this.isFavorite, required this.onTap, required this.onFavoriteTap});
+  final Recipe recipe;
+  final Locale locale;
+  final bool isFavorite;
+  final VoidCallback onTap;
+  final VoidCallback onFavoriteTap;
 
   @override
   Widget build(BuildContext context) {
-    return Center(
-      child: Padding(
-        padding: const EdgeInsets.all(28),
-        child: Column(
-          mainAxisSize: MainAxisSize.min,
-          children: [
-            Icon(icon, color: _rose, size: 48),
-            const SizedBox(height: 14),
-            Text(
-              title,
-              textAlign: TextAlign.center,
-              style: const TextStyle(
-                color: _forest,
-                fontSize: 20,
-                fontWeight: FontWeight.bold,
-              ),
-            ),
-            const SizedBox(height: 8),
-            Text(
-              subtitle,
-              textAlign: TextAlign.center,
-              style: const TextStyle(color: Colors.black54),
-            ),
-          ],
+    final data = recipe.translationFor(locale.languageCode)!;
+    return Card(
+      color: Colors.white, margin: const EdgeInsets.only(bottom: 11),
+      shape: RoundedRectangleBorder(borderRadius: BorderRadius.circular(17)),
+      child: ListTile(
+        onTap: onTap,
+        contentPadding: const EdgeInsets.symmetric(horizontal: 15, vertical: 7),
+        leading: Container(
+          width: 52, height: 52,
+          decoration: BoxDecoration(color: _cream, borderRadius: BorderRadius.circular(13)),
+          child: const Icon(Icons.restaurant, color: _rose, size: 27),
+        ),
+        title: Text(data.name, style: const TextStyle(color: _forest, fontWeight: FontWeight.bold)),
+        subtitle: Text(data.description, maxLines: 2, overflow: TextOverflow.ellipsis),
+        trailing: IconButton(
+          tooltip: _text(locale, isFavorite ? 'remove' : 'save'),
+          onPressed: onFavoriteTap,
+          icon: Icon(isFavorite ? Icons.favorite : Icons.favorite_border, color: _rose),
         ),
       ),
     );
   }
+}
+
+class RecipeDetailsPage extends StatelessWidget {
+  const RecipeDetailsPage({super.key, required this.recipe, required this.locale, required this.isFavorite, required this.onFavoriteTap});
+  final Recipe recipe;
+  final Locale locale;
+  final bool isFavorite;
+  final VoidCallback onFavoriteTap;
+
+  @override
+  Widget build(BuildContext context) {
+    final data = recipe.translationFor(locale.languageCode)!;
+    final strings = AppLocalizations.of(context);
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(data.name),
+        actions: [IconButton(onPressed: onFavoriteTap, icon: Icon(isFavorite ? Icons.favorite : Icons.favorite_border, color: _rose))],
+      ),
+      body: ListView(padding: const EdgeInsets.all(18), children: [
+        Container(
+          height: 150,
+          decoration: BoxDecoration(
+            gradient: const LinearGradient(colors: [_forest, Color(0xFF668477)]),
+            borderRadius: BorderRadius.circular(22),
+          ),
+          child: const Icon(Icons.restaurant_menu, color: _gold, size: 62),
+        ),
+        const SizedBox(height: 16),
+        Text(data.name, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold, color: _forest)),
+        const SizedBox(height: 8),
+        Text(data.description, style: const TextStyle(fontSize: 15)),
+        const SizedBox(height: 16),
+        Wrap(spacing: 9, runSpacing: 9, children: [
+          _InfoChip(label: '${_text(locale, 'prep')}: ${recipe.preparationMinutes} ${_text(locale, 'minutes')}'),
+          _InfoChip(label: '${_text(locale, 'cook')}: ${recipe.cookingMinutes} ${_text(locale, 'minutes')}'),
+          _InfoChip(label: '${recipe.servings} ${_text(locale, 'servings')}'),
+        ]),
+        const SizedBox(height: 22),
+        _Section(title: _text(locale, 'ingredients'), icon: Icons.shopping_basket_outlined, children: data.ingredients.map((item) => _Bullet(text: item)).toList()),
+        _Section(title: _text(locale, 'steps'), icon: Icons.menu_book_outlined, children: data.steps.asMap().entries.map((entry) => _Step(number: entry.key + 1, text: entry.value)).toList()),
+        _Section(title: _text(locale, 'tips'), icon: Icons.lightbulb_outline, children: data.tips.map((item) => _Bullet(text: item, color: _rose)).toList()),
+        const SizedBox(height: 20),
+        Center(child: Text(strings.founder, textAlign: TextAlign.center, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700))),
+      ]),
+    );
+  }
+}
+
+class _InfoChip extends StatelessWidget {
+  const _InfoChip({required this.label});
+  final String label;
+  @override
+  Widget build(BuildContext context) => Chip(
+    label: Text(label), backgroundColor: Colors.white,
+    side: BorderSide(color: _gold.withValues(alpha: .55)),
+  );
+}
+
+class _Section extends StatelessWidget {
+  const _Section({required this.title, required this.icon, required this.children});
+  final String title;
+  final IconData icon;
+  final List<Widget> children;
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 18),
+    child: Column(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      Row(children: [Icon(icon, color: _rose), const SizedBox(width: 8), Text(title, style: const TextStyle(color: _forest, fontSize: 18, fontWeight: FontWeight.bold))]),
+      const SizedBox(height: 9),
+      ...children,
+    ]),
+  );
+}
+
+class _Bullet extends StatelessWidget {
+  const _Bullet({required this.text, this.color = _forest});
+  final String text;
+  final Color color;
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsetsDirectional.only(start: 4, bottom: 8),
+    child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      Padding(padding: const EdgeInsets.only(top: 7), child: Icon(Icons.circle, size: 7, color: color)),
+      const SizedBox(width: 9),
+      Expanded(child: Text(text, style: const TextStyle(height: 1.5))),
+    ]),
+  );
+}
+
+class _Step extends StatelessWidget {
+  const _Step({required this.number, required this.text});
+  final int number;
+  final String text;
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.only(bottom: 11),
+    child: Row(crossAxisAlignment: CrossAxisAlignment.start, children: [
+      CircleAvatar(radius: 13, backgroundColor: _forest, child: Text('$number', style: const TextStyle(color: Colors.white, fontSize: 12))),
+      const SizedBox(width: 10),
+      Expanded(child: Text(text, style: const TextStyle(height: 1.5))),
+    ]),
+  );
+}
+
+class _EmptyMessage extends StatelessWidget {
+  const _EmptyMessage({required this.message});
+  final String message;
+  @override
+  Widget build(BuildContext context) => Padding(
+    padding: const EdgeInsets.symmetric(vertical: 32, horizontal: 18),
+    child: Column(children: [
+      const Icon(Icons.menu_book_outlined, color: _rose, size: 42),
+      const SizedBox(height: 12),
+      Text(message, textAlign: TextAlign.center, style: const TextStyle(color: Colors.black54)),
+    ]),
+  );
 }
