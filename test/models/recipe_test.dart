@@ -121,7 +121,7 @@ void main() {
 
     test('Iraqi catalogue contains the expanded recipe batch', () {
       final iraqiRecipes = starterRecipes.where((recipe) => recipe.categoryId == 'iraqi');
-      expect(iraqiRecipes.length, greaterThanOrEqualTo(55));
+      expect(iraqiRecipes.length, greaterThanOrEqualTo(100));
       for (final recipe in iraqiRecipes) {
         expect(recipe.hasTranslation('ar'), isTrue, reason: recipe.id);
       }
@@ -145,7 +145,7 @@ void main() {
     });
 
     test('catalogue has the expected complete coverage across all six sections', () {
-      expect(starterRecipes.length, greaterThanOrEqualTo(105));
+      expect(starterRecipes.length, greaterThanOrEqualTo(125));
       const categories = ['iraqi', 'eastern', 'western', 'desserts', 'appetizers', 'pastries'];
       for (final category in categories) {
         expect(starterRecipes.where((recipe) => recipe.categoryId == category).length, greaterThanOrEqualTo(category == 'iraqi' ? 55 : 5),
