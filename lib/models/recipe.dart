@@ -33,8 +33,9 @@ class Recipe {
 
   /// True only when the recipe has a translation written for this language.
   bool hasTranslation(String languageCode) {
-    return translations.containsKey(languageCode) ||
-        translations.containsKey(languageCode.split('_').first);
+    final translation = translations[languageCode] ??
+        translations[languageCode.split('_').first];
+    return translation?.isComplete ?? false;
   }
 }
 
@@ -52,4 +53,17 @@ class RecipeTranslation {
   final List<String> ingredients;
   final List<String> steps;
   final List<String> tips;
+
+  /// A translation is available only when every user-facing recipe field
+  /// contains real, non-empty content. This prevents partial translations
+  /// from being presented as complete.
+  bool get isComplete =>
+      name.trim().isNotEmpty &&
+      description.trim().isNotEmpty &&
+      ingredients.isNotEmpty &&
+      ingredients.every((item) => item.trim().isNotEmpty) &&
+      steps.isNotEmpty &&
+      steps.every((item) => item.trim().isNotEmpty) &&
+      tips.isNotEmpty &&
+      tips.every((item) => item.trim().isNotEmpty);
 }
