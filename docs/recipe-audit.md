@@ -52,6 +52,14 @@
 - `iraqi_stuffed_zucchini_rice_meat` — ماء المرق غير مدرج.
 - `iraqi_stuffed_eggplant_rice_meat` — ماء المرق غير مدرج.
 - `iraqi_lamb_tongue_broth` — ماء سلق اللسان غير مدرج.
+- `eastern_egyptian_molokhia` — مرق الدجاج مذكور في الطريقة وغير مفصل في المقادير.
+- `eastern_moroccan_harira` — مرق الطهي مذكور في الطريقة دون إدراجه كمكوّن مستقل.
+- `eastern_moroccan_chicken_tagine` — إضافة قليل من الماء مذكورة في الطريقة وغير مدرجة.
+- `eastern_turkish_imam_bayildi` — ماء الصينية مذكور في الطريقة وغير مدرج.
+- `eastern_turkish_mercimek_kofte` — ماء طهي العدس مذكور في الطريقة وغير مدرج.
+- `eastern_turkish_manti` — ماء السلق مذكور في الطريقة وغير مدرج.
+- `iraqi_lamb_chard_stew_sour` — مرق اللحم مذكور في الطريقة وغير مفصل في المقادير.
+- `iraqi_lamb_quince_stew_sour` — مرق اللحم مذكور في الطريقة وغير مفصل في المقادير.
 
 ## دفعة التوسعة الشرقية الجديدة
 
