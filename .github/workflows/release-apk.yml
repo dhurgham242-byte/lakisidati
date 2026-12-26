@@ -57,19 +57,31 @@ jobs:
               return [(int(x*scale), int(y*scale)) for x,y in points]
           d.rounded_rectangle((18*scale,18*scale,494*scale,494*scale), radius=112*scale,
                               fill="#0E563F", outline="#D6AD55", width=10*scale)
-          # Open cookbook: two warm cream pages with a clear central spine.
-          d.polygon(p([(88,184),(244,218),(244,390),(88,346)]), fill="#FFF3D8")
-          d.polygon(p([(268,218),(424,184),(424,346),(268,390)]), fill="#F3E4C5")
-          d.line(p([(88,184),(244,218),(244,390),(88,346),(88,184)]), fill="#D6AD55", width=8*scale, joint="curve")
-          d.line(p([(268,218),(424,184),(424,346),(268,390),(268,218)]), fill="#D6AD55", width=8*scale, joint="curve")
-          d.line(p([(256,220),(256,385)]), fill="#B88736", width=9*scale)
-          # Page lines and a small leaf above the book.
-          for y in (252,282,312):
-              d.line(p([(119,y),(214,y+20)]), fill="#789487", width=5*scale)
-              d.line(p([(298,y+20),(393,y)]), fill="#789487", width=5*scale)
-          d.arc((190*scale,70*scale,322*scale,198*scale), 205, 335, fill="#D6AD55", width=10*scale)
-          d.ellipse((238*scale,82*scale,268*scale,136*scale), fill="#D6AD55")
-          d.line(p([(253,104),(253,178)]), fill="#D6AD55", width=7*scale)
+          # Clear cooking symbol: a lidded pot with handles, steam and a spoon.
+          # Keep the silhouette bold so it remains recognizable at small launcher sizes.
+          gold = "#D6AD55"
+          cream = "#FFF3D8"
+          d.arc((164*scale,72*scale,226*scale,170*scale), 205, 320, fill=cream, width=12*scale)
+          d.arc((250*scale,52*scale,312*scale,170*scale), 205, 320, fill=gold, width=12*scale)
+          d.arc((336*scale,72*scale,398*scale,170*scale), 205, 320, fill=cream, width=12*scale)
+          # Pot handles.
+          d.rounded_rectangle((72*scale,226*scale,142*scale,296*scale), radius=22*scale,
+                              fill=gold, outline=cream, width=7*scale)
+          d.rounded_rectangle((370*scale,226*scale,440*scale,296*scale), radius=22*scale,
+                              fill=gold, outline=cream, width=7*scale)
+          # Main pot body and base.
+          d.rounded_rectangle((112*scale,206*scale,400*scale,410*scale), radius=48*scale,
+                              fill=cream, outline=gold, width=10*scale)
+          d.rounded_rectangle((96*scale,190*scale,416*scale,238*scale), radius=20*scale,
+                              fill=gold, outline=cream, width=7*scale)
+          d.rounded_rectangle((206*scale,404*scale,306*scale,432*scale), radius=12*scale,
+                              fill=gold)
+          # Lid knob.
+          d.rounded_rectangle((222*scale,166*scale,290*scale,194*scale), radius=12*scale,
+                              fill=cream, outline=gold, width=6*scale)
+          # Small spoon accent at the side of the pot.
+          d.line(p([(346,270),(390,350)]), fill="#0E563F", width=12*scale)
+          d.ellipse((330*scale,248*scale,366*scale,284*scale), fill="#0E563F")
           for density, px in [("mdpi",48),("hdpi",72),("xhdpi",96),("xxhdpi",144),("xxxhdpi",192)]:
               folder = f"android/app/src/main/res/mipmap-{density}"
               os.makedirs(folder, exist_ok=True)
