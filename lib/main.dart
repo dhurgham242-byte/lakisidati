@@ -515,7 +515,6 @@ class _RecipeDetailsPageState extends State<RecipeDetailsPage> {
     final recipe = widget.recipe;
     final locale = widget.locale;
     final data = recipe.translationFor(locale.languageCode)!;
-    final strings = AppLocalizations.of(context);
     return Scaffold(
       appBar: AppBar(
         title: Text(data.name),
