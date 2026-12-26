@@ -39,6 +39,9 @@ const Map<String, Map<String, String>> _ui = {
     'clearSearch': 'مسح البحث',
     'noFavorites': 'لم تحفظي وصفات بعد. اختاري قلب الوصفة لإضافتها هنا.',
     'all': 'كل الوصفات', 'searchResults': 'نتائج البحث',
+    'notifications': 'الإشعارات',
+    'notificationsTitle': 'الإشعارات',
+    'notificationsEmpty': 'لا توجد إشعارات حالياً. ستظهر هنا تنبيهات التطبيق عند توفرها.',
   },
   'en': {
     'recipes': 'Recipes', 'mealType': 'Dish type', 'ingredients': 'Ingredients', 'steps': 'Preparation',
@@ -52,6 +55,9 @@ const Map<String, Map<String, String>> _ui = {
     'clearSearch': 'Clear search',
     'noFavorites': 'No saved recipes yet. Tap a heart to save one here.',
     'all': 'All recipes', 'searchResults': 'Search results',
+    'notifications': 'Notifications',
+    'notificationsTitle': 'Notifications',
+    'notificationsEmpty': 'There are no notifications right now. App alerts will appear here when available.',
   },
   'fr': {
     'recipes': 'Recettes', 'mealType': 'Type de plat', 'ingredients': 'Ingrédients', 'steps': 'Préparation',
@@ -61,6 +67,9 @@ const Map<String, Map<String, String>> _ui = {
     'notTranslated': 'Les recettes ne sont pas encore traduites dans cette langue.',
     'noFavorites': 'Aucune recette enregistrée. Touchez le cœur pour en ajouter.',
     'all': 'Toutes les recettes', 'searchResults': 'Résultats',
+    'notifications': 'Notifications',
+    'notificationsTitle': 'Notifications',
+    'notificationsEmpty': 'Aucune notification pour le moment. Les alertes de l’application apparaîtront ici lorsqu’elles seront disponibles.',
   },
   'tr': {
     'recipes': 'Tarifler', 'mealType': 'Yemek türü', 'ingredients': 'Malzemeler', 'steps': 'Hazırlanışı',
@@ -70,6 +79,9 @@ const Map<String, Map<String, String>> _ui = {
     'notTranslated': 'Bu dilde henüz çevrilmiş tarif yok.',
     'noFavorites': 'Henüz favori tarif yok. Kalbe dokunarak kaydedin.',
     'all': 'Tüm tarifler', 'searchResults': 'Arama sonuçları',
+    'notifications': 'Bildirimler',
+    'notificationsTitle': 'Bildirimler',
+    'notificationsEmpty': 'Şu anda bildirim yok. Uygulama uyarıları kullanılabilir olduğunda burada görünecek.',
   },
   'de': {
     'recipes': 'Rezepte', 'mealType': 'Gerichttyp', 'ingredients': 'Zutaten', 'steps': 'Zubereitung',
@@ -79,6 +91,9 @@ const Map<String, Map<String, String>> _ui = {
     'notTranslated': 'Für diese Sprache gibt es noch keine übersetzten Rezepte.',
     'noFavorites': 'Noch keine Favoriten. Tippe auf das Herz zum Speichern.',
     'all': 'Alle Rezepte', 'searchResults': 'Suchergebnisse',
+    'notifications': 'Benachrichtigungen',
+    'notificationsTitle': 'Benachrichtigungen',
+    'notificationsEmpty': 'Zurzeit gibt es keine Benachrichtigungen. App-Hinweise erscheinen hier, sobald sie verfügbar sind.',
   },
   'es': {
     'recipes': 'Recetas', 'mealType': 'Tipo de plato', 'ingredients': 'Ingredientes', 'steps': 'Preparación',
@@ -88,6 +103,9 @@ const Map<String, Map<String, String>> _ui = {
     'notTranslated': 'Aún no hay recetas traducidas a este idioma.',
     'noFavorites': 'Aún no hay favoritos. Pulsa el corazón para guardar.',
     'all': 'Todas las recetas', 'searchResults': 'Resultados',
+    'notifications': 'Notificaciones',
+    'notificationsTitle': 'Notificaciones',
+    'notificationsEmpty': 'No hay notificaciones por ahora. Las alertas de la aplicación aparecerán aquí cuando estén disponibles.',
   },
   'ku': {
     'recipes': 'چێشتەکان', 'mealType': 'جۆری خواردن', 'ingredients': 'پێکهاتەکان', 'steps': 'ئامادەکردن',
@@ -97,6 +115,9 @@ const Map<String, Map<String, String>> _ui = {
     'notTranslated': 'هێشتا چێشتی وەرگێڕدراو بەردەست نییە.',
     'noFavorites': 'هێشتا چێشتی دڵخوازت نییە.',
     'all': 'هەموو چێشتەکان', 'searchResults': 'ئەنجامی گەڕان',
+    'notifications': 'ئاگادارکردنەوەکان',
+    'notificationsTitle': 'ئاگادارکردنەوەکان',
+    'notificationsEmpty': 'لە ئێستادا هیچ ئاگادارکردنەوەیەک نییە. ئاگادارییەکانی ئەپ لێرە دەردەکەون کاتێک بەردەست بن.',
   },
   'fa': {
     'recipes': 'دستورها', 'mealType': 'نوع غذا', 'ingredients': 'مواد لازم', 'steps': 'طرز تهیه',
@@ -106,6 +127,9 @@ const Map<String, Map<String, String>> _ui = {
     'notTranslated': 'هنوز دستوری به این زبان ترجمه نشده است.',
     'noFavorites': 'هنوز دستور موردعلاقه‌ای ذخیره نکرده‌اید.',
     'all': 'همه دستورها', 'searchResults': 'نتایج جستجو',
+    'notifications': 'اعلان‌ها',
+    'notificationsTitle': 'اعلان‌ها',
+    'notificationsEmpty': 'در حال حاضر اعلانی وجود ندارد. هشدارهای برنامه در صورت فعال‌شدن اینجا نمایش داده می‌شوند.',
   },
 };
 
@@ -240,17 +264,18 @@ class _HomeScreenState extends State<HomeScreen> {
         actions: [
           IconButton(
             tooltip: strings.favorites,
-            onPressed: () => setState(() => _tab = 1),
+            onPressed: () => setState(() => _tab = 2),
             icon: const Icon(Icons.favorite_border, color: _rose),
           ),
         ],
       ),
-      body: _tab == 0 ? _home(strings) : _tab == 1 ? _favoritesPage(strings) : _settings(strings),
+      body: _tab == 0 ? _home(strings) : _tab == 1 ? _notificationsPage() : _tab == 2 ? _favoritesPage(strings) : _settings(strings),
       bottomNavigationBar: NavigationBar(
         selectedIndex: _tab,
         onDestinationSelected: (value) => setState(() => _tab = value),
         destinations: [
           NavigationDestination(icon: const Icon(Icons.home_outlined), selectedIcon: const Icon(Icons.home), label: strings.home),
+          NavigationDestination(icon: const Icon(Icons.notifications_none), selectedIcon: const Icon(Icons.notifications), label: _text(widget.locale, 'notifications')),
           NavigationDestination(icon: const Icon(Icons.favorite_border), selectedIcon: const Icon(Icons.favorite), label: strings.favorites),
           NavigationDestination(icon: const Icon(Icons.tune), label: strings.settings),
         ],
@@ -405,6 +430,18 @@ class _HomeScreenState extends State<HomeScreen> {
       Center(child: Text(strings.founder, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700))),
     ]);
   }
+
+  Widget _notificationsPage() => ListView(
+    padding: const EdgeInsets.all(20),
+    children: [
+      Text(
+        _text(widget.locale, 'notificationsTitle'),
+        style: const TextStyle(color: _forest, fontSize: 21, fontWeight: FontWeight.bold),
+      ),
+      const SizedBox(height: 12),
+      _EmptyMessage(message: _text(widget.locale, 'notificationsEmpty')),
+    ],
+  );
 
   Widget _settings(AppLocalizations strings) => ListView(padding: const EdgeInsets.all(20), children: [
     Text(strings.settingsTitle, style: const TextStyle(color: _forest, fontSize: 21, fontWeight: FontWeight.bold)),
