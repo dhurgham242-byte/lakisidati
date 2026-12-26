@@ -1993,7 +1993,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'appetizer_lentil_soup',
-    categoryId: 'appetizers',
+    categoryId: 'eastern',
     preparationMinutes: 10,
     cookingMinutes: 30,
     servings: 4,
@@ -2202,7 +2202,7 @@ const List<Recipe> starterRecipes = [
     )},
   ),
   Recipe(
-    id: 'iraqi_dibis_rashi', mealType: 'حلويات', categoryId: 'desserts',
+    id: 'iraqi_dibis_rashi', mealType: 'تحضير عراقي', categoryId: 'iraqi',
     preparationMinutes: 5, cookingMinutes: 0, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: 'دبس وراشي', description: 'مزيج عراقي معروف من دبس التمر والطحينية يقدم مع الخبز.',
