@@ -34,9 +34,9 @@ jobs:
       # flutter create also adds a sample widget test for its default counter
       # app. It does not belong to this project and references a nonexistent
       # sample app, so remove only that generated sample.
-      - name: Set Arabic app name and custom launcher icon
+      - name: Set Arabic app name and generate branded launcher PNGs
         run: |
-          mkdir -p android/app/src/main/res/mipmap-anydpi android/app/src/main/res/mipmap-anydpi-v26 android/app/src/main/res/values
+          mkdir -p android/app/src/main/res/values
           cat > android/app/src/main/res/values/strings.xml <<'EOF'
           <resources>
               <string name="app_name">لكِ سيدتي</string>
@@ -44,40 +44,40 @@ jobs:
           EOF
           sed -i 's/android:label="[^"]*"/android:label="@string\/app_name"/' android/app/src/main/AndroidManifest.xml
           sed -i 's/android:icon="[^"]*"/android:icon="@mipmap\/ic_launcher"/' android/app/src/main/AndroidManifest.xml
-          cat > android/app/src/main/res/mipmap-anydpi/ic_launcher.xml <<'EOF'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android"
-              android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-              <path android:fillColor="#0E563F" android:pathData="M0,0h108v108h-108z"/>
-              <path android:fillColor="#C5A36A" android:pathData="M25,48h58v8c0,17 -13,30 -29,30s-29,-13 -29,-30z"/>
-              <path android:fillColor="#C5A36A" android:pathData="M21,42h66v6h-66zM46,34h16v8h-16zM42,30c0,-5 5,-8 12,-8s12,3 12,8z"/>
-              <path android:fillColor="#D6AD55" android:pathData="M19,35c-7,-5 -6,-15 2,-18c4,-8 16,-6 19,1c8,1 10,12 3,17z"/>
-              <path android:fillColor="#C5A36A" android:pathData="M50,18c-5,-7 4,-9 2,-15c8,8 -2,10 4,16z"/>
-          </vector>
-          EOF
-          cat > android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml <<'EOF'
-          <adaptive-icon xmlns:android="http://schemas.android.com/apk/res/android">
-              <background android:drawable="@color/ic_launcher_background"/>
-              <foreground android:drawable="@mipmap/ic_launcher_foreground"/>
-          </adaptive-icon>
-          EOF
-          cat > android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_foreground.xml <<'EOF'
-          <vector xmlns:android="http://schemas.android.com/apk/res/android"
-              android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
-              <path android:fillColor="#C5A36A" android:pathData="M25,48h58v8c0,17 -13,30 -29,30s-29,-13 -29,-30z"/>
-              <path android:fillColor="#C5A36A" android:pathData="M21,42h66v6h-66zM46,34h16v8h-16zM42,30c0,-5 5,-8 12,-8s12,3 12,8z"/>
-              <path android:fillColor="#D6AD55" android:pathData="M19,35c-7,-5 -6,-15 2,-18c4,-8 16,-6 19,1c8,1 10,12 3,17z"/>
-              <path android:fillColor="#C5A36A" android:pathData="M50,18c-5,-7 4,-9 2,-15c8,8 -2,10 4,16z"/>
-          </vector>
-          EOF
-          cat > android/app/src/main/res/values/ic_launcher_background.xml <<'EOF'
-          <resources><color name="ic_launcher_background">#0E563F</color></resources>
-          EOF
-          # Remove Flutter's generated launcher PNGs so they cannot override the custom icon.
-          for density in mdpi hdpi xhdpi xxhdpi xxxhdpi; do
-            mkdir -p "android/app/src/main/res/mipmap-$density"
-            rm -f "android/app/src/main/res/mipmap-$density/ic_launcher.png"
-            cp android/app/src/main/res/mipmap-anydpi/ic_launcher.xml "android/app/src/main/res/mipmap-$density/ic_launcher.xml"
-          done
+          python3 -m pip install --quiet Pillow
+          python3 - <<'PY'
+          from PIL import Image, ImageDraw
+          import os
+          scale = 4
+          size = 512
+          im = Image.new("RGBA", (size*scale, size*scale), (14, 86, 63, 255))
+          d = ImageDraw.Draw(im)
+          def p(points):
+              return [(int(x*scale), int(y*scale)) for x,y in points]
+          d.rounded_rectangle((18*scale,18*scale,494*scale,494*scale), radius=112*scale,
+                              fill="#0E563F", outline="#D6AD55", width=10*scale)
+          # Open cookbook: two warm cream pages with a clear central spine.
+          d.polygon(p([(88,184),(244,218),(244,390),(88,346)]), fill="#FFF3D8")
+          d.polygon(p([(268,218),(424,184),(424,346),(268,390)]), fill="#F3E4C5")
+          d.line(p([(88,184),(244,218),(244,390),(88,346),(88,184)]), fill="#D6AD55", width=8*scale, joint="curve")
+          d.line(p([(268,218),(424,184),(424,346),(268,390),(268,218)]), fill="#D6AD55", width=8*scale, joint="curve")
+          d.line(p([(256,220),(256,385)]), fill="#B88736", width=9*scale)
+          # Page lines and a small leaf above the book.
+          for y in (252,282,312):
+              d.line(p([(119,y),(214,y+20)]), fill="#789487", width=5*scale)
+              d.line(p([(298,y+20),(393,y)]), fill="#789487", width=5*scale)
+          d.arc((190*scale,70*scale,322*scale,198*scale), 205, 335, fill="#D6AD55", width=10*scale)
+          d.ellipse((238*scale,82*scale,268*scale,136*scale), fill="#D6AD55")
+          d.line(p([(253,104),(253,178)]), fill="#D6AD55", width=7*scale)
+          for density, px in [("mdpi",48),("hdpi",72),("xhdpi",96),("xxhdpi",144),("xxxhdpi",192)]:
+              folder = f"android/app/src/main/res/mipmap-{density}"
+              os.makedirs(folder, exist_ok=True)
+              im.resize((px,px), Image.Resampling.LANCZOS).save(os.path.join(folder,"ic_launcher.png"))
+          PY
+          # Remove generated/adaptive XML launchers so Android resolves the branded PNG at every density.
+          rm -f android/app/src/main/res/mipmap-anydpi/ic_launcher.xml
+          rm -f android/app/src/main/res/mipmap-anydpi-v26/ic_launcher.xml
+          rm -f android/app/src/main/res/mipmap-anydpi-v26/ic_launcher_foreground.xml
           grep -n 'android:label\|android:icon' android/app/src/main/AndroidManifest.xml
       - name: Remove generated sample test
         run: rm -f test/widget_test.dart
