@@ -530,17 +530,6 @@ class _EasternCuisinePageState extends State<EasternCuisinePage> {
 
   @override
   Widget build(BuildContext context) {
-    final query = _query.trim().toLowerCase();
-    final filtered = widget.recipes.where((recipe) {
-      final data = recipe.translationFor(widget.locale.languageCode)!;
-      return query.isEmpty ||
-          data.name.toLowerCase().contains(query) ||
-          data.description.toLowerCase().contains(query) ||
-          data.ingredients.any((item) => item.toLowerCase().contains(query));
-    }).toList()
-      ..sort((a, b) => a.translationFor(widget.locale.languageCode)!.name
-          .compareTo(b.translationFor(widget.locale.languageCode)!.name));
-
     const countryOrder = [
       'syria', 'lebanon', 'palestine', 'jordan', 'egypt', 'saudi',
       'yemen', 'morocco', 'tunisia', 'turkey', 'iran', 'unassigned',
