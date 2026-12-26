@@ -669,52 +669,6 @@ class _RecipeDetailsPageState extends State<RecipeDetailsPage> {
   }
 }
 
-class _RecipeArtwork extends StatelessWidget {
-  const _RecipeArtwork({
-    required this.imageUrl,
-    required this.width,
-    required this.height,
-    required this.iconSize,
-  });
-
-  final String? imageUrl;
-  final double width;
-  final double height;
-  final double iconSize;
-
-  @override
-  Widget build(BuildContext context) {
-    final source = imageUrl?.trim();
-    final fallback = Container(
-      width: width,
-      height: height,
-      color: _cream,
-      alignment: Alignment.center,
-      child: Icon(Icons.restaurant_menu, color: _rose, size: iconSize),
-    );
-
-    if (source == null || source.isEmpty) return fallback;
-
-    final image = source.startsWith('https://') || source.startsWith('http://')
-        ? Image.network(
-            source,
-            width: width,
-            height: height,
-            fit: BoxFit.cover,
-            errorBuilder: (_, __, ___) => fallback,
-          )
-        : Image.asset(
-            source,
-            width: width,
-            height: height,
-            fit: BoxFit.cover,
-            errorBuilder: (_, __, ___) => fallback,
-          );
-
-    return SizedBox(width: width, height: height, child: image);
-  }
-}
-
 class _Section extends StatelessWidget {
   const _Section({required this.title, required this.icon, required this.children});
   final String title;
