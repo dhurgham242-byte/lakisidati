@@ -483,6 +483,20 @@ class EasternCuisinePage extends StatefulWidget {
 
 class _EasternCuisinePageState extends State<EasternCuisinePage> {
   String _query = '';
+  late Set<String> _favorites;
+
+  @override
+  void initState() {
+    super.initState();
+    _favorites = Set<String>.from(widget.favorites);
+  }
+
+  void _toggleFavorite(Recipe recipe) {
+    setState(() {
+      if (!_favorites.add(recipe.id)) _favorites.remove(recipe.id);
+    });
+    widget.onFavoriteTap(recipe);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -570,9 +584,9 @@ class _EasternCuisinePageState extends State<EasternCuisinePage> {
                               child: _RecipeTile(
                                 recipe: groups[country]![i],
                                 locale: widget.locale,
-                                isFavorite: widget.favorites.contains(groups[country]![i].id),
+                                isFavorite: _favorites.contains(groups[country]![i].id),
                                 onTap: () => widget.onRecipeTap(groups[country]![i]),
-                                onFavoriteTap: () => widget.onFavoriteTap(groups[country]![i]),
+                                onFavoriteTap: () => _toggleFavorite(groups[country]![i]),
                                 sequenceNumber: i + 1,
                               ),
                             ),
@@ -610,6 +624,20 @@ class CategoryRecipesPage extends StatefulWidget {
 
 class _CategoryRecipesPageState extends State<CategoryRecipesPage> {
   String _query = '';
+  late Set<String> _favorites;
+
+  @override
+  void initState() {
+    super.initState();
+    _favorites = Set<String>.from(widget.favorites);
+  }
+
+  void _toggleFavorite(Recipe recipe) {
+    setState(() {
+      if (!_favorites.add(recipe.id)) _favorites.remove(recipe.id);
+    });
+    widget.onFavoriteTap(recipe);
+  }
 
   @override
   Widget build(BuildContext context) {
@@ -692,9 +720,9 @@ class _CategoryRecipesPageState extends State<CategoryRecipesPage> {
                       return _RecipeTile(
                         recipe: recipe,
                         locale: widget.locale,
-                        isFavorite: widget.favorites.contains(recipe.id),
+                        isFavorite: _favorites.contains(recipe.id),
                         onTap: () => widget.onRecipeTap(recipe),
-                        onFavoriteTap: () => widget.onFavoriteTap(recipe),
+                        onFavoriteTap: () => _toggleFavorite(recipe),
                         sequenceNumber: index + 1,
                       );
                     },
