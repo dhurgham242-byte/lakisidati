@@ -613,10 +613,6 @@ class _EasternCuisinePageState extends State<EasternCuisinePage> {
               separatorBuilder: (_, __) => const SizedBox(height: 10),
               itemBuilder: (context, index) {
                 final country = countries[index];
-                final countryRecipes = filtered
-                    .where((recipe) =>
-                        (recipe.countryId ?? 'unassigned') == country)
-                    .toList();
                 final allCountryRecipes = widget.recipes
                     .where((recipe) =>
                         (recipe.countryId ?? 'unassigned') == country)
