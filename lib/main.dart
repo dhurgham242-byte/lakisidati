@@ -5,10 +5,10 @@ import 'data/recipe_catalog.dart';
 import 'l10n/app_localizations.dart';
 import 'models/recipe.dart';
 
-const Color _forest = Color(0xFF24624F);
-const Color _rose = Color(0xFFD17D8D);
-const Color _cream = Color(0xFFF5FAF7);
-const Color _gold = Color(0xFFE0B85F);
+const Color _forest = Color(0xFF0E563F);
+const Color _rose = Color(0xFFD6AD55);
+const Color _cream = Color(0xFFFFF9ED);
+const Color _gold = Color(0xFFD6AD55);
 
 const List<Locale> _supportedLocales = [
   Locale('ar'), Locale('en'), Locale('fr'), Locale('tr'),
@@ -159,7 +159,7 @@ class _LakiSidatiAppState extends State<LakiSidatiApp> {
         scaffoldBackgroundColor: _cream,
         cardTheme: const CardThemeData(color: Colors.white, elevation: 1),
         colorScheme: ColorScheme.fromSeed(
-          seedColor: _forest, primary: _forest, secondary: _rose, surface: _cream,
+          seedColor: _forest, primary: _forest, secondary: _gold, surface: _cream,
         ),
       ),
       home: HomeScreen(locale: _locale, onLanguageChanged: _changeLanguage),
