@@ -80,6 +80,12 @@
 - دراسة عن الوجبات المنزلية السورية التقليدية: https://najfnr.com/home/article/download/390/288
 - دراسة عن أطباق لبنان التقليدية ومكوناتها: https://pmc.ncbi.nlm.nih.gov/articles/PMC7702163/
 - مرجع عام للتقاليد الغذائية في بلاد الشام والمغرب العربي: https://www.al-bab.com/special-topics/food-and-recipes
+- وزارة السياحة المغربية، الأطباق المغربية وحريرة وزعلوك وطاجين: https://www.visitmorocco.com/en/travel-info/food-drinks
+- هيئة السياحة التونسية، البريك واللبلابي: https://www.tourismtunisia.com/eat-like-a-local-5-essential-tunisian-dishes-to-try/
+- اليونسكو، المنسف في الأردن وتراثه الثقافي: https://ich.unesco.org/en/RL/al-mansaf-in-jordan-a-festive-banquet-and-its-social-and-cultural-meanings-01849
+- بوابة السياحة المصرية، الكشري والفول والملوخية: https://www.experienceegypt.eg/files/Nile%20Valley-Eng.pdf
+- Encyclopaedia Iranica، طبق الفسنجان الفارسي: https://www.iranicaonline.org/articles/fesanjan/
+- وزارة الصحة التركية، مرجع المطبخ التركي وأطباقه: https://hsgm.saglik.gov.tr/depo/birimler/saglikli-beslenme-ve-hareketli-hayat-db/Dokumanlar/Ingilizce_Yayinlar/Turkish_Cuisisne.pdf
 
 ## دفعة التوسعة الثانية لبقية الأقسام
 
