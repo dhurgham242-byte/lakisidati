@@ -30,6 +30,7 @@ const Map<String, String> _languageNames = {
 
 const Map<String, Map<String, String>> _ui = {
   'ar': {
+    'beverages': 'المشروبات',
     'recipes': 'الوصفات', 'mealType': 'نوع الطبق', 'ingredients': 'المقادير', 'steps': 'طريقة التحضير',
     'tips': 'نصائح وأسرار', 'prep': 'التحضير', 'cook': 'الطبخ',
     'minutes': 'دقيقة', 'servings': 'أشخاص', 'save': 'إضافة للمفضلة',
@@ -47,6 +48,7 @@ const Map<String, Map<String, String>> _ui = {
     'notificationsEmpty': 'لا توجد إشعارات حالياً. ستظهر هنا تنبيهات التطبيق عند توفرها.',
   },
   'en': {
+    'beverages': 'Beverages',
     'recipes': 'Recipes', 'mealType': 'Dish type', 'ingredients': 'Ingredients', 'steps': 'Preparation',
     'tips': 'Tips & secrets', 'prep': 'Prep', 'cook': 'Cook',
     'minutes': 'min', 'servings': 'servings', 'save': 'Add to favorites',
@@ -63,6 +65,7 @@ const Map<String, Map<String, String>> _ui = {
     'notificationsEmpty': 'There are no notifications right now. App alerts will appear here when available.',
   },
   'fr': {
+    'beverages': 'Boissons',
     'recipes': 'Recettes', 'mealType': 'Type de plat', 'ingredients': 'Ingrédients', 'steps': 'Préparation',
     'tips': 'Conseils', 'prep': 'Préparation', 'cook': 'Cuisson',
     'minutes': 'min', 'servings': 'personnes', 'save': 'Ajouter aux favoris',
@@ -75,6 +78,7 @@ const Map<String, Map<String, String>> _ui = {
     'notificationsEmpty': 'Aucune notification pour le moment. Les alertes de l’application apparaîtront ici lorsqu’elles seront disponibles.',
   },
   'tr': {
+    'beverages': 'İçecekler',
     'recipes': 'Tarifler', 'mealType': 'Yemek türü', 'ingredients': 'Malzemeler', 'steps': 'Hazırlanışı',
     'tips': 'İpuçları', 'prep': 'Hazırlık', 'cook': 'Pişirme',
     'minutes': 'dk', 'servings': 'kişilik', 'save': 'Favorilere ekle',
@@ -87,6 +91,7 @@ const Map<String, Map<String, String>> _ui = {
     'notificationsEmpty': 'Şu anda bildirim yok. Uygulama uyarıları kullanılabilir olduğunda burada görünecek.',
   },
   'de': {
+    'beverages': 'Getränke',
     'recipes': 'Rezepte', 'mealType': 'Gerichttyp', 'ingredients': 'Zutaten', 'steps': 'Zubereitung',
     'tips': 'Tipps', 'prep': 'Vorbereitung', 'cook': 'Kochzeit',
     'minutes': 'Min.', 'servings': 'Portionen', 'save': 'Zu Favoriten',
@@ -99,6 +104,7 @@ const Map<String, Map<String, String>> _ui = {
     'notificationsEmpty': 'Zurzeit gibt es keine Benachrichtigungen. App-Hinweise erscheinen hier, sobald sie verfügbar sind.',
   },
   'es': {
+    'beverages': 'Bebidas',
     'recipes': 'Recetas', 'mealType': 'Tipo de plato', 'ingredients': 'Ingredientes', 'steps': 'Preparación',
     'tips': 'Consejos', 'prep': 'Preparación', 'cook': 'Cocción',
     'minutes': 'min', 'servings': 'porciones', 'save': 'Añadir a favoritos',
@@ -111,6 +117,7 @@ const Map<String, Map<String, String>> _ui = {
     'notificationsEmpty': 'No hay notificaciones por ahora. Las alertas de la aplicación aparecerán aquí cuando estén disponibles.',
   },
   'ku': {
+    'beverages': 'خواردنەوەکان',
     'recipes': 'چێشتەکان', 'mealType': 'جۆری خواردن', 'ingredients': 'پێکهاتەکان', 'steps': 'ئامادەکردن',
     'tips': 'ئامۆژگاری', 'prep': 'ئامادەکردن', 'cook': 'لێنان',
     'minutes': 'خولەک', 'servings': 'کەس', 'save': 'زیادکردن بۆ دڵخوازەکان',
@@ -123,6 +130,7 @@ const Map<String, Map<String, String>> _ui = {
     'notificationsEmpty': 'لە ئێستادا هیچ ئاگادارکردنەوەیەک نییە. ئاگادارییەکانی ئەپ لێرە دەردەکەون کاتێک بەردەست بن.',
   },
   'fa': {
+    'beverages': 'نوشیدنی‌ها',
     'recipes': 'دستورها', 'mealType': 'نوع غذا', 'ingredients': 'مواد لازم', 'steps': 'طرز تهیه',
     'tips': 'نکته‌ها', 'prep': 'آماده‌سازی', 'cook': 'پخت',
     'minutes': 'دقیقه', 'servings': 'نفر', 'save': 'افزودن به علاقه‌مندی‌ها',
@@ -312,6 +320,7 @@ class _HomeScreenState extends State<HomeScreen> {
       _Category('desserts', strings.desserts, Icons.cake_outlined),
       _Category('pastries', strings.pastries, Icons.bakery_dining_outlined),
       _Category('appetizers', strings.appetizers, Icons.tapas_outlined),
+      _Category('beverages', _text(widget.locale, 'beverages'), Icons.local_cafe_outlined),
     ];
     final recipes = _filteredRecipes();
     return ListView(
@@ -537,17 +546,17 @@ class _EasternCuisinePageState extends State<EasternCuisinePage> {
       'yemen', 'morocco', 'tunisia', 'turkey', 'iran', 'unassigned',
     ];
     const countryNames = {
-      'syria': 'سورية',
-      'lebanon': 'لبنان',
-      'palestine': 'فلسطين',
-      'jordan': 'الأردن',
-      'egypt': 'مصر',
-      'saudi': 'السعودية',
-      'yemen': 'اليمن',
-      'morocco': 'المغرب',
-      'tunisia': 'تونس',
-      'turkey': 'تركيا',
-      'iran': 'إيران',
+      'syria': 'أكلات سورية',
+      'lebanon': 'أكلات لبنانية',
+      'palestine': 'أكلات فلسطينية',
+      'jordan': 'أكلات أردنية',
+      'egypt': 'أكلات مصرية',
+      'saudi': 'أكلات سعودية',
+      'yemen': 'أكلات يمنية',
+      'morocco': 'أكلات مغربية',
+      'tunisia': 'أكلات تونسية',
+      'turkey': 'أكلات تركية',
+      'iran': 'أكلات إيرانية',
       'unassigned': 'بانتظار توثيق البلد',
     };
     final countries = countryOrder
@@ -631,13 +640,6 @@ class _EasternCuisinePageState extends State<EasternCuisinePage> {
                       countryNames[country] ?? country,
                       style: const TextStyle(
                         color: _ink, fontSize: 17, fontWeight: FontWeight.w800,
-                      ),
-                    ),
-                    subtitle: Padding(
-                      padding: const EdgeInsets.only(top: 5),
-                      child: Text(
-                        '${_query.isEmpty ? allCountryRecipes.length : countryRecipes.length} ${_text(widget.locale, 'recipeCountLabel')}',
-                        style: const TextStyle(color: _muted, fontWeight: FontWeight.w600),
                       ),
                     ),
                     trailing: const Icon(Icons.chevron_right, color: _gold, size: 28),
