@@ -661,6 +661,7 @@ class _EasternCuisinePageState extends State<EasternCuisinePage> {
         ],
       ),
     );
+  }
 }
 
 class CategoryRecipesPage extends StatefulWidget {
