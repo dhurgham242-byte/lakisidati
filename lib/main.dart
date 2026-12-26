@@ -183,6 +183,7 @@ class _LakiSidatiAppState extends State<LakiSidatiApp> {
       ),
       theme: ThemeData(
         useMaterial3: true,
+        brightness: Brightness.dark,
         scaffoldBackgroundColor: _cream,
         appBarTheme: const AppBarTheme(backgroundColor: _cream, foregroundColor: _ink, elevation: 0),
         textTheme: const TextTheme(
@@ -197,12 +198,14 @@ class _LakiSidatiAppState extends State<LakiSidatiApp> {
         ),
         navigationBarTheme: const NavigationBarThemeData(
           backgroundColor: _surface,
-          indicatorColor: Color(0xFFDCE6DD),
+          indicatorColor: Color(0xFF315344),
           labelTextStyle: WidgetStatePropertyAll(TextStyle(color: _ink, fontWeight: FontWeight.w600)),
         ),
         cardTheme: const CardThemeData(color: _surface, elevation: 1),
+        dividerColor: Color(0xFF45685A),
         colorScheme: ColorScheme.fromSeed(
-          seedColor: _forest, primary: _forest, secondary: _gold, surface: _cream,
+          brightness: Brightness.dark,
+          seedColor: _forest, primary: _gold, secondary: _gold, surface: _surface,
         ),
       ),
       home: HomeScreen(locale: _locale, onLanguageChanged: _changeLanguage),
