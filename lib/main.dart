@@ -348,7 +348,6 @@ class _HomeScreenState extends State<HomeScreen> {
           gridDelegate: const SliverGridDelegateWithFixedCrossAxisCount(crossAxisCount: 2, mainAxisSpacing: 12, crossAxisSpacing: 12, childAspectRatio: 1.55),
           itemBuilder: (context, index) {
             final item = categories[index];
-            final count = _availableRecipes.where((recipe) => recipe.categoryId == item.id).length;
             return Material(
               color: _surface, borderRadius: BorderRadius.circular(18),
               child: InkWell(
