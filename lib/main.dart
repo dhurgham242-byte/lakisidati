@@ -32,6 +32,7 @@ const Map<String, Map<String, String>> _ui = {
     'minutes': 'دقيقة', 'servings': 'أشخاص', 'save': 'إضافة للمفضلة',
     'remove': 'إزالة من المفضلة', 'emptySearch': 'لم نعثر على وصفات مطابقة.',
     'notTranslated': 'لا تتوفر وصفات مترجمة إلى هذه اللغة حالياً.',
+    'measureNote': 'القياس المعتمد: الكوب المعياري 250 مل، الملعقة الكبيرة 15 مل، والملعقة الصغيرة 5 مل. تُستخدم الأوزان بالغرام أو الكيلوغرام، والسوائل بالملليلتر أو اللتر، والعدد عند الحاجة.',
     'noFavorites': 'لم تحفظي وصفات بعد. اختاري قلب الوصفة لإضافتها هنا.',
     'all': 'كل الوصفات', 'searchResults': 'نتائج البحث',
   },
@@ -485,7 +486,6 @@ class _RecipeTile extends StatelessWidget {
           ),
         ),
         title: Text(data.name, style: const TextStyle(color: _forest, fontWeight: FontWeight.bold)),
-        subtitle: Text(data.description, maxLines: 2, overflow: TextOverflow.ellipsis),
         trailing: IconButton(
           tooltip: _text(locale, isFavorite ? 'remove' : 'save'),
           onPressed: onFavoriteTap,
@@ -530,33 +530,27 @@ class _RecipeDetailsPageState extends State<RecipeDetailsPage> {
         ],
       ),
       body: ListView(padding: const EdgeInsets.all(18), children: [
-        ClipRRect(
-          borderRadius: BorderRadius.circular(22),
-          child: _RecipeArtwork(
-            imageUrl: recipe.imageUrl,
-            width: double.infinity,
-            height: 190,
-            iconSize: 62,
-          ),
+        _Section(
+          title: _text(locale, 'ingredients'),
+          icon: Icons.shopping_basket_outlined,
+          children: [
+            Text(
+              _text(locale, 'measureNote'),
+              style: const TextStyle(color: Colors.black54, height: 1.45),
+            ),
+            const SizedBox(height: 12),
+            ...data.ingredients.map((item) => _Bullet(text: item)),
+          ],
         ),
-        const SizedBox(height: 16),
-        Text(data.name, style: const TextStyle(fontSize: 24, fontWeight: FontWeight.bold, color: _forest)),
-        const SizedBox(height: 8),
-        Text(data.description, style: const TextStyle(fontSize: 15)),
-        const SizedBox(height: 16),
-        Wrap(spacing: 9, runSpacing: 9, children: [
-          if (recipe.mealType != null && locale.languageCode == 'ar')
-            _InfoChip(label: '${_text(locale, 'mealType')}: ${recipe.mealType}'),
-          _InfoChip(label: '${_text(locale, 'prep')}: ${recipe.preparationMinutes} ${_text(locale, 'minutes')}'),
-          _InfoChip(label: '${_text(locale, 'cook')}: ${recipe.cookingMinutes} ${_text(locale, 'minutes')}'),
-          _InfoChip(label: '${recipe.servings} ${_text(locale, 'servings')}'),
-        ]),
-        const SizedBox(height: 22),
-        _Section(title: _text(locale, 'ingredients'), icon: Icons.shopping_basket_outlined, children: data.ingredients.map((item) => _Bullet(text: item)).toList()),
-        _Section(title: _text(locale, 'steps'), icon: Icons.menu_book_outlined, children: data.steps.asMap().entries.map((entry) => _Step(number: entry.key + 1, text: entry.value)).toList()),
-        _Section(title: _text(locale, 'tips'), icon: Icons.lightbulb_outline, children: data.tips.map((item) => _Bullet(text: item, color: _rose)).toList()),
-        const SizedBox(height: 20),
-        Center(child: Text(strings.founder, textAlign: TextAlign.center, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700))),
+        _Section(
+          title: _text(locale, 'steps'),
+          icon: Icons.menu_book_outlined,
+          children: data.steps
+              .asMap()
+              .entries
+              .map((entry) => _Step(number: entry.key + 1, text: entry.value))
+              .toList(),
+        ),
       ]),
     );
   }
