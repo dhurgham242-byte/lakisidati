@@ -827,8 +827,8 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_samoon',
-    mealType: 'خبز',
-    categoryId: 'iraqi',
+    mealType: 'معجنات',
+    categoryId: 'pastries',
     preparationMinutes: 25,
     cookingMinutes: 18,
     servings: 8,
@@ -841,11 +841,10 @@ const List<Recipe> starterRecipes = [
         tips: ['تختلف كمية الماء حسب نوع الطحين؛ أضيفيه تدريجياً.', 'سخني صينية الخبز مسبقاً للحصول على قاع جيد النضج.'],
       ),
     },
-  ),
-  Recipe(
+ Recipe(
     id: 'iraqi_tannour_bread',
-    mealType: 'خبز',
-    categoryId: 'iraqi',
+    mealType: 'معجنات',
+    categoryId: 'pastries',
     preparationMinutes: 30,
     cookingMinutes: 15,
     servings: 8,
@@ -858,11 +857,10 @@ const List<Recipe> starterRecipes = [
         tips: ['لا تجعلي العجينة قاسية؛ العجينة اللينة أسهل في الفرد.', 'راقبي الخبز لأن حرارة الفرن العالية تجعله ينضج بسرعة.'],
       ),
     },
-  ),
-  Recipe(
+ Recipe(
     id: 'iraqi_kleicha_dates',
-    mealType: 'حلويات تراثية',
-    categoryId: 'iraqi',
+    mealType: 'معجنات',
+    categoryId: 'pastries',
     preparationMinutes: 45,
     cookingMinutes: 20,
     servings: 20,
@@ -876,10 +874,10 @@ const List<Recipe> starterRecipes = [
       ),
     },
   ),
-  Recipe(
+    },Recipe(
     id: 'iraqi_kahi',
-    mealType: 'فطور وحلويات',
-    categoryId: 'iraqi',
+    mealType: 'معجنات',
+    categoryId: 'pastries',
     preparationMinutes: 50,
     cookingMinutes: 20,
     servings: 6,
@@ -892,11 +890,11 @@ const List<Recipe> starterRecipes = [
         tips: ['إراحة العجين تسهّل فرده دون تمزق.', 'لا تضعي القطر قبل التقديم حتى يحتفظ الكاهي بقرمشته.'],
       ),
     },
-  ),
+  )  },
   Recipe(
     id: 'iraqi_zarda',
-    mealType: 'حلويات تراثية',
-    categoryId: 'iraqi',
+    mealType: 'حلويات',
+    categoryId: 'desserts',
     preparationMinutes: 5,
     cookingMinutes: 35,
     servings: 6,
@@ -910,10 +908,11 @@ const List<Recipe> starterRecipes = [
       ),
     },
   ),
-  Recipe(
+  ),
+ Recipe(
     id: 'iraqi_pumpkin_halawa',
-    mealType: 'حلويات تراثية',
-    categoryId: 'iraqi',
+    mealType: 'حلويات',
+    categoryId: 'desserts',
     preparationMinutes: 15,
     cookingMinutes: 35,
     servings: 6,
@@ -926,11 +925,11 @@ const List<Recipe> starterRecipes = [
         tips: ['لا تكثري الماء عند سلق القرع لأنه يطلق سوائله بنفسه.', 'اضبطي السكر بعد تذوق القرع؛ فحلاوته تختلف حسب النوع.'],
       ),
     },
-  ),
-  Recipe(
+  )),
+  RecRecipe(
     id: 'iraqi_date_sesame_balls',
     mealType: 'حلويات',
-    categoryId: 'iraqi',
+    categoryId: 'desserts',
     preparationMinutes: 20,
     cookingMinutes: 5,
     servings: 15,
@@ -943,11 +942,10 @@ const List<Recipe> starterRecipes = [
         tips: ['اتركي السمسم يبرد قبل استخدامه حتى لا يلين التمر كثيراً.', 'يمكن حفظ الكرات في وعاء محكم داخل الثلاجة.'],
       ),
     },
-  ),
-  Recipe(
+  ) Recipe(
     id: 'iraqi_turshi',
-    mealType: 'مخللات',
-    categoryId: 'iraqi',
+    mealType: 'مقبلات',
+    categoryId: 'appetizers',
     preparationMinutes: 25,
     cookingMinutes: 5,
     servings: 10,
@@ -960,11 +958,10 @@ const List<Recipe> starterRecipes = [
         tips: ['استخدمي مرطباناً نظيفاً وجافاً وأدوات نظيفة عند إخراج الطرشي.', 'احفظي هذا النوع في الثلاجة ولا تتركيه في حرارة الغرفة؛ تخلصي منه إذا ظهرت رائحة أو عفن غير طبيعي.'],
       ),
     },
-  ),
   Recipe(
     id: 'iraqi_turnip_pickle',
-    mealType: 'مخللات',
-    categoryId: 'iraqi',
+    mealType: 'مقبلات',
+    categoryId: 'appetizers',
     preparationMinutes: 15,
     cookingMinutes: 5,
     servings: 8,
@@ -977,11 +974,10 @@ const List<Recipe> starterRecipes = [
         tips: ['قطعي الشلغم بسماكة متقاربة حتى يتخلل بالتساوي.', 'استخدمي ملعقة نظيفة وجافة عند التقديم واحفظيه مبرداً.'],
       ),
     },
-  ),
   Recipe(
     id: 'iraqi_beet_pickle',
-    mealType: 'مخللات',
-    categoryId: 'iraqi',
+    mealType: 'مقبلات',
+    categoryId: 'appetizers',
     preparationMinutes: 10,
     cookingMinutes: 30,
     servings: 8,
@@ -994,6 +990,7 @@ const List<Recipe> starterRecipes = [
         tips: ['لا تطيلي سلق الشمندر حتى لا يتفتت عند التقطيع.', 'يجب أن يغطي المحلول الشرائح بالكامل.'],
       ),
     },
+  )    },
   ),
   Recipe(
     id: 'iraqi_red_lentil_kubba',
@@ -1300,13 +1297,10 @@ const List<Recipe> starterRecipes = [
         ingredients: ['700 غرام لحم غنم بالعظم', 'بصلتان', 'حبتا طماطم', 'حبتا بطاطا', 'ملعقة معجون طماطم', 'ملعقتان زيت', 'ملح وفلفل وبهارات', '5 أكواب ماء', 'خبز تنور أو خبز يابس مقطع'],
         steps: ['حمري البصل بالزيت ثم أضيفي اللحم وقلبيه حتى يتغير لونه.', 'أضيفي الطماطم ومعجونها والبهارات والماء.', 'اطهي اللحم على نار هادئة حتى يطرى، ثم أضيفي البطاطا حتى تنضج.', 'قطعي الخبز في طبق تقديم عميق.', 'اسكبي المرق تدريجياً فوق الخبز ثم وزعي اللحم والخضار.', 'اتركي الخبز يتشرب قليلاً وقدمي الطبق ساخناً.'],
         tips: ['أضيفي المرق بالتدريج حتى لا يصبح الخبز سائلاً أكثر من اللازم.', 'يمكن تعديل نوع الخبز وكمية المرق بحسب قوام الخبز المستخدم.'],
-      ),
-    },
-  ),
-  Recipe(
+      ),Recipe(
     id: 'iraqi_thin_bread',
-    mealType: 'خبز ومعجنات',
-    categoryId: 'iraqi',
+    mealType: 'معجنات',
+    categoryId: 'pastries',
     preparationMinutes: 25,
     cookingMinutes: 15,
     servings: 8,
@@ -1319,11 +1313,11 @@ const List<Recipe> starterRecipes = [
         tips: ['راحة العجين تسهل فرده دون انكماش.', 'لا تتركي الرغيف طويلاً على الصاج حتى لا يصبح قاسياً.'],
       ),
     },
-  ),
-  Recipe(
+  )  ),
+ Recipe(
     id: 'iraqi_najafi_dhina',
-    mealType: 'حلويات تراثية',
-    categoryId: 'iraqi',
+    mealType: 'حلويات',
+    categoryId: 'desserts',
     preparationMinutes: 15,
     cookingMinutes: 35,
     servings: 10,
@@ -1336,11 +1330,11 @@ const List<Recipe> starterRecipes = [
         tips: ['أضيفي السائل تدريجياً لتجنب التكتل.', 'تختلف درجة الحلاوة والقوام بين الوصفات المنزلية؛ عدلي الدبس والسكر حسب الرغبة.'],
       ),
     },
-  ),
-  Recipe(
+  )),
+    }Recipe(
     id: 'iraqi_flour_halawa',
     mealType: 'حلويات',
-    categoryId: 'iraqi',
+    categoryId: 'desserts',
     preparationMinutes: 10,
     cookingMinutes: 20,
     servings: 5,
@@ -1353,11 +1347,10 @@ const List<Recipe> starterRecipes = [
         tips: ['حمصي الدقيق على نار هادئة حتى لا يحترق.', 'يمكن تعديل كمية الشراب للحصول على قوام أطرى أو أكثر تماسكاً.'],
       ),
     },
-  ),
-  Recipe(
+  ) Recipe(
     id: 'iraqi_walnut_kleicha',
-    mealType: 'حلويات ومعجنات',
-    categoryId: 'iraqi',
+    mealType: 'معجنات',
+    categoryId: 'pastries',
     preparationMinutes: 50,
     cookingMinutes: 20,
     servings: 20,
@@ -1371,10 +1364,11 @@ const List<Recipe> starterRecipes = [
       ),
     },
   ),
-  Recipe(
+    },
+Recipe(
     id: 'iraqi_naranj_marmalade',
-    mealType: 'مربيات ومؤونة',
-    categoryId: 'iraqi',
+    mealType: 'حلويات',
+    categoryId: 'desserts',
     preparationMinutes: 40,
     cookingMinutes: 60,
     servings: 12,
@@ -1387,11 +1381,11 @@ const List<Recipe> starterRecipes = [
         tips: ['تذوقي قطعة بعد النقع لتقدير المرارة قبل إعداد القطر.', 'للتخزين الطويل استخدمي طريقة تعليب موثوقة ومعقمة؛ هذه الوصفة المنزلية تحفظ في الثلاجة.'],
       ),
     },
-  ),
-  Recipe(
+  ) },
+  ),Recipe(
     id: 'iraqi_cucumber_pickle',
-    mealType: 'مخللات',
-    categoryId: 'iraqi',
+    mealType: 'مقبلات',
+    categoryId: 'appetizers',
     preparationMinutes: 15,
     cookingMinutes: 5,
     servings: 8,
@@ -1404,11 +1398,10 @@ const List<Recipe> starterRecipes = [
         tips: ['اختاري خياراً صغيراً متماسكاً للحصول على قرمشة أفضل.', 'احفظي المخلل في الثلاجة واستخدمي أدوات نظيفة عند التقديم.'],
       ),
     },
-  ),
   Recipe(
     id: 'iraqi_eggplant_pickle',
-    mealType: 'مخللات ومقبلات',
-    categoryId: 'iraqi',
+    mealType: 'مقبلات',
+    categoryId: 'appetizers',
     preparationMinutes: 25,
     cookingMinutes: 15,
     servings: 8,
@@ -1421,6 +1414,7 @@ const List<Recipe> starterRecipes = [
         tips: ['لا تفرطي في سلق الباذنجان حتى لا يتهرى.', 'يجب أن يبقى الباذنجان مغموراً بالمحلول ويحفظ مبرداً.'],
       ),
     },
+  )  },
   ),
 
   Recipe(
@@ -1677,11 +1671,10 @@ const List<Recipe> starterRecipes = [
         tips: ["يجب أن تبرد الحشوة قبل الاستعمال.","اقلي قطعة اختبار للتأكد من تماسك العجينة."],
       ),
     },
-  ),
   Recipe(
     id: 'iraqi_sambusak_meat',
-    categoryId: 'iraqi',
-    mealType: 'معجنات ومقبلات',
+    categoryId: 'pastries',
+    mealType: 'معجنات',
     preparationMinutes: 40,
     cookingMinutes: 20,
     servings: 8,
@@ -1695,9 +1688,10 @@ const List<Recipe> starterRecipes = [
       ),
     },
   ),
+  ),
   Recipe(
     id: 'iraqi_sweet_semolina',
-    categoryId: 'iraqi',
+    categoryId: 'desserts',
     mealType: 'حلويات',
     preparationMinutes: 10,
     cookingMinutes: 25,
@@ -1711,11 +1705,10 @@ const List<Recipe> starterRecipes = [
         tips: ["حمّصي السميد بهدوء كي لا يحترق.","أضيفي القطر تدريجياً للتحكم بالقوام."],
       ),
     },
-  ),
-  Recipe(
+  ),Recipe(
     id: 'iraqi_zalabia',
-    categoryId: 'iraqi',
-    mealType: 'حلويات شعبية',
+    categoryId: 'desserts',
+    mealType: 'حلويات',
     preparationMinutes: 45,
     cookingMinutes: 20,
     servings: 6,
@@ -1728,11 +1721,11 @@ const List<Recipe> starterRecipes = [
         tips: ["اختبري حرارة الزيت بقطرة عجين.","لا تكدّسي القطع في المقلاة."],
       ),
     },
-  ),
+  )  ),
   Recipe(
     id: 'iraqi_date_cookies',
-    categoryId: 'iraqi',
-    mealType: 'حلويات ومعجنات',
+    categoryId: 'desserts',
+    mealType: 'حلويات',
     preparationMinutes: 35,
     cookingMinutes: 18,
     servings: 8,
@@ -1746,9 +1739,9 @@ const List<Recipe> starterRecipes = [
       ),
     },
   ),
-  Recipe(
+  RecipRecipe(
     id: 'iraqi_date_cake',
-    categoryId: 'iraqi',
+    categoryId: 'desserts',
     mealType: 'حلويات',
     preparationMinutes: 20,
     cookingMinutes: 35,
@@ -1762,11 +1755,10 @@ const List<Recipe> starterRecipes = [
         tips: ["لا تفرطي في خلط العجين بعد إضافة الدقيق.","يتغير وقت الخَبز حسب القالب والفرن."],
       ),
     },
-  ),
-  Recipe(
+  )eRecipe(
     id: 'iraqi_sesame_bread_rings',
-    categoryId: 'iraqi',
-    mealType: 'خبز ومعجنات',
+    categoryId: 'pastries',
+    mealType: 'معجنات',
     preparationMinutes: 45,
     cookingMinutes: 18,
     servings: 8,
@@ -1779,11 +1771,10 @@ const List<Recipe> starterRecipes = [
         tips: ["لا تجعلي الحلقات سميكة جداً.","يمكن تحميص السمسم تحميصاً خفيفاً."],
       ),
     },
-  ),
-  Recipe(
+  )  ReciRecipe(
     id: 'iraqi_pickled_lemon',
-    categoryId: 'iraqi',
-    mealType: 'مخللات',
+    categoryId: 'appetizers',
+    mealType: 'مقبلات',
     preparationMinutes: 25,
     cookingMinutes: 0,
     servings: 10,
@@ -1796,10 +1787,9 @@ const List<Recipe> starterRecipes = [
         tips: ["هذه وصفة حفظ مبردة وليست تعليباً للتخزين على الرف.","استعملي أدوات نظيفة وتخلّصي منه عند ظهور عفن أو رائحة غير طبيعية."],
       ),
     },
-  ),
   Recipe(
     id: 'iraqi_roasted_eggplant_dip',
-    categoryId: 'iraqi',
+    categoryId: 'appetizers',
     mealType: 'مقبلات',
     preparationMinutes: 15,
     cookingMinutes: 30,
@@ -1813,7 +1803,7 @@ const List<Recipe> starterRecipes = [
         tips: ["صفّي الباذنجان لتجنب القوام المائي.","أضيفي الطحينية والليمون تدريجياً."],
       ),
     },
-  ),
+  )),
   Recipe(
     id: 'iraqi_lamb_liver_sandwich',
     categoryId: 'iraqi',
@@ -2216,9 +2206,8 @@ const List<Recipe> starterRecipes = [
       steps: ['ضعي الدجاج والبصل والماء في قدر واتركيه يغلي مع إزالة الرغوة.', 'أضيفي الجزر والكرفس والتوابل واطهي حتى ينضج الدجاج تماماً.', 'ارفعي الدجاج وفتتيه بعد أن يبرد قليلاً.', 'أضيفي الرز إلى المرق واطهي حتى يلين.', 'أعيدي الدجاج وقدمي الشوربة ساخنة مع البقدونس.'],
       tips: ['تأكدي من نضج الدجاج تماماً.', 'خففي كثافة الشوربة بمرق ساخن عند الحاجة.'],
     )},
-  ),
-  Recipe(
-    id: 'iraqi_dibis_rashi', mealType: 'حلوى شعبية', categoryId: 'iraqi',
+ Recipe(
+    id: 'iraqi_dibis_rashi', mealType: 'حلويات', categoryId: 'desserts',
     preparationMinutes: 5, cookingMinutes: 0, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: 'دبس وراشي', description: 'مزيج عراقي معروف من دبس التمر والطحينية يقدم مع الخبز.',
@@ -2226,9 +2215,9 @@ const List<Recipe> starterRecipes = [
       steps: ['ضعي دبس التمر في طبق.', 'أضيفي الطحينية تدريجياً وحرّكي حتى يتجانس المزيج.', 'أضيفي قليلاً من الماء الدافئ إذا كان القوام كثيفاً جداً.', 'زيّني بالسمسم أو الجوز وقدميه مع الخبز.'],
       tips: ['ابدئي بكمية قليلة من الطحينية وعدّلي حسب الذوق.', 'استخدمي راشياً طازجاً وحرّكيه قبل القياس.'],
     )},
-  ),
+  )},
   Recipe(
-    id: 'iraqi_date_tahini_balls', mealType: 'حلوى شعبية', categoryId: 'iraqi',
+    id: 'iraqi_date_tahini_balls', mealType: 'حلويات', categoryId: 'desserts',
     preparationMinutes: 20, cookingMinutes: 0, servings: 6,
     translations: {'ar': RecipeTranslation(
       name: 'كرات التمر بالراشي', description: 'حلوى منزلية من التمر والطحينية والسمسم أو المكسرات.',
@@ -2237,8 +2226,8 @@ const List<Recipe> starterRecipes = [
       tips: ['لينّي التمر الجاف بقليل من الماء ثم جففيه.', 'أضيفي الطحينية تدريجياً حتى لا يطرى الخليط أكثر من اللازم.'],
     )},
   ),
-  Recipe(
-    id: 'iraqi_kleicha_coconut', mealType: 'معجنات وحلويات', categoryId: 'iraqi',
+  )Recipe(
+    id: 'iraqi_kleicha_coconut', mealType: 'معجنات', categoryId: 'pastries',
     preparationMinutes: 45, cookingMinutes: 18, servings: 8,
     translations: {'ar': RecipeTranslation(
       name: 'كليجة بجوز الهند', description: 'كليجة منزلية بعجينة هشة وحشوة جوز الهند والسكر والهيل.',
@@ -2246,9 +2235,10 @@ const List<Recipe> starterRecipes = [
       steps: ['اخلطي الدقيق والخميرة والسكر والملح وافركي الزبدة بالدقيق.', 'أضيفي الحليب تدريجياً واعجني ثم اتركي العجينة ترتاح 30 دقيقة.', 'اخلطي جوز الهند والسكر والهيل.', 'قسمي العجينة وافرديها وضعي الحشوة ثم أغلقيها.', 'ادهني القطع بالبيض واخبزيها على 180 درجة حتى تصبح ذهبية.'],
       tips: ['أضيفي الحليب تدريجياً بحسب امتصاص الدقيق.', 'اتركي الكليجة تبرد قبل حفظها بعلبة محكمة.'],
     )},
+  )
   ),
-  Recipe(
-    id: 'iraqi_ameh_sweet', mealType: 'حلوى شعبية', categoryId: 'iraqi',
+  RRecipe(
+    id: 'iraqi_ameh_sweet', mealType: 'حلويات', categoryId: 'desserts',
     preparationMinutes: 10, cookingMinutes: 25, servings: 6,
     translations: {'ar': RecipeTranslation(
       name: 'حلاوة الطحين بالدبس', description: 'حلوى دافئة من الطحين والدهن ودبس التمر بقوام كثيف.',
@@ -2256,9 +2246,9 @@ const List<Recipe> starterRecipes = [
       steps: ['حمّصي الطحين بقدر على نار هادئة مع التحريك حتى تفوح رائحته.', 'أضيفي الزيت وحرّكي حتى يتشرب الطحين الدهون.', 'امزجي الدبس بالماء الساخن وأضيفيه تدريجياً بحذر مع التحريك.', 'أضيفي الهيل والملح وواصلي التقليب حتى يتماسك الخليط.', 'قدميه دافئاً مع السمسم أو الجوز.'],
       tips: ['لا تتركي الطحين دون تحريك حتى لا يحترق.', 'أضيفي السائل تدريجياً لتجنب التكتل.'],
     )},
-  ),
-  Recipe(
-    id: 'iraqi_eggplant_tahini', mealType: 'مقبلات', categoryId: 'iraqi',
+  )
+  ReRecipe(
+    id: 'iraqi_eggplant_tahini', mealType: 'مقبلات', categoryId: 'appetizers',
     preparationMinutes: 15, cookingMinutes: 25, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: 'باذنجان مشوي بالراشي', description: 'غموس باذنجان مشوي ممزوج بالطحينية والليمون والثوم.',
@@ -2266,8 +2256,7 @@ const List<Recipe> starterRecipes = [
       steps: ['اثقبي الباذنجان واشويه بفرن 220 درجة حتى يطرى اللب.', 'اتركيه يبرد وانزعي القشرة ثم صفي اللب من السوائل.', 'اهرسي اللب وأضيفي الطحينية والليمون والثوم والملح.', 'أضيفي الماء البارد تدريجياً حتى يصبح القوام كريمياً.', 'زيّنيه بزيت الزيتون والبقدونس وقدميه.'],
       tips: ['صفي الباذنجان جيداً كي لا يصبح الغموس مائياً.', 'عدّلي الليمون والطحينية حسب حجم الباذنجان.'],
     )},
-  ),
-  Recipe(
+  )  Recipe(
     id: 'iraqi_mixed_vegetable_stew', mealType: 'مرق', categoryId: 'iraqi',
     preparationMinutes: 20, cookingMinutes: 40, servings: 5,
     translations: {'ar': RecipeTranslation(
@@ -2597,9 +2586,8 @@ const List<Recipe> starterRecipes = [
       steps: ['اغسلي الرز وانقعيه ثم صفيه.', 'قلّبي البصل واللحم بالزيت حتى ينضج اللحم.', 'أضيفي الرز والبهارات والمكسرات ونصف كوب ماء واطهيه نصف نضج ثم برديه.', 'تبّلي الدجاج من الداخل والخارج.', 'احشي التجويف دون ضغط وأغلقيه بخيط مطبخ.', 'اخبزي الدجاج مغطى على 180 درجة ثم اكشفيه للتحمير حتى ينضج تماماً.'],
       tips: ['لا تملئي التجويف لأن الرز يتمدد.', 'يجب أن تبلغ حرارة الدجاج والحشوة 74 درجة مئوية.'],
     )},
-  ),
-  Recipe(
-    id: 'iraqi_meat_flatbread', mealType: 'معجنات شعبية', categoryId: 'iraqi',
+  ),Recipe(
+    id: 'iraqi_meat_flatbread', mealType: 'معجنات', categoryId: 'pastries',
     preparationMinutes: 35, cookingMinutes: 18, servings: 6,
     translations: {'ar': RecipeTranslation(
       name: 'لحم بعجين', description: 'عجينة رقيقة تعلوها خلطة اللحم المفروم والطماطم والبصل.',
@@ -2607,9 +2595,9 @@ const List<Recipe> starterRecipes = [
       steps: ['اخلطي الطحين والخميرة والسكر والملح ثم أضيفي الزيت والماء واعجني.', 'غطي العجينة واتركيها تختمر 30–40 دقيقة.', 'اخلطي اللحم مع البصل والطماطم والفلفل والبهارات.', 'قسمي العجينة وافرديها دوائر رقيقة.', 'وزعي الحشوة بطبقة رقيقة.', 'اخبزي على 220 درجة حتى ينضج اللحم وتتحمر الحواف.'],
       tips: ['صفي الطماطم حتى لا تبتل العجينة.', 'وزعي الحشوة بالتساوي لضمان نضج اللحم.'],
     )},
-  ),
+  )  ),
   Recipe(
-    id: 'iraqi_tabag_bread', mealType: 'خبز', categoryId: 'iraqi',
+    id: 'iraqi_tabag_bread', mealType: 'معجنات', categoryId: 'pastries',
     preparationMinutes: 25, cookingMinutes: 15, servings: 8,
     translations: {'ar': RecipeTranslation(
       name: 'خبز طباق', description: 'خبز منزلي رقيق يطهى على صاج أو مقلاة ثقيلة.',
@@ -2837,9 +2825,8 @@ const List<Recipe> starterRecipes = [
       steps: ['اغسلي العدس وقطعي البصل والجزر.', 'قلّبي البصل والثوم بالزيت ثم أضيفي الجزر والكمون.', 'أضيفي العدس والماء واطهي حتى يلين العدس تماماً.', 'اخلطي الشوربة بالخلاط حتى تصبح ناعمة أو اتركيها بقوامها.', 'أضيفي عصير الليمون والملح والفلفل وقدميها.'],
       tips: ['أضيفي الليمون بعد اكتمال الطهي للمحافظة على نكهته.', 'خففي الشوربة بالماء الساخن إذا أصبحت كثيفة.'],
     )},
-  ),
-  Recipe(
-    id: 'iraqi_sesame_halawa', mealType: 'حلويات', categoryId: 'iraqi',
+ Recipe(
+    id: 'iraqi_sesame_halawa', mealType: 'حلويات', categoryId: 'desserts',
     preparationMinutes: 15, cookingMinutes: 15, servings: 8,
     translations: {'ar': RecipeTranslation(
       name: 'حلاوة السمسم', description: 'حلوى منزلية من الطحينية والسكر والهيل تقدم مقطعة بعد أن تتماسك.',
@@ -2847,6 +2834,7 @@ const List<Recipe> starterRecipes = [
       steps: ['ادهني قالباً صغيراً بورق الزبدة.', 'ضعي السكر والماء والليمون في قدر واتركيها تغلي حتى يصبح القطر كثيفاً.', 'ارفعي القطر عن النار وأضيفي الهيل.', 'أضيفي الطحينية تدريجياً مع التحريك حتى يتماسك الخليط.', 'أضيفي المكسرات واضغطي الخليط في القالب واتركيه يبرد ويتماسك ثم قطعيه.'],
       tips: ['استخدمي طحينية ناعمة جيدة الجودة.', 'تجنبي إضافة الطحينية دفعة واحدة حتى يسهل ضبط القوام.'],
     )},
+  )},
   ),
   Recipe(
     id: 'iraqi_chicken_stuffed_onion', mealType: 'محاشي', categoryId: 'iraqi',
@@ -2946,10 +2934,8 @@ const List<Recipe> starterRecipes = [
       ingredients: ['دجاجة كاملة نحو 1.5 كيلوغرام', 'كوب أرز', '150 غرام لحم مفروم', 'بصلة صغيرة', 'ربع كوب لوز أو صنوبر', 'ملعقتان زيت', 'ملح وفلفل وبهارات', 'ملعقة زبدة', 'نصف كوب ماء'],
       steps: ['اطهي الأرز نصف استواء وصفيه.', 'حمّري البصل واللحم حتى ينضج اللحم ثم أضيفي الأرز والمكسرات والبهارات.', 'جففي الدجاجة وتبليها من الداخل والخارج.', 'احشي التجويف بكمية غير مضغوطة من الحشوة وأغلقي الفتحة.', 'اخبزي الدجاجة في فرن 180 درجة حتى تبلغ حرارة اللحم 74 درجة مئوية، واتركيها ترتاح قبل التقطيع.'],
       tips: ['لا تملئي التجويف بالكامل حتى تنتقل الحرارة إلى الحشوة.', 'افحصي حرارة مركز الحشوة أيضاً، ويجب أن تبلغ 74 درجة مئوية.'],
-    )},
-  ),
-  Recipe(
-    id: 'iraqi_bread_saj', mealType: 'خبز', categoryId: 'iraqi',
+    )}Recipe(
+    id: 'iraqi_bread_saj', mealType: 'معجنات', categoryId: 'pastries',
     preparationMinutes: 25, cookingMinutes: 20, servings: 8,
     translations: {'ar': RecipeTranslation(
       name: 'خبز الصاج', description: 'أرغفة رقيقة من عجينة بسيطة تخبز سريعاً على سطح صاج ساخن.',
@@ -2957,9 +2943,8 @@ const List<Recipe> starterRecipes = [
       steps: ['اخلطي الطحين والخميرة والسكر والملح.', 'أضيفي الزيت والماء تدريجياً واعجني حتى تحصلي على عجينة طرية.', 'غطي العجينة واتركيها تختمر حتى يتضاعف حجمها.', 'قسميها كرات وافردي كل كرة إلى قرص رقيق جداً.', 'اخبزي الأقراص على صاج ساخن مع التقليب حتى تظهر بقع ذهبية.'],
       tips: ['لا تضيفي الماء كله دفعة واحدة فقد تختلف قدرة الطحين على الامتصاص.', 'غطي الأرغفة بعد الخبز حتى تبقى طرية.'],
     )},
-  ),
-  Recipe(
-    id: 'iraqi_bread_khubz_tannour_round', mealType: 'خبز', categoryId: 'iraqi',
+ Recipe(
+    id: 'iraqi_bread_khubz_tannour_round', mealType: 'معجنات', categoryId: 'pastries',
     preparationMinutes: 25, cookingMinutes: 25, servings: 8,
     translations: {'ar': RecipeTranslation(
       name: 'خبز تنور منزلي', description: 'أرغفة منزلية بعجينة مخمرة تخبز بحرارة عالية لتكتسب قشرة ونكهة مميزة.',
@@ -2967,9 +2952,8 @@ const List<Recipe> starterRecipes = [
       steps: ['اخلطي الطحين والخميرة والسكر والملح ثم أضيفي الزيت والماء.', 'اعجني حتى تصبح العجينة ناعمة واتركيها تختمر حتى يتضاعف حجمها.', 'قسمي العجينة كرات واتركيها ترتاح عشر دقائق.', 'افردي كل كرة إلى قرص متوسط السماكة.', 'اخبزي في فرن شديد السخونة على صينية مقلوبة أو حجر خبز حتى ينتفخ الخبز ويتحمر.'],
       tips: ['سخني سطح الخبز مسبقاً جيداً.', 'لا تجعلي الأقراص رقيقة جداً حتى لا تجف.'],
     )},
-  ),
-  Recipe(
-    id: 'iraqi_bread_khubz_abbas', mealType: 'خبز ومخبوزات', categoryId: 'iraqi',
+ Recipe(
+    id: 'iraqi_bread_khubz_abbas', mealType: 'معجنات', categoryId: 'pastries',
     preparationMinutes: 25, cookingMinutes: 20, servings: 8,
     translations: {'ar': RecipeTranslation(
       name: 'خبز العباس', description: 'خبز منزلي طري دائري يزين بالسمسم وحبة البركة ويخبز حتى يتحمر.',
@@ -2977,9 +2961,8 @@ const List<Recipe> starterRecipes = [
       steps: ['اخلطي الطحين والخميرة والسكر والملح.', 'أضيفي الزيت والماء واعجني حتى تتكون عجينة لينة.', 'اتركي العجينة مغطاة حتى يتضاعف حجمها.', 'شكلي أرغفة دائرية واتركيها ترتاح ثم ادهني الوجه بالحليب ورشي السمسم وحبة البركة.', 'اخبزي على 200 درجة حتى يصبح الوجه ذهبياً.'],
       tips: ['يمكن نقش الوجه بالشوكة قبل الخبز.', 'اتركي الخبز يبرد على شبك حتى لا يتكاثف البخار أسفله.'],
     )},
-  ),
-  Recipe(
-    id: 'iraqi_sweet_rice_milk', mealType: 'حلويات', categoryId: 'iraqi',
+  )أسفله.'Recipe(
+    id: 'iraqi_sweet_rice_milk', mealType: 'حلويات', categoryId: 'desserts',
     preparationMinutes: 10, cookingMinutes: 35, servings: 5,
     translations: {'ar': RecipeTranslation(
       name: 'حلاوة الرز العراقية', description: 'حلوى دافئة من الأرز والحليب والسكر والهيل بقوام كريمي.',
@@ -2987,15 +2970,16 @@ const List<Recipe> starterRecipes = [
       steps: ['اغسلي الأرز وانقعيه عشر دقائق ثم صفيه.', 'ضعي الأرز مع كوب ماء واطهي حتى يلين.', 'أضيفي الحليب وواصلي الطهي مع التحريك حتى يصبح الخليط كثيفاً.', 'أضيفي السكر والزبدة والهيل واطهي دقائق إضافية.', 'أطفئي النار وأضيفي ماء الورد وقدميها مزينة بالفستق.'],
       tips: ['حركي باستمرار بعد إضافة الحليب لتجنب الالتصاق.', 'يمكن تعديل القوام بإضافة الحليب الساخن.'],
     )},
-  ),
-  Recipe(
-    id: 'iraqi_date_syrup_pudding', mealType: 'حلويات', categoryId: 'iraqi',
+  )خRecipe(
+    id: 'iraqi_date_syrup_pudding', mealType: 'حلويات', categoryId: 'desserts',
     preparationMinutes: 5, cookingMinutes: 20, servings: 5,
     translations: {'ar': RecipeTranslation(
       name: 'حلوى الدبس والطحين', description: 'حلوى تقليدية سريعة من دبس التمر والطحين والزيت مع الهيل.',
       ingredients: ['كوب دبس تمر', 'نصف كوب طحين', 'ربع كوب زيت أو زبدة', 'نصف ملعقة صغيرة هيل', 'ملعقتان ماء عند الحاجة', 'جوز للتزيين'],
       steps: ['حمّصي الطحين في قدر على نار هادئة حتى يتغير لونه قليلاً وتظهر رائحته.', 'أضيفي الزيت أو الزبدة وقلّبي حتى يتشرب الطحين الدهن.', 'أضيفي دبس التمر تدريجياً مع التحريك المستمر.', 'أضيفي الهيل والماء عند الحاجة واطهي حتى يتجانس الخليط ويثخن.', 'قدمي الحلوى دافئة وزينيها بالجوز.'],
       tips: ['خففي النار عند إضافة الدبس كي لا يحترق.', 'استخدمي دبساً جيداً واضبطي حلاوته بحسب الرغبة.'],
+    )},
+  )لرغبة.'],
     )},
   ),
   Recipe(
@@ -3015,17 +2999,16 @@ const List<Recipe> starterRecipes = [
       name: 'عجة باذنجان بالأعشاب', description: 'عجة من الباذنجان المطهو والبيض والبقدونس والبصل تقدم ساخنة.',
       ingredients: ['حبة باذنجان متوسطة', '4 بيضات', 'بصلة صغيرة', 'ربع كوب بقدونس', 'ملعقتان طحين', 'ملح وفلفل', 'ملعقتان زيت'],
       steps: ['قطعي الباذنجان مكعبات صغيرة واطهيه بقليل من الزيت حتى يلين.', 'اخفقي البيض مع الطحين والملح والفلفل.', 'أضيفي الباذنجان والبصل والبقدونس إلى خليط البيض.', 'اسكبي المزيج في مقلاة مدهونة واطهي على نار هادئة حتى يتماسك القاع.', 'اقلبي العجة أو أكملي نضجها تحت الشواية حتى ينضج الوسط.'],
-      tips: ['قطعي الباذنجان صغيراً حتى ينضج بسرعة.', 'استخدمي مقلاة غير لاصقة لتسهيل التقليب.'],
-    )},
-  ),
-  Recipe(
-    id: 'iraqi_chickpea_fritters', mealType: 'فطور ومقبلات', categoryId: 'iraqi',
+      tips: ['قطعي الباذنجان صغيراً حتى ينضج بسرعة.', 'استخدمي مقلاة غير لاصقة لتسهيل التRecipe(
+    id: 'iraqi_chickpea_fritters', mealType: 'مقبلات', categoryId: 'appetizers',
     preparationMinutes: 20, cookingMinutes: 15, servings: 6,
     translations: {'ar': RecipeTranslation(
       name: 'فلافل الحمص العراقية', description: 'أقراص حمص منقوع مطحون مع الأعشاب والثوم تقلى حتى تصبح مقرمشة.',
       ingredients: ['كوبان حمص يابس منقوع 12 ساعة ومصفى', 'بصلة صغيرة', '3 فصوص ثوم', 'حزمة بقدونس صغيرة', 'نصف حزمة كزبرة', 'ملعقة صغيرة كمون', 'ملح وفلفل', 'ملعقة صغيرة بيكربونات تضاف قبل القلي', 'زيت للقلي'],
       steps: ['اطحني الحمص المنقوع مع البصل والثوم والأعشاب حتى يصبح الخليط خشناً متماسكاً.', 'أضيفي الكمون والملح والفلفل وامزجي جيداً.', 'اتركي الخليط في الثلاجة نصف ساعة.', 'أضيفي البيكربونات وشكلي أقراصاً صغيرة.', 'اقلي على دفعات في زيت ساخن حتى تنضج الأقراص من الداخل وتصبح ذهبية.'],
       tips: ['لا تستخدمي الحمص المعلب لهذه الطريقة لأن قوامه رطب.', 'لا تزدحمي المقلاة، وتأكدي من نضج القلب قبل التقديم.'],
+    )},
+  ) التقديم.'],
     )},
   ),
   Recipe(
@@ -3035,11 +3018,8 @@ const List<Recipe> starterRecipes = [
       name: 'باقلاء بالدهن والخبز', description: 'باقلاء مسلوقة تقدم مع الدهن أو الزيت والليمون والخبز كفطور مشبع.',
       ingredients: ['كوبان باقلاء يابسة منقوعة طوال الليل', 'فصا ثوم', 'ملح وكمون', 'عصير ليمونة', 'ملعقتان زيت أو دهن', 'رغيف خبز للتقديم', 'بقدونس مفروم'],
       steps: ['اغسلي الباقلاء المنقوعة وضعيها في قدر مع ماء جديد.', 'اطهيها حتى تلين تماماً مع إزالة الرغوة عند ظهورها.', 'اهرسي جزءاً بسيطاً منها للحصول على قوام كثيف واتركي الباقي حباً.', 'أضيفي الثوم والكمون والملح وعصير الليمون.', 'اسكبي الزيت أو الدهن فوقها وزيني بالبقدونس وقدميها مع الخبز.'],
-      tips: ['يمكن استخدام قدر الضغط لتقليل وقت السلق مع اتباع تعليمات الجهاز.', 'احتفظي بالباقلاء المطبوخة مبردة خلال ساعتين من الطهي.'],
-    )},
-  ),
-  Recipe(
-    id: 'iraqi_pickled_cauliflower', mealType: 'مخللات', categoryId: 'iraqi',
+      tips: ['يمكن استخدام قدر الضغط لتقليل وقت السلق مع اتباع تعليمات الجهاز.', 'احتفظي بالباقلاء المطبوخة مبردة خلال ساعتين من الRecipe(
+    id: 'iraqi_pickled_cauliflower', mealType: 'مقبلات', categoryId: 'appetizers',
     preparationMinutes: 20, cookingMinutes: 0, servings: 10,
     translations: {'ar': RecipeTranslation(
       name: 'طرشي القرنابيط', description: 'مخلل قرنابيط وجزر وفلفل في محلول خل وملح يحفظ مبرداً.',
@@ -3047,15 +3027,16 @@ const List<Recipe> starterRecipes = [
       steps: ['اغسلي الخضار وجففيها جيداً وقطعيها قطعاً متقاربة.', 'ضعي الخضار والثوم في مرطبان نظيف مخصص للأغذية.', 'اخلطي الماء والخل والملح حتى يذوب الملح تماماً.', 'اسكبي المحلول حتى يغمر الخضار بالكامل وأغلقي المرطبان.', 'ضعيه في الثلاجة واتركيه عدة أيام حتى تتطور النكهة، واستخدمي ملعقة نظيفة عند التقديم.'],
       tips: ['هذه وصفة مخلل مبرد وليست تعليباً للتخزين بدرجة الغرفة.', 'احفظيه في الثلاجة دائماً وتخلصي منه عند ظهور عفن أو رائحة غير طبيعية.'],
     )},
-  ),
   Recipe(
-    id: 'iraqi_roasted_pepper_tomato', mealType: 'مقبلات', categoryId: 'iraqi',
+    id: 'iraqi_roasted_pepper_tomato', mealType: 'مقبلات', categoryId: 'appetizers',
     preparationMinutes: 15, cookingMinutes: 20, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: 'سلطة فلفل وطماطم مشوية', description: 'فلفل وطماطم مشوية مفرومة مع الثوم والليمون وزيت الزيتون.',
       ingredients: ['3 حبات فلفل حلو', 'حبتا طماطم', 'فصا ثوم', 'ملعقتان زيت زيتون', 'عصير نصف ليمونة', 'ملح', 'بقدونس مفروم'],
       steps: ['اشوي الفلفل والطماطم في الفرن أو على الشواية حتى تلين القشرة وتتحمر.', 'ضعي الفلفل في وعاء مغطى دقائق ثم انزعي القشرة والبذور.', 'قشري الطماطم وافرمي الخضار فرماً متوسطاً.', 'أضيفي الثوم والليمون والزيت والملح والبقدونس.', 'اخلطي وقدمي السلطة باردة أو بدرجة حرارة الغرفة.'],
       tips: ['اتركي الخضار تبرد قبل تقشيرها لتسهيل إزالة القشرة.', 'لا تتركي السلطة خارج الثلاجة أكثر من ساعتين.'],
+    )},
+  )ثر من ساعتين.'],
     )},
   ),
   Recipe(id:'iraqi_green_bean_tomato_stew',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:45,servings:5,translations:{'ar':RecipeTranslation(name:'مرق لوبيا خضراء بالطماطم',description:'مرق منزلي من اللوبيا الخضراء والطماطم والثوم يقدم مع الرز.',ingredients:['500 غرام لوبيا خضراء مقطعة','بصلة مفرومة','3 حبات طماطم مبشورة','ملعقة معجون طماطم','3 فصوص ثوم','ملعقتان زيت','ملح وفلفل وكركم','3 أكواب ماء'],steps:['اغسلي اللوبيا وقطعي أطرافها.','شوحي البصل بالزيت ثم أضيفي الثوم.','أضيفي الطماطم ومعجونها والتوابل واتركي الصلصة تتسبك.','أضيفي اللوبيا والماء واطبخي على نار هادئة حتى تلين.','اضبطي الملح وقدمي المرق مع الرز.'],tips:['لا تطهي اللوبيا أكثر من اللازم حتى تحتفظ بقوامها.','يمكن إضافة مكعبات بطاطا صغيرة.'])}),
@@ -3065,20 +3046,8 @@ const List<Recipe> starterRecipes = [
   Recipe(id:'iraqi_lentil_rice_onion',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'تمن بالعدس',description:'طبق منزلي مشبع من الأرز والعدس مع البصل المحمر.',ingredients:['كوب أرز','نصف كوب عدس بني','بصلتان شرائح','3 ملاعق زيت','ملح وكمون وفلفل','3 أكواب ماء تقريباً'],steps:['اسلقي العدس حتى يلين جزئياً ثم صفيه.','حمري البصل بالزيت حتى يصبح ذهبياً واحتفظي بقسم منه.','أضيفي الأرز والعدس والملح والكمون.','أضيفي الماء الساخن واتركي القدر يغلي ثم خففي النار.','غطيه حتى ينضج الأرز وقدميه بالبصل المحمر.'],tips:['لا تتركي العدس يتهرى قبل إضافته.','يقدم مع اللبن أو السلطة.'])}),
   Recipe(id:'iraqi_chicken_chickpea_rice',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:55,servings:5,translations:{'ar':RecipeTranslation(name:'تمن بالدجاج والحمص',description:'أرز متبل بالدجاج والحمص المطبوخ في مرق عطري.',ingredients:['500 غرام دجاج','كوبان أرز','كوب حمص مسلوق','بصلة','ملعقة معجون طماطم','ملعقتان زيت','هيل وقرفة وبهارات وملح','مرق دجاج'],steps:['اسلقي الدجاج حتى ينضج وتصل حرارته الداخلية إلى 74 درجة مئوية واحتفظي بالمرق.','شوحي البصل وأضيفي المعجون والبهارات.','أضيفي الحمص والدجاج وقلبي.','أضيفي الأرز والمرق الساخن بكمية تناسب نوع الأرز.','اطبخي حتى ينضج الأرز واتركيه يرتاح قبل التقديم.'],tips:['استخدمي الحمص المسلوق مسبقاً.','اتركي الأرز مغطى 10 دقائق بعد النضج.'])}),
   Recipe(id:'iraqi_pumpkin_lamb_soup',mealType:'شوربة',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:45,servings:5,translations:{'ar':RecipeTranslation(name:'شوربة القرع باللحم',description:'شوربة دافئة من القرع واللحم والبصل بمرق خفيف.',ingredients:['300 غرام لحم غنم مكعبات','500 غرام قرع','بصلة','جزرة','ملعقة زيت','ملح وفلفل وكمون','5 أكواب ماء'],steps:['اسلقي اللحم حتى يقترب من النضج.','أضيفي البصل والجزر والقرع والزيت والتوابل.','اطبخي حتى ينضج اللحم والقرع.','اهرسي جزءاً من القرع داخل القدر لقوام أغنى.','اضبطي الملح وقدميها ساخنة.'],tips:['أبقي بعض قطع القرع كاملة للقوام.','يمكن إعدادها بالدجاج مع تقليل وقت الطهي.'])}),
-  Recipe(id:'iraqi_barley_chicken_vegetable_soup',mealType:'شوربة',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:50,servings:5,translations:{'ar':RecipeTranslation(name:'شوربة الحنطة بالدجاج والخضار',description:'شوربة حنطة مع الدجاج والجزر والكرفس لوجبة شتوية.',ingredients:['نصف كوب حنطة منقوعة','400 غرام دجاج','جزرة مكعبات','عود كرفس','بصلة','ملح وفلفل وكمون','6 أكواب ماء'],steps:['اغسلي الحنطة المنقوعة.','اطبخي الدجاج والحنطة والبصل في الماء حتى يقترب الدجاج من النضج.','أضيفي الجزر والكرفس والتوابل حتى تلين الحنطة.','قطعي الدجاج بعد التأكد من نضجه وحرارته الداخلية 74 درجة مئوية.','أعيديه إلى الشوربة واضبطي القوام.'],tips:['أضيفي ماءً ساخناً إذا اشتدت الشوربة.','النقع المسبق يقلل وقت الطهي.'])}),
-  Recipe(id:'iraqi_fried_eggplant_dibis',mealType:'مقبلات',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:15,servings:4,translations:{'ar':RecipeTranslation(name:'باذنجان مقلي بالدبس',description:'شرائح باذنجان محمرة مع دبس الرمان والثوم والنعناع.',ingredients:['حبتا باذنجان','زيت للقلي','ملعقتان دبس رمان','فص ثوم','عصير ليمون','نعناع يابس وملح'],steps:['قطعي الباذنجان شرائح ورشيه بالملح ثم جففيه.','اقليه أو اشويه حتى يلين ويتحمر.','اخلطي الدبس والثوم والليمون والنعناع والملح.','رتبي الباذنجان واسكبي الصلصة قبل التقديم.'],tips:['أضيفي الصلصة قبل التقديم حتى لا يطرى كثيراً.','الشوي بديل أخف من القلي.'])}),
-  Recipe(id:'iraqi_fava_lemon_salad',mealType:'مقبلات',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:10,servings:4,translations:{'ar':RecipeTranslation(name:'سلطة باقلاء بالليمون',description:'باقلاء مسلوقة مع البصل الأخضر والليمون وزيت الزيتون.',ingredients:['كوبان باقلاء مطبوخة','3 أعواد بصل أخضر','بقدونس','عصير ليمونة','ملعقتان زيت زيتون','ملح وكمون'],steps:['اسلقي الباقلاء حتى تلين وصفيها.','قطعي البصل والبقدونس.','اخلطي الباقلاء مع الخضار والليمون والزيت والبهارات.','اتركيها دقائق حتى تتجانس ثم قدميها.'],tips:['يمكن إضافة قليل من ماء السلق للترطيب.','لا تتركي السلطة خارج الثلاجة أكثر من ساعتين.'])}),
-  Recipe(id:'iraqi_tawa_qurs_bread',mealType:'خبز ومعجنات',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:15,servings:8,translations:{'ar':RecipeTranslation(name:'قروص الطاوة',description:'أقراص خبز ريفية بسيطة تطهى على الطاوة وتقدم ساخنة.',ingredients:['3 أكواب دقيق','ملعقة صغيرة خميرة','ملعقة صغيرة سكر','ملعقة صغيرة ملح','ملعقتان زيت','كوب وربع ماء دافئ تقريباً'],steps:['اخلطي الدقيق والخميرة والسكر والملح.','أضيفي الزيت والماء واعجني حتى تتكون عجينة لينة.','غطيها واتركيها تختمر حتى يتضاعف حجمها.','قسميها وافرديها أقراصاً متوسطة.','اطهيها على طاوة ساخنة مع التقليب حتى تنضج.'],tips:['خففي حرارة الطاوة إذا تحمر الخبز قبل نضجه.','غطي الأقراص بعد الخبز للمحافظة على طراوتها.'])}),
-  Recipe(id:'iraqi_rice_flour_bread',mealType:'خبز ومعجنات',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:20,servings:6,translations:{'ar':RecipeTranslation(name:'خبز دقيق الرز',description:'أقراص منزلية من دقيق الأرز والقمح تطهى على الصاج.',ingredients:['كوب دقيق أرز','كوب دقيق قمح','ملعقة صغيرة خميرة','ملعقة صغيرة سكر','نصف ملعقة ملح','ملعقة زيت','ماء دافئ حسب الحاجة'],steps:['اخلطي نوعي الدقيق والخميرة والسكر والملح.','أضيفي الزيت والماء تدريجياً واعجني حتى تتماسك.','اتركي العجينة ترتاح نصف ساعة.','قسميها وافرديها أقراصاً.','اخبزيها على صاج ساخن مع التقليب حتى تنضج.'],tips:['أضيفي الماء تدريجياً لأن امتصاص الدقيق يختلف.','رطبي اليدين بقليل من الماء إذا تشققت العجينة.'])}),
-  Recipe(id:'iraqi_qaymar_home',mealType:'فطور',categoryId:'iraqi',preparationMinutes:10,cookingMinutes:35,servings:6,translations:{'ar':RecipeTranslation(name:'قيمر منزلي',description:'قشطة كثيفة تقدم مع الكاهي أو الخبز والدبس.',ingredients:['لتران حليب كامل الدسم مبستر','250 مل كريمة كاملة الدسم'],steps:['اخلطي الحليب والكريمة في قدر عريض ثقيل.','سخني على نار هادئة حتى يقترب من الغليان دون فوران.','اتركيه يتبخر بهدوء من دون تحريك حتى تتكون طبقة قشدية.','اتركيه يبرد ثم ضعيه في الثلاجة عدة ساعات حتى تتماسك الطبقة.','ارفعي القيمر برفق وقدميه بارداً.'],tips:['استخدمي حليباً مبستراً واحفظي القيمر مبرداً.','يختلف سمك الطبقة حسب نسبة الدهن.'])}),
-  Recipe(id:'iraqi_shakar_lama',mealType:'حلوى',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:15,servings:8,translations:{'ar':RecipeTranslation(name:'شكرلمة',description:'حلوى هشة من الدقيق والسمن والسكر تزين بالفستق أو اللوز.',ingredients:['كوبان دقيق','كوب سمن طري','ثلاثة أرباع كوب سكر ناعم','نصف ملعقة هيل','فستق أو لوز'],steps:['اخفقي السمن مع السكر حتى يصبح كريمياً.','أضيفي الهيل والدقيق تدريجياً حتى تتكون عجينة ناعمة.','شكلي كرات صغيرة واضغطيها بخفة وزينيها بالمكسرات.','ضعيها في صينية مبطنة وبرّديها 15 دقيقة.','اخبزيها على 160 درجة مئوية حتى تثبت دون تحمير شديد.','اتركيها تبرد تماماً قبل نقلها.'],tips:['لا تكثري العجن بعد إضافة الدقيق.','راقبي القاع حتى لا تتحمر أكثر من اللازم.'])}),
-  Recipe(id:'iraqi_mann_al_sama',mealType:'حلوى',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:20,servings:10,translations:{'ar':RecipeTranslation(name:'من السما',description:'حلوى تراثية من السكر والعسل وبياض البيض والمكسرات.',ingredients:['كوبان سكر','نصف كوب عسل','ربع كوب ماء','بياض بيض مبستر','كوب فستق أو لوز محمص','هيل','ورق نشا صالح للأكل إن توفر'],steps:['جهزي صينية مبطنة والمكسرات.','اطبخي السكر والعسل والماء حتى يصل القطر لمرحلة الكرة الصلبة بميزان حرارة الحلويات.','اخفقي بياض البيض المبستر حتى يتماسك.','اسكبي القطر الساخن بخيط رفيع مع الخفق والحذر من تناثره.','أضيفي الهيل والمكسرات وافردي الخليط بسرعة.','اتركيه يبرد ويتماسك ثم قطعيه.'],tips:['القطر شديد السخونة؛ استخدمي ميزان حرارة وابتعدي عن تناثره.','استخدمي بياضاً مبستراً.'])}),
-  Recipe(id:'iraqi_carrot_halawa',mealType:'حلوى',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:35,servings:6,translations:{'ar':RecipeTranslation(name:'حلاوة الجزر',description:'حلوى منزلية من الجزر والحليب والسكر والهيل والمكسرات.',ingredients:['500 غرام جزر مبشور','كوبان حليب','نصف كوب سكر','ملعقتان سمن','ربع كوب زبيب','مكسرات','هيل'],steps:['سخني السمن وأضيفي الجزر وقلبيه خمس دقائق.','أضيفي الحليب واطبخي حتى يلين الجزر ويتبخر معظم السائل.','أضيفي السكر والزبيب وقلبي حتى يتكاثف.','أضيفي الهيل والمكسرات وقلبي لدقيقتين.','قدميها دافئة أو باردة.'],tips:['اضبطي السكر حسب حلاوة الجزر.','قلبي باستمرار في المرحلة الأخيرة.'])}),
-  Recipe(id:'iraqi_semolina_milk_sweet',mealType:'حلوى',categoryId:'iraqi',preparationMinutes:10,cookingMinutes:20,servings:6,translations:{'ar':RecipeTranslation(name:'حلوى السميد بالحليب',description:'حلوى ناعمة من السميد والحليب والسكر بنكهة الهيل وماء الورد.',ingredients:['نصف كوب سميد ناعم','4 أكواب حليب','نصف كوب سكر','ملعقتان زبدة','ماء ورد','هيل','فستق'],steps:['ذوبي الزبدة وأضيفي السميد وقلبيه حتى تفوح رائحته.','أضيفي الحليب تدريجياً مع التحريك لمنع التكتل.','أضيفي السكر والهيل واطبخي حتى يثخن.','ارفعي القدر وأضيفي ماء الورد.','اسكبيها في أطباق وزينيها بالفستق واتركيها تبرد.'],tips:['أضيفي الحليب على دفعات مع الخفق.','يمكن تخفيف القوام بالحليب الساخن.'])}),
-  Recipe(id:'iraqi_date_tahini_biscuits',mealType:'حلوى',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:15,servings:12,translations:{'ar':RecipeTranslation(name:'بسكويت التمر والراشي',description:'بسكويت منزلي يجمع معجون التمر والطحينية مع الهيل.',ingredients:['كوب ونصف دقيق','نصف كوب طحينية','ثلث كوب زيت أو زبدة','نصف كوب معجون تمر','ربع كوب سكر بني','هيل','ملعقة صغيرة بيكنج باودر'],steps:['اخلطي الدقيق والبيكنج باودر والهيل.','امزجي الطحينية والزيت ومعجون التمر والسكر.','أضيفي المكونات الجافة واعجني بخفة.','شكلي أقراصاً صغيرة ورتبيها في صينية.','اخبزي على 170 درجة مئوية 12 إلى 15 دقيقة حتى تتماسك الأطراف.','اتركيها تبرد قبل التقديم.'],tips:['لا تطِيلي الخَبز حتى لا تجف.','إذا كان معجون التمر ليناً قللي الزيت.'])}),
-  Recipe(id:'iraqi_turnip_yogurt_salad',mealType:'مقبلات',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'سلطة الشلغم باللبن',description:'سلطة باردة من الشلغم المبشور واللبن والثوم والنعناع.',ingredients:['حبتا شلغم','كوب لبن زبادي','فص ثوم','ملعقة نعناع يابس','ملح','ملعقة زيت زيتون'],steps:['قشري الشلغم واغسليه وابشريه خشناً.','اخلطي اللبن مع الثوم والملح والنعناع.','أضيفي الشلغم وقلبي حتى يتغطى باللبن.','رشي زيت الزيتون وقدميها باردة.'],tips:['أضيفي الشلغم قبل التقديم للحفاظ على قرمشته.','احفظيها في الثلاجة وقدميها خلال يوم.'])}),
-  Recipe(id:'iraqi_tomato_onion_sumac_salad',mealType:'مقبلات',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'سلطة الطماطم والبصل بالسماق',description:'سلطة بسيطة من الطماطم والبصل والبقدونس والسماق والليمون.',ingredients:['3 حبات طماطم','بصلة حمراء','نصف كوب بقدونس','عصير ليمونة','ملعقة صغيرة سماق','ملعقتان زيت زيتون','ملح'],steps:['قطعي الطماطم مكعبات والبصل شرائح رقيقة.','أضيفي البقدونس.','اخلطي الليمون والسماق والزيت والملح.','اسكبي التتبيلة وقلبي وقدمي مباشرة.'],tips:['انقعي البصل في ماء بارد إذا كانت حدته قوية.','لا تضيفي التتبيلة مبكراً حتى لا تطرى الطماطم.'])}),
-  Recipe(id:'iraqi_cucumber_dill_yogurt',mealType:'مقبلات',categoryId:'iraqi',preparationMinutes:10,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'خيار باللبن والشبت',description:'طبق جانبي بارد من الخيار واللبن والشبت والثوم.',ingredients:['كوبان لبن','حبتا خيار','ملعقتان شبت','فص ثوم','ملح','زيت زيتون'],steps:['قطعي الخيار مكعبات أو ابشريه وصفي الماء الزائد.','اخلطي اللبن مع الثوم والملح.','أضيفي الخيار والشبت وقلبي.','رشي زيت الزيتون وقدميه بارداً.'],tips:['صفي الخيار المبشور حتى لا يصبح اللبن مائياً.','احفظي الطبق في الثلاجة حتى التقديم.'])}),
+  Recipe(id:'iraqi_barley_chicken_vegetable_soup',mealType:'شوربة',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:50,servings:5,translations:{'ar':RecipeTranslation(name:'شوربة الحنطة بالدجاج والخضار',description:'شوربة حنطة مع الدجاج والجزر والكرفس لوجبة شتوية.',ingredients:['نصف كوب حنطة منقوعة','400 غرام دجاج','جزرة مكعبات','عود كرفس','بصلة','ملح وفلفل وكمون','6 أكواب ماء'],steps:['اغسلي الحنطة المنقوعة.','اطبخي الدجاج والحنطة والبصل في الماء حتى يقترب الدجاج من النضج.','أضيفي الجزر والكرفس والتوابل حتى تلين الحنطة.','قطعي الدجاج بعد التأكد من نضجه وحرارته الداخلية 74 درجة مئوية.','أعيديه إلى الشوربة واضبطي القوام.'],tips:['أضيفي ماءً ساخناً إذا اشتدت الشوربة.','النقRecipe(id:'iraqi_fried_eggplant_dibis',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:15,cookingMinutes:15,servings:4,translations:{'ar':RecipeTranslation(name:'باذنجان مقلي بالدبس',description:'شرائح باذنجان محمرة مع دبس الرمان والثوم والنعناع.',ingredients:['حبتا باذنجان','زيت للقلي','ملعقتان دبس رمان','فص ثوم','عصير ليمون','نعناع يابس وملح'],steps:['قطعي الباذنجان شرائح ورشيه بالملح ثم جففيه.','اقليه أو اشويه حتى يلين ويتحمر.','اخلطي الدبس والثوم والليمون والنعناع والملح.','رتبي الباذنجان واسكبي الصلصة قبل التقديم.'],tips:['أضيفي الصلصة قبل التقديم حتى لا يطرى كثيراً.','الشوي بديل أخف من القلي.']Recipe(id:'iraqi_fava_lemon_salad',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:15,cookingMinutes:10,servings:4,translations:{'ar':RecipeTranslation(name:'سلطة باقلاء بالليمون',description:'باقلاء مسلوقة مع البصل الأخضر والليمون وزيت الزيتون.',ingredients:['كوبان باقلاء مطبوخة','3 أعواد بصل أخضر','بقدونس','عصير ليمونة','ملعقتان زيت زيتون','ملح وكمون'],steps:['اسلقي الباقلاء حتى تلين وصفيها.','قطعي البصل والبقدونس.','اخلطي الباقلاء مع الخضار والليمون والزيت والبهارات.','اتركيها دقائق حتى تتجانس ثم قدميها.'],tips:['يمكن إضافة قليل من ماء السلق للترطيب.','لا تتركي السلطة خارج الثلاجة أكثر من ساعتين.']Recipe(id:'iraqi_tawa_qurs_bread',mealType: 'معجنات',categoryId: 'pastries',preparationMinutes:25,cookingMinutes:15,servings:8,translations:{'ar':RecipeTranslation(name:'قروص الطاوة',description:'أقراص خبز ريفية بسيطة تطهى على الطاوة وتقدم ساخنة.',ingredients:['3 أكواب دقيق','ملعقة صغيرة خميرة','ملعقة صغيرة سكر','ملعقة صغيرة ملح','ملعقتان زيت','كوب وربع ماء دافئ تقريباً'],steps:['اخلطي الدقيق والخميرة والسكر والملح.','أضيفي الزيت والماء واعجني حتى تتكون عجينة لينة.','غطيها واتركيها تختمر حتى يتضاعف حجمها.','قسميها وافرديها أقراصاً متوسطة.','اطهيها على طاوة ساخنة مع التقليب حتى تنضج.'],tips:['خففي حرارة الطاوة إذا تحمر الخبز قبل نضجه.','غطي الأقراص بعد الخبز للمحافظة على طراوتها.'])})طي اRecipe(id:'iraqi_rice_flour_bread',mealType: 'معجنات',categoryId: 'pastries',preparationMinutes:20,cookingMinutes:20,servings:6,translations:{'ar':RecipeTranslation(name:'خبز دقيق الرز',description:'أقراص منزلية من دقيق الأرز والقمح تطهى على الصاج.',ingredients:['كوب دقيق أرز','كوب دقيق قمح','ملعقة صغيرة خميرة','ملعقة صغيرة سكر','نصف ملعقة ملح','ملعقة زيت','ماء دافئ حسب الحاجة'],steps:['اخلطي نوعي الدقيق والخميرة والسكر والملح.','أضيفي الزيت والماء تدريجياً واعجني حتى تتماسك.','اتركي العجينة ترتاح نصف ساعة.','قسميها وافرديها أقراصاً.','اخبزيها على صاج ساخن مع التقليب حتى تنضج.'],tips:['أضيفي الماء تدريجياً لأن امتصاص الدقيق يختلف.','رطبي اليدين بقليل من الماء إذا تشققت العجينة.'])})ي اليدين بقليل من الماء إذا تشققت العجينة.'])}),
+  Recipe(id:'iraqi_qaymar_home',mealType:'فطور',categoryId:'iraqi',preparationMinutes:10,cookingMinutes:35,servings:6,translations:{'ar':RecipeTranslation(name:'قيمر منزلي',description:'قشطة كثيفة تقدم مع الكاهي أو الخبز والدبس.',ingredients:['لتران حليب كامل الدسم مبستر','250 مل كريمة كاملة الدسم'],steps:['اخلطي الحليب والكريمة في قدر عريض ثقيل.','سخني على نار هادئة حتى يقترب من الغليان دون فوران.','اتركيه يتبخر بهدوء من دون تحريك حتى تتكون طبقة قشدية.','اتركيه يبرد ثم ضعيه في الثلاجة عدة ساعات حتى تتماسك الطبقة.','ارفعي القيمر برفق وقدميه بارداً.'],tips:['استخدمي حليباً مبستراً واحفظي القيمر مبردRecipe(id:'iraqi_shakar_lama',mealType: 'حلويات',categoryId: 'desserts',preparationMinutes:20,cookingMinutes:15,servings:8,translations:{'ar':RecipeTranslation(name:'شكرلمة',description:'حلوى هشة من الدقيق والسمن والسكر تزين بالفستق أو اللوز.',ingredients:['كوبان دقيق','كوب سمن طري','ثلاثة أرباع كوب سكر ناعم','نصف ملعقة هيل','فستق أو لوز'],steps:['اخفقي السمن مع السكر حتى يصبح كريمياً.','أضيفي الهيل والدقيق تدريجياً حتى تتكون عجينة ناعمة.','شكلي كرات صغيرة واضغطيها بخفة وزينيها بالمكسرات.','ضعيها في صينية مبطنة وبرّديها 15 دقيقة.','اخبزيها على 160 درجة مئوية حتى تثبت دون تحمير شديد.','اتركيها تبرد تماماً قبل نقلها.'],tips:['لا تكثري العجن بعد إضافة الدقيق.','راقبي القاع حتى لا تتحمر أكثر من اللازم.']Recipe(id:'iraqi_mann_al_sama',mealType: 'حلويات',categoryId: 'desserts',preparationMinutes:25,cookingMinutes:20,servings:10,translations:{'ar':RecipeTranslation(name:'من السما',description:'حلوى تراثية من السكر والعسل وبياض البيض والمكسرات.',ingredients:['كوبان سكر','نصف كوب عسل','ربع كوب ماء','بياض بيض مبستر','كوب فستق أو لوز محمص','هيل','ورق نشا صالح للأكل إن توفر'],steps:['جهزي صينية مبطنة والمكسرات.','اطبخي السكر والعسل والماء حتى يصل القطر لمرحلة الكرة الصلبة بميزان حرارة الحلويات.','اخفقي بياض البيض المبستر حتى يتماسك.','اسكبي القطر الساخن بخيط رفيع مع الخفق والحذر من تناثره.','أضيفي الهيل والمكسرات وافردي الخليط بسرعة.','اتركيه يبرد ويتماسك ثم قطعيه.'],tips:['القطر شديد السخونة؛ استخدمي ميزان حرارة وابتعدي عن تناثره.','استخدمي بياضاً مبستراً.']Recipe(id:'iraqi_carrot_halawa',mealType: 'حلويات',categoryId: 'desserts',preparationMinutes:15,cookingMinutes:35,servings:6,translations:{'ar':RecipeTranslation(name:'حلاوة الجزر',description:'حلوى منزلية من الجزر والحليب والسكر والهيل والمكسرات.',ingredients:['500 غرام جزر مبشور','كوبان حليب','نصف كوب سكر','ملعقتان سمن','ربع كوب زبيب','مكسرات','هيل'],steps:['سخني السمن وأضيفي الجزر وقلبيه خمس دقائق.','أضيفي الحليب واطبخي حتى يلين الجزر ويتبخر معظم السائل.','أضيفي السكر والزبيب وقلبي حتى يتكاثف.','أضيفي الهيل والمكسرات وقلبي لدقيقتين.','قدميها دافئة أو باردة.'],tips:['اضبطي السكر حسب حلاوة الجزر.','قلبي باستمرار في المرحلة الأخيرة.']Recipe(id:'iraqi_semolina_milk_sweet',mealType: 'حلويات',categoryId: 'desserts',preparationMinutes:10,cookingMinutes:20,servings:6,translations:{'ar':RecipeTranslation(name:'حلوى السميد بالحليب',description:'حلوى ناعمة من السميد والحليب والسكر بنكهة الهيل وماء الورد.',ingredients:['نصف كوب سميد ناعم','4 أكواب حليب','نصف كوب سكر','ملعقتان زبدة','ماء ورد','هيل','فستق'],steps:['ذوبي الزبدة وأضيفي السميد وقلبيه حتى تفوح رائحته.','أضيفي الحليب تدريجياً مع التحريك لمنع التكتل.','أضيفي السكر والهيل واطبخي حتى يثخن.','ارفعي القدر وأضيفي ماء الورد.','اسكبيها في أطباق وزينيها بالفستق واتركيها تبرد.'],tips:['أضيفي الحليب على دفعات مع الخفق.','يمكن تخفيف القوام بالحليب الساخن.']Recipe(id:'iraqi_date_tahini_biscuits',mealType: 'حلويات',categoryId: 'desserts',preparationMinutes:25,cookingMinutes:15,servings:12,translations:{'ar':RecipeTranslation(name:'بسكويت التمر والراشي',description:'بسكويت منزلي يجمع معجون التمر والطحينية مع الهيل.',ingredients:['كوب ونصف دقيق','نصف كوب طحينية','ثلث كوب زيت أو زبدة','نصف كوب معجون تمر','ربع كوب سكر بني','هيل','ملعقة صغيرة بيكنج باودر'],steps:['اخلطي الدقيق والبيكنج باودر والهيل.','امزجي الطحينية والزيت ومعجون التمر والسكر.','أضيفي المكونات الجافة واعجني بخفة.','شكلي أقراصاً صغيرة ورتبيها في صينية.','اخبزي على 170 درجة مئوية 12 إلى 15 دقيقة حتى تتماسك الأطراف.','اتركيها تبرد قبل التقديم.'],tips:['لا تطِيلي الخَبز حتى لا تجف.','إذا كان معجون التمر ليناً قللي الزيت.']Recipe(id:'iraqi_turnip_yogurt_salad',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:15,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'سلطة الشلغم باللبن',description:'سلطة باردة من الشلغم المبشور واللبن والثوم والنعناع.',ingredients:['حبتا شلغم','كوب لبن زبادي','فص ثوم','ملعقة نعناع يابس','ملح','ملعقة زيت زيتون'],steps:['قشري الشلغم واغسليه وابشريه خشناً.','اخلطي اللبن مع الثوم والملح والنعناع.','أضيفي الشلغم وقلبي حتى يتغطى باللبن.','رشي زيت الزيتون وقدميها باردة.'],tips:['أضيفي الشلغم قبل التقديم للحفاظ على قرمشته.','احفظيها في الثلاجة وقدميها خلال يوم.']Recipe(id:'iraqi_tomato_onion_sumac_salad',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:15,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'سلطة الطماطم والبصل بالسماق',description:'سلطة بسيطة من الطماطم والبصل والبقدونس والسماق والليمون.',ingredients:['3 حبات طماطم','بصلة حمراء','نصف كوب بقدونس','عصير ليمونة','ملعقة صغيرة سماق','ملعقتان زيت زيتون','ملح'],steps:['قطعي الطماطم مكعبات والبصل شرائح رقيقة.','أضيفي البقدونس.','اخلطي الليمون والسماق والزيت والملح.','اسكبي التتبيلة وقلبي وقدمي مباشرة.'],tips:['انقعي البصل في ماء بارد إذا كانت حدته قوية.','لا تضيفي التتبيلة مبكراً حتى لا تطرى الطماطم.']Recipe(id:'iraqi_cucumber_dill_yogurt',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:10,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'خيار باللبن والشبت',description:'طبق جانبي بارد من الخيار واللبن والشبت والثوم.',ingredients:['كوبان لبن','حبتا خيار','ملعقتان شبت','فص ثوم','ملح','زيت زيتون'],steps:['قطعي الخيار مكعبات أو ابشريه وصفي الماء الزائد.','اخلطي اللبن مع الثوم والملح.','أضيفي الخيار والشبت وقلبي.','رشي زيت الزيتون وقدميه بارداً.'],tips:['صفي الخيار المبشور حتى لا يصبح اللبن مائياً.','احفظي الطبق في الثلاجة حتى التقديم.'])})],tips:['صفي الخيار المبشور حتى لا يصبح اللبن مائياً.','احفظي الطبق في الثلاجة حتى التقديم.'])}),
   Recipe(id:'iraqi_lamb_offal_onion_pan',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:25,servings:4,translations:{'ar':RecipeTranslation(name:'قلوب وكلاوي الغنم بالبصل',description:'قلوب وكلاوي منظفة ومطهوة جيداً مع البصل والثوم والبهارات.',ingredients:['400 غرام قلوب وكلاوي غنم منظفة','بصلتان','3 فصوص ثوم','ملعقتان زيت','عصير نصف ليمونة','ملح وفلفل وكمون','بقدونس'],steps:['نظفي الأحشاء وأزيلي الأجزاء القاسية وقطعيها.','شوحي البصل بالزيت ثم أضيفي الثوم.','أضيفي الأحشاء وقلبيها على نار متوسطة إلى عالية.','اطهيها حتى تنضج تماماً وتبلغ حرارتها الداخلية 71 درجة مئوية على الأقل.','أضيفي الليمون والبقدونس وقدميها ساخنة.'],tips:['اشتري الأحشاء من مصدر موثوق واحفظيها مبردة.','نظفي وعقمي الأدوات بعد ملامسة الأحشاء النيئة.'])}),
   Recipe(id:'iraqi_stuffed_spleen',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:30,cookingMinutes:40,servings:4,translations:{'ar':RecipeTranslation(name:'طحال محشي',description:'طبق تراثي من الطحال المحشو بالأرز واللحم والأعشاب ويطهى جيداً.',ingredients:['طحال غنم منظف من مصدر موثوق','نصف كوب أرز منقوع','150 غرام لحم مفروم','بصلة صغيرة','بقدونس','ملح وفلفل وبهارات','ملعقة زيت','ماء أو مرق'],steps:['اخلطي الأرز واللحم والبصل والبقدونس والزيت والتوابل.','احشي الطحال باعتدال واتركي فراغاً لتمدد الأرز وأغلقيه بخيط غذائي.','اسلقيه في ماء أو مرق حتى يقترب من النضج.','واصلي الطهي حتى ينضج الحشو تماماً.','تحققي من وصول الحشوة إلى 74 درجة مئوية ثم اتركيه يرتاح وقطعيه.'],tips:['يجب تنظيف الطحال وحفظه مبرداً قبل الطهي.','لا تملئيه بالكامل حتى لا ينفجر.'])}),
   Recipe(id:'iraqi_chicken_liver_lemon',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:15,servings:4,translations:{'ar':RecipeTranslation(name:'كبدة الدجاج بالليمون والثوم',description:'كبدة دجاج مشوحة مع الثوم والليمون والبقدونس.',ingredients:['500 غرام كبدة دجاج','4 فصوص ثوم','ملعقتان زيت','عصير ليمونة','ملح وفلفل وكمون','بقدونس'],steps:['نظفي الكبدة وأزيلي الأجزاء غير المرغوبة وجففيها.','سخني الزيت وأضيفي الثوم.','أضيفي الكبدة على دفعات والتوابل.','اطهيها حتى تنضج بالكامل وتبلغ حرارتها الداخلية 74 درجة مئوية.','أضيفي الليمون والبقدونس وقدميها فوراً.'],tips:['لا تغسلي الدجاج النيئ تحت الصنبور لتجنب تناثر الجراثيم.','استخدمي ميزان حرارة للتأكد من النضج الآمن.'])}),
@@ -3135,15 +3104,14 @@ const List<Recipe> starterRecipes = [
     preparationMinutes: 15, cookingMinutes: 100, servings: 5,
     translations: {'ar': RecipeTranslation(
       name: "مرق اللوبيا اليابسة", description: "لوبيا بيضاء مطبوخة مع اللحم والطماطم والتوابل.", ingredients: ["كوب لوبيا منقوعة طوال الليل","400 غرام لحم غنم","بصلة","ملعقتان معجون طماطم","حبة طماطم","ملح وكمون","6 أكواب ماء"],
-      steps: ["صفي اللوبيا واغسليها.","اسلقي اللحم حتى يقترب من النضج.","أضيفي اللوبيا واطبخي حتى تلين جزئياً.","حمري البصل والطماطم والمعجون والبهارات ثم أضيفيها للقدر.","اطبخي حتى تنضج اللوبيا واللحم ويتكاثف المرق."], tips: ["تأكدي من طراوة اللوبيا قبل التقديم.","يمكن إعدادها دون لحم."],
-    )},
-  ),
-  Recipe(
-    id: 'iraqi_kahi_pastry', mealType: 'فطور', categoryId: 'iraqi',
+      steps: ["صفي اللوبيا واغسليها.","اسلقي اللحم حتى يقترب من النضج.","أضيفي اللوبيا واطبخي حتى تلين جزئياً.","حمري البصل والطماطم والمعجون والبهارات ثم أضيفيها للقدر.","اطبخي حتى تنضج اللوبيا واللحم وRecipe(
+    id: 'iraqi_kahi_pastry', mealType: 'معجنات', categoryId: 'pastries',
     preparationMinutes: 45, cookingMinutes: 25, servings: 6,
     translations: {'ar': RecipeTranslation(
       name: "كاهي", description: "رقائق عجين مورقة تُخبز حتى تصبح ذهبية وتقدم مع القيمر والدبس.", ingredients: ["3 أكواب دقيق","ملعقة صغيرة ملح","كوب ماء فاتر تقريباً","200 غرام زبدة أو سمن","ملعقة صغيرة سكر"],
       steps: ["اخلطي الدقيق والملح والسكر وأضيفي الماء واعجني حتى تلين العجينة.","غطيها واتركيها ترتاح 30 دقيقة.","قسميها وافردي كل قطعة رقيقة وادهنيها بالزبدة.","اطوي العجين طبقات ثم افرديه برفق.","اخبزيه على 220 درجة حتى ينتفخ ويصبح ذهبياً."], tips: ["راحة العجين تسهل الفرد.","يقدم ساخناً مع القيمر أو الدبس."],
+    )},
+  )ينتفخ ويصبح ذهبياً."], tips: ["راحة العجين تسهل الفرد.","يقدم ساخناً مع القيمر أو الدبس."],
     )},
   ),
   Recipe(
@@ -3167,23 +3135,21 @@ const List<Recipe> starterRecipes = [
     preparationMinutes: 15, cookingMinutes: 25, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: "باذنجان بالطماطم", description: "باذنجان مطهو مع الطماطم والثوم والبصل حتى تتجانس النكهات.", ingredients: ["حبتا باذنجان","3 حبات طماطم","بصلة","3 فصوص ثوم","ملعقتان زيت","ملح وفلفل وكمون","بقدونس"],
-      steps: ["قطعي الباذنجان ورشيه بالملح ثم جففيه.","حمريه بالزيت على دفعات ثم ارفعيه.","شوحي البصل والثوم وأضيفي الطماطم والبهارات.","أعيدي الباذنجان واطبخي حتى تتسبك الصلصة.","زيني بالبقدونس وقدميه."], tips: ["يمكن شوي الباذنجان بدلاً من قليه.","لا تضيفي ماء كثيراً."],
-    )},
-  ),
-  Recipe(
-    id: 'iraqi_pickled_turnip', mealType: 'مخللات', categoryId: 'iraqi',
+      steps: ["قطعي الباذنجان ورشيه بالملح ثم جففيه.","حمريه بالزيت على دفعات ثم ارفعيه.","شوحي البصل والثوم وأضيفي الطماطم والبهارات.","أعيدي الباذنجان واطبخي حتى تتسبك الصلصة.","زRecipe(
+    id: 'iraqi_pickled_turnip', mealType: 'مقبلات', categoryId: 'appetizers',
     preparationMinutes: 20, cookingMinutes: 0, servings: 10,
     translations: {'ar': RecipeTranslation(
       name: "طرشي الشلغم", description: "مخلل شلغم يحفظ في محلول ملحي وخل.", ingredients: ["1 كغم شلغم","حبة شمندر صغيرة","4 أكواب ماء مغلي ومبرّد","نصف كوب خل أبيض 5%","ملعقتان كبيرتان ملح تخليل"],
       steps: ["اغسلي الشلغم وقشريه وقطعيه أصابع.","ضعيه مع الشمندر في مرطبان نظيف.","ذوبي الملح في الماء المبرد ثم أضيفي الخل.","اسكبي المحلول حتى يغمر الخضار وأغلقي المرطبان.","احفظيه في الثلاجة واستخدمي ملعقة نظيفة."], tips: ["احفظي المخلل مبرداً.","يجب أن تبقى الخضار مغمورة بالمحلول."],
     )},
-  ),
   Recipe(
-    id: 'iraqi_tomato_chili_salsa', mealType: 'مقبلات', categoryId: 'iraqi',
+    id: 'iraqi_tomato_chili_salsa', mealType: 'مقبلات', categoryId: 'appetizers',
     preparationMinutes: 10, cookingMinutes: 15, servings: 6,
     translations: {'ar': RecipeTranslation(
       name: "طرشي الطماطم الحار", description: "صلصة طماطم حارة بالثوم والفلفل والليمون.", ingredients: ["4 حبات طماطم","2 فلفل أخضر حار","فصا ثوم","ملعقة عصير ليمون","ملعقة زيت","ملح وكمون"],
       steps: ["قطعي الطماطم والفلفل والثوم.","سخني الزيت وقلبي الثوم والفلفل دقيقة.","أضيفي الطماطم والملح والكمون واتركيها تتسبك.","أضيفي الليمون وارفعيها عن النار.","قدميها واحفظي المتبقي مبرداً."], tips: ["أزيلي بذور الفلفل لتخفيف الحرارة.","هذه صلصة طازجة وليست مخللاً محفوظاً خارج الثلاجة."],
+    )},
+  )."], tips: ["أزيلي بذور الفلفل لتخفيف الحرارة.","هذه صلصة طازجة وليست مخللاً محفوظاً خارج الثلاجة."],
     )},
   ),
   Recipe(
@@ -3191,15 +3157,14 @@ const List<Recipe> starterRecipes = [
     preparationMinutes: 5, cookingMinutes: 0, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: "دبس وراشي", description: "مزيج عراقي بسيط من دبس التمر والطحينية يقدم مع الخبز أو الكاهي.", ingredients: ["نصف كوب دبس تمر","ربع كوب طحينية","ملعقة ماء دافئ عند الحاجة","رشة هيل اختيارية"],
-      steps: ["ضعي دبس التمر في طبق.","أضيفي الطحينية تدريجياً مع التحريك.","أضيفي الهيل أو الماء للحصول على القوام المرغوب.","قدميه مع الخبز أو الكاهي."], tips: ["يمكن تقديم الدبس والراشي منفصلين.","اتبعي تعليمات حفظ العبوات."],
-    )},
-  ),
-  Recipe(
-    id: 'iraqi_kleicha_date_new', mealType: 'معجنات وحلويات', categoryId: 'iraqi',
+      steps: ["ضعي دبس التمر في طبق.","أضيفي الطحينية تدريجياً مع التحريك.","أضيفي الهيل أو الماء للحصول على القوام المرغوب.","Recipe(
+    id: 'iraqi_kleicha_date_new', mealType: 'معجنات', categoryId: 'pastries',
     preparationMinutes: 50, cookingMinutes: 20, servings: 12,
     translations: {'ar': RecipeTranslation(
       name: "كليجة التمر", description: "معجنات عراقية محشوة بالتمر والهيل تحضر في البيوت والأعياد.", ingredients: ["4 أكواب طحين","200 غرام زبدة أو سمن","نصف كوب حليب دافئ","ملعقة كبيرة خميرة","ملعقة سكر","رشة ملح","300 غرام معجون تمر","ملعقة صغيرة هيل"],
       steps: ["اخلطي الخميرة والسكر بالحليب واتركيها تنشط.","افركي الطحين بالزبدة وأضيفي الملح وخليط الخميرة واعجني.","غطي العجينة واتركيها تختمر.","اخلطي التمر بالهيل وشكليه حشوة.","احشي العجين وشكليه واخبزيه على 180 درجة 15–20 دقيقة."], tips: ["ليّني التمر القاسي بقليل من الزيت.","اتركي الكليجة تبرد قبل حفظها."],
+    )},
+  )على 180 درجة 15–20 دقيقة."], tips: ["ليّني التمر القاسي بقليل من الزيت.","اتركي الكليجة تبرد قبل حفظها."],
     )},
   ),
   Recipe(
@@ -3207,15 +3172,14 @@ const List<Recipe> starterRecipes = [
     preparationMinutes: 25, cookingMinutes: 50, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: "سمك مشوي على الفحم", description: "سمك متبل ومشوي ببطء على الجمر حتى ينضج ويحافظ على طراوته.", ingredients: ["سمكة منظفة نحو 1.2 كغم","ملعقتان عصير ليمون","ملعقة زيت","ملح وفلفل","ملعقة صغيرة كمون","فصا ثوم"],
-      steps: ["جففي السمكة واعملي شقوقاً سطحية في الجلد.","اخلطي الليمون والزيت والثوم والبهارات وادهني السمكة.","ثبتيها في شبكة شواء على جمر متوسط.","اشويها حتى ينضج اللحم ويصل إلى 63 مئوية.","قدميها مع البصل والطماطم والليمون."], tips: ["تجنبي اللهب المباشر الشديد.","نظفي شبكة الشواء بعد الاستخدام."],
-    )},
-  ),
-  Recipe(
-    id: 'iraqi_home_tannour_bread', mealType: 'خبز', categoryId: 'iraqi',
+      steps: ["جففي السمكة واعملي شقوقاً سطحية في الجلد.","اخلطي الليمون والزيت والثوم والبهارات وادهني السمكة.","ثبتيها في شبكة شواء على جمر متوسط.","اشويها حتى ينضج اللحم ويصل إلى 63 مئوية.","قدميها مع البRecipe(
+    id: 'iraqi_home_tannour_bread', mealType: 'معجنات', categoryId: 'pastries',
     preparationMinutes: 35, cookingMinutes: 15, servings: 8,
     translations: {'ar': RecipeTranslation(
       name: "خبز التنور المنزلي", description: "أقراص خبز رقيقة مستوحاة من خبز التنور وتحضر على صاج أو حجر ساخن.", ingredients: ["4 أكواب طحين","ملعقة كبيرة خميرة","ملعقة صغيرة سكر","ملعقة صغيرة ملح","ملعقتان زيت","كوب ونصف ماء دافئ"],
       steps: ["اخلطي الطحين والخميرة والسكر والملح.","أضيفي الزيت والماء واعجني حتى تصبح العجينة مرنة.","غطيها حتى يتضاعف حجمها.","قسميها وافرديها دوائر رقيقة.","اخبزيها على صاج أو حجر ساخن حتى تظهر بقع ذهبية وتنضج."], tips: ["سخني سطح الخبز جيداً.","غطي الخبز بعد الخَبز ليبقى طرياً."],
+    )},
+  )اخن حتى تظهر بقع ذهبية وتنضج."], tips: ["سخني سطح الخبز جيداً.","غطي الخبز بعد الخَبز ليبقى طرياً."],
     )},
   ),
   Recipe(
@@ -3263,25 +3227,15 @@ const List<Recipe> starterRecipes = [
   Recipe(id:'iraqi_baqila_rice_soup',mealType:'شوربة',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:35,servings:5,translations:{'ar':RecipeTranslation(name:'شوربة الباقلاء بالأرز',description:'شوربة من الباقلاء والأرز والبصل والشبت.',ingredients:['كوب باقلاء خضراء','ثلث كوب أرز','بصلة','ملعقة زيت','6 أكواب مرق','شبت','ملح وفلفل','ليمون'],steps:['شوحي البصل.','أضيفي الباقلاء والمرق واتركيه يغلي.','أضيفي الأرز واطبخي حتى ينضج.','تبلي وأضيفي الشبت.','قدميها مع الليمون.'],tips:['اسلقي الباقلاء الكبيرة جزئياً.','خففي القوام بالمرق عند الحاجة.'])}),
   Recipe(id:'iraqi_kubba_beetroot',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:45,cookingMinutes:25,servings:5,translations:{'ar':RecipeTranslation(name:'كبة الشوندر',description:'كبة ملونة بالشوندر ومحشوة باللحم والبصل.',ingredients:['كوبان برغل ناعم','حبة شوندر مسلوقة','250 غرام لحم مفروم','بصلة','بقدونس','ملح وفلفل وكمون','زيت للقلي'],steps:['انقعي البرغل واعصريه وامزجيه بالشوندر.','اطبخي اللحم مع البصل والبقدونس واتركيه يبرد.','شكلي كرات وافتحيها.','احشيها وأغلقيها.','اقليها حتى تنضج وتتحمر.'],tips:['أضيفي برغلاً ناعماً إذا كانت العجينة رخوة.','أغلقي الشقوق جيداً.'])}),
   Recipe(id:'iraqi_kubba_spinach',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:40,cookingMinutes:20,servings:5,translations:{'ar':RecipeTranslation(name:'كبة السبانخ',description:'كبة برغل محشوة بالسبانخ والبصل والسماق.',ingredients:['كوبان برغل ناعم','بصلة مبشورة','300 غرام سبانخ','بصلة للحشو','ملعقة زيت','سماق','ملح وفلفل'],steps:['انقعي البرغل واعصريه واعجنيه بالبصل والتوابل.','شوحي البصل وأضيفي السبانخ.','أضيفي السماق واتركي الحشو يبرد.','شكلي أقراصاً واحشيها وأغلقيها.','اقليها أو اخبزيها حتى تنضج.'],tips:['اعصري السبانخ من الماء الزائد.','أضيفي قليلاً من الليمون للحشوة.'])}),
-  Recipe(id:'iraqi_herbed_lamb_omelette',mealType:'فطور',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:12,servings:3,translations:{'ar':RecipeTranslation(name:'عجة اللحم والأعشاب',description:'عجة باللحم المفروم والبقدونس والبصل.',ingredients:['4 بيضات','150 غرام لحم مفروم','بصلة','نصف كوب بقدونس','ملعقة زيت','ملح وفلفل وبهار'],steps:['اطبخي اللحم والبصل بالزيت حتى ينضج ثم اتركيه يبرد قليلاً.','اخفقي البيض والتوابل.','أضيفي البقدونس واللحم.','اسكبي الخليط في مقلاة.','غطيها على نار هادئة ثم اقلبيها.'],tips:['اتركي اللحم يبرد قبل خلطه بالبيض.','يمكن خبزها في الفرن.'])}),
-  Recipe(id:'iraqi_tannour_sesame_loaf',mealType:'خبز',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:18,servings:8,translations:{'ar':RecipeTranslation(name:'خبز السمسم العراقي',description:'أرغفة منزلية طرية بوجه مرشوش بالسمسم.',ingredients:['4 أكواب طحين','ملعقة خميرة','ملعقة سكر','ملح','ربع كوب زيت','كوب ونصف ماء دافئ','سمسم'],steps:['نشطي الخميرة مع السكر.','امزجي الطحين والملح والزيت والخميرة والماء واعجني.','اتركي العجينة تختمر.','شكلي أرغفة ورشي السمسم.','اخبزي على 220 درجة حتى تحمر.'],tips:['أضيفي الماء بالتدريج.','غطي الخبز بعد خروجه.'])}),
-  Recipe(id:'iraqi_bread_crisp_thin',mealType:'خبز',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:12,servings:10,translations:{'ar':RecipeTranslation(name:'خبز التنور الرقيق',description:'أقراص خبز رقيقة تخبز بحرارة عالية لتقدم مع المرق.',ingredients:['3 أكواب طحين','ملعقة ملح','ملعقة خميرة','ملعقة زيت','كوب ماء دافئ'],steps:['اخلطي الطحين والملح والخميرة.','أضيفي الزيت والماء واعجني.','اتركي العجينة ترتاح نصف ساعة.','قسميها وافرديها أقراصاً رقيقة.','اخبزي على صاج ساخن حتى تظهر بقع ذهبية.'],tips:['لا تكثري الطحين على سطح الفرد.','احفظي الأرغفة تحت فوطة.'])}),
-  Recipe(id:'iraqi_fig_jam',mealType:'مربى',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:45,servings:12,translations:{'ar':RecipeTranslation(name:'مربى التين العراقي',description:'مربى منزلي من التين والسكر والليمون.',ingredients:['كيلوغرام تين','700 غرام سكر','عصير ليمونة','نصف كوب ماء','هيل اختياري'],steps:['اغسلي التين وجففيه.','ضعيه مع السكر والماء حتى يخرج عصيره.','اطبخي على نار هادئة وأزيلي الرغوة.','أضيفي الليمون والهيل.','اختبري القوام ثم عبئيه في مرطبانات نظيفة.'],tips:['لا ترفعي النار كثيراً.','احفظيه مبرداً بعد الفتح.'])}),
-  Recipe(id:'iraqi_pickled_green_chili',mealType:'مخللات',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:5,servings:10,translations:{'ar':RecipeTranslation(name:'مخلل الفلفل الأخضر',description:'فلفل أخضر يحفظ في محلول خل وملح وثوم.',ingredients:['500 غرام فلفل أخضر','كوب ماء','كوب خل أبيض','ملعقة ملح','4 فصوص ثوم'],steps:['اغسلي الفلفل وجففيه واعملي شقاً صغيراً.','اغلي الماء والخل والملح ثم اتركيه يبرد.','ضعي الفلفل والثوم في مرطبان نظيف.','اسكبي المحلول حتى يغطي الفلفل.','أغلقيه واحفظيه في الثلاجة.'],tips:['استخدمي أدوات نظيفة.','لا يترك هذا المخلل بحرارة الغرفة.'])}),
-  Recipe(id:'iraqi_pickled_onion_sumac',mealType:'مخللات',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:0,servings:6,translations:{'ar':RecipeTranslation(name:'بصل مخلل بالسماق',description:'شرائح بصل تتبل بالسماق والخل والليمون للمشويات.',ingredients:['3 بصلات حمراء','ملعقة سماق','ربع كوب خل','عصير نصف ليمونة','ملح','بقدونس'],steps:['قطعي البصل شرائح رقيقة.','افركيه بالملح والسماق.','أضيفي الخل والليمون.','اتركيه 15 دقيقة.','أضيفي البقدونس وقدميه.'],tips:['انقعي البصل بالماء البارد إذا كان حاداً.','حضري كمية تكفي الوجبة.'])}),
-  Recipe(id:'iraqi_date_tamarind_drink',mealType:'مشروبات',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:10,servings:6,translations:{'ar':RecipeTranslation(name:'شراب التمر الهندي العراقي',description:'شراب بارد حلو وحامض يحضر من التمر الهندي المنقوع.',ingredients:['150 غرام تمر هندي','لتر ماء ساخن','نصف كوب سكر','ماء ورد اختياري','ثلج'],steps:['فتتي التمر الهندي.','اسكبي الماء الساخن واتركيه حتى يلين.','افركي اللب ثم صفيه.','أضيفي السكر وماء الورد.','برديه وقدميه مع الثلج.'],tips:['عدلي السكر بعد التبريد.','احفظيه في الثلاجة.'])}),
-  Recipe(id:'iraqi_sesame_halwa_pan',mealType:'حلوى',categoryId:'iraqi',preparationMinutes:10,cookingMinutes:20,servings:8,translations:{'ar':RecipeTranslation(name:'حلاوة السمسم بالدبس',description:'حلوى منزلية من السمسم والطحينية ودبس التمر.',ingredients:['كوب سمسم محمص','نصف كوب طحينية','ثلث كوب دبس تمر','هيل','ملعقة زيت للقالب'],steps:['حمصي السمسم.','اخلطي الطحينية والدبس والهيل.','أضيفي السمسم حتى تتكون عجينة كثيفة.','اضغطي الخليط في قالب مدهون.','اتركيه يبرد ثم قطعيه.'],tips:['أضيفي سمسماً مطحوناً إذا كان الخليط ليناً.','احفظيها مبردة.'])}),
-  Recipe(id:'iraqi_cardamom_biscuits',mealType:'حلوى',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:15,servings:18,translations:{'ar':RecipeTranslation(name:'بسكويت الهيل العراقي',description:'بسكويت شاي برائحة الهيل وقوام هش.',ingredients:['2 كوب طحين','نصف كوب زبدة','نصف كوب سكر ناعم','بيضة','ملعقة هيل','ملعقة بيكنج باودر'],steps:['اخفقي الزبدة والسكر.','أضيفي البيضة والهيل.','أضيفي الطحين والبيكنج باودر تدريجياً.','شكلي كرات واضغطيها في صينية.','اخبزي على 175 درجة 12 إلى 15 دقيقة.'],tips:['لا تعجني طويلاً بعد إضافة الطحين.','اتركيه يبرد قبل نقله.'])}),
+  Recipe(id:'iraqi_herbed_lamb_omelette',mealType:'فطور',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:12,servings:3,translations:{'ar':RecipeTranslation(name:'عجة اللحم والأعشاب',description:'عجة باللحم المفروم والبقدونس والبصل.',ingredients:['4 بيضات','150 غرام لحم مفروم','بصلة','نصف كوب بقدونس','ملعقة زيت','ملح وفلفل وبهار'],steps:['اطبخي اللحم والبصل بالزيت حتى ينضج ثم اتركيه يبرد قليلاً.','اخفقي البيض والتوابل.','أضيفي البقدونس واللحم.','اسكبي الخليطRecipe(id:'iraqi_tannour_sesame_loaf',mealType: 'معجنات',categoryId: 'pastries',preparationMinutes:25,cookingMinutes:18,servings:8,translations:{'ar':RecipeTranslation(name:'خبز السمسم العراقي',description:'أرغفة منزلية طرية بوجه مرشوش بالسمسم.',ingredients:['4 أكواب طحين','ملعقة خميرة','ملعقة سكر','ملح','ربع كوب زيت','كوب ونصف ماء دافئ','سمسم'],steps:['نشطي الخميرة مع السكر.','امزجي الطحين والملح والزيت والخميرة والماء واعجني.','اتركي العجينة تختمر.','شكلي أرغفة ورشي السمسم.','اخبزي على 220 درجة حتى تحمر.'],tips:['أضيفي الماء بالتدريج.','غطي الخبز بعد خروجه.'Recipe(id:'iraqi_bread_crisp_thin',mealType: 'معجنات',categoryId: 'pastries',preparationMinutes:25,cookingMinutes:12,servings:10,translations:{'ar':RecipeTranslation(name:'خبز التنور الرقيق',description:'أقراص خبز رقيقة تخبز بحرارة عالية لتقدم مع المرق.',ingredients:['3 أكواب طحين','ملعقة ملح','ملعقة خميرة','ملعقة زيت','كوب ماء دافئ'],steps:['اخلطي الطحين والملح والخميرة.','أضيفي الزيت والماء واعجني.','اتركي العجينة ترتاح نصف ساعة.','قسميها وافرديها أقراصاً رقيقة.','اخبزي على صاج ساخن حتى تظهر بقع ذهبية.'],tips:['لا تكثري الطحين على سطح الفرد.','احفظي الأرغفة تحت فوطة.'Recipe(id:'iraqi_fig_jam',mealType: 'حلويات',categoryId: 'desserts',preparationMinutes:15,cookingMinutes:45,servings:12,translations:{'ar':RecipeTranslation(name:'مربى التين العراقي',description:'مربى منزلي من التين والسكر والليمون.',ingredients:['كيلوغرام تين','700 غرام سكر','عصير ليمونة','نصف كوب ماء','هيل اختياري'],steps:['اغسلي التين وجففيه.','ضعيه مع السكر والماء حتى يخرج عصيره.','اطبخي على نار هادئة وأزيلي الرغوة.','أضيفي الليمون والهيل.','اختبري القوام ثم عبئيه في مرطبانات نظيفة.'],tips:['لا ترفعي النار كثيراً.','احفظيه مبرداً بعد الفتح.']Recipe(id:'iraqi_pickled_green_chili',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:20,cookingMinutes:5,servings:10,translations:{'ar':RecipeTranslation(name:'مخلل الفلفل الأخضر',description:'فلفل أخضر يحفظ في محلول خل وملح وثوم.',ingredients:['500 غرام فلفل أخضر','كوب ماء','كوب خل أبيض','ملعقة ملح','4 فصوص ثوم'],steps:['اغسلي الفلفل وجففيه واعملي شقاً صغيراً.','اغلي الماء والخل والملح ثم اتركيه يبرد.','ضعي الفلفل والثوم في مرطبان نظيف.','اسكبي المحلول حتى يغطي الفلفل.','أغلقيه واحفظيه في الثلاجة.'],tips:['استخدمي أدوات نظيفة.','لا يترك هذا المخلل بحرارة الغرفة.']Recipe(id:'iraqi_pickled_onion_sumac',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:15,cookingMinutes:0,servings:6,translations:{'ar':RecipeTranslation(name:'بصل مخلل بالسماق',description:'شرائح بصل تتبل بالسماق والخل والليمون للمشويات.',ingredients:['3 بصلات حمراء','ملعقة سماق','ربع كوب خل','عصير نصف ليمونة','ملح','بقدونس'],steps:['قطعي البصل شرائح رقيقة.','افركيه بالملح والسماق.','أضيفي الخل والليمون.','اتركيه 15 دقيقة.','أضيفي البقدونس وقدميه.'],tips:['انقعي البصل بالماء البارد إذا كان حاداً.','حضري كمية تكفي الوجبة.'])})ق.','أضيفي الخل والليمون.','اتركيه 15 دقيقة.','أضيفي البقدونس وقدميه.'],tips:['انقعي البصل بالماء البارد إذا كان حاداً.','حضري كمية تكفي الوجبة.'])}),
+  Recipe(id:'iraqi_date_tamarind_drink',mealType:'مشروبات',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:10,servings:6,translations:{'ar':RecipeTranslation(name:'شراب التمر الهندي العراقي',description:'شراب بارد حلو وحامض يحضر من التمر الهندي المنقوع.',ingredients:['150 غرام تمر هندي','لتر ماء ساخن','نصف كوب سكر','ماء ورد اختياري','ثلج'],steps:['فتتي التمر الهندي.','اسكبي الماء الساRecipe(id:'iraqi_sesame_halwa_pan',mealType: 'حلويات',categoryId: 'desserts',preparationMinutes:10,cookingMinutes:20,servings:8,translations:{'ar':RecipeTranslation(name:'حلاوة السمسم بالدبس',description:'حلوى منزلية من السمسم والطحينية ودبس التمر.',ingredients:['كوب سمسم محمص','نصف كوب طحينية','ثلث كوب دبس تمر','هيل','ملعقة زيت للقالب'],steps:['حمصي السمسم.','اخلطي الطحينية والدبس والهيل.','أضيفي السمسم حتى تتكون عجينة كثيفة.','اضغطي الخليط في قالب مدهون.','اتركيه يبرد ثم قطعيه.'],tips:['أضيفي سمسماً مطحوناً إذا كان الخليط ليناً.','احفظيها مبردة.']Recipe(id:'iraqi_cardamom_biscuits',mealType: 'حلويات',categoryId: 'desserts',preparationMinutes:20,cookingMinutes:15,servings:18,translations:{'ar':RecipeTranslation(name:'بسكويت الهيل العراقي',description:'بسكويت شاي برائحة الهيل وقوام هش.',ingredients:['2 كوب طحين','نصف كوب زبدة','نصف كوب سكر ناعم','بيضة','ملعقة هيل','ملعقة بيكنج باودر'],steps:['اخفقي الزبدة والسكر.','أضيفي البيضة والهيل.','أضيفي الطحين والبيكنج باودر تدريجياً.','شكلي كرات واضغطيها في صينية.','اخبزي على 175 درجة 12 إلى 15 دقيقة.'],tips:['لا تعجني طويلاً بعد إضافة الطحين.','اتركيه يبرد قبل نقله.'])})لبيكنج باودر تدريجياً.','شكلي كرات واضغطيها في صينية.','اخبزي على 175 درجة 12 إلى 15 دقيقة.'],tips:['لا تعجني طويلاً بعد إضافة الطحين.','اتركيه يبرد قبل نقله.'])}),
   Recipe(id:'iraqi_carrot_lamb_stew',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:65,servings:5,translations:{'ar':RecipeTranslation(name:'مرق الجزر باللحم',description:'مرق بيتي من قطع اللحم والجزر والطماطم يقدم مع الأرز.',ingredients:['400 غرام لحم غنم مكعبات','3 حبات جزر','بصلة','حبتا طماطم','ملعقة معجون طماطم','ملعقتان زيت','5 أكواب ماء','ملح وفلفل وبهارات'],steps:['اسلقي اللحم بالماء حتى يقترب من النضج.','شوحي البصل بالزيت وأضيفي الطماطم ومعجونها.','أضيفي خليط الطماطم إلى اللحم.','قطعي الجزر دوائر وأضيفيه مع التوابل.','اطبخي حتى ينضج اللحم والجزر ويتماسك المرق.'],tips:['قطعي الجزر قطعاً متقاربة حتى ينضج بالتساوي.','يمكن إضافة قليل من عصير الليمون عند التقديم.'])}),
   Recipe(id:'iraqi_lamb_tahini_kofta',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'كفتة اللحم بالطحينية',description:'أصابع كفتة متبلة تخبز وتغطى بصلصة الطحينية والليمون.',ingredients:['500 غرام لحم مفروم','بصلة مبشورة ومعصورة','نصف كوب بقدونس','ملح وفلفل وبهار','نصف كوب طحينية','ربع كوب عصير ليمون','نصف كوب ماء','فص ثوم مهروس'],steps:['اخلطي اللحم مع البصل والبقدونس والبهارات.','شكلي أصابع متساوية ورتبيها في صينية.','اخبزي على 200 درجة مئوية حتى تنضج وتتحمر.','اخلطي الطحينية والليمون والثوم ثم أضيفي الماء تدريجياً.','اسكبي الصلصة فوق الكفتة وأعيديها للفرن 8 دقائق.'],tips:['لا تجعلي أصابع الكفتة سميكة جداً.','أضيفي الماء للطحينية تدريجياً حتى لا تتكتل.'])}),
   Recipe(id:'iraqi_chicken_date_syrup_roast',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:60,servings:4,translations:{'ar':RecipeTranslation(name:'دجاج محمر بدبس التمر',description:'قطع دجاج تتبل بدبس التمر والثوم والبهارات ثم تحمر في الفرن.',ingredients:['كيلوغرام دجاج مقطع','ملعقتان دبس تمر','ملعقة زيت','3 فصوص ثوم','عصير نصف ليمونة','ملح وفلفل وبابريكا','بصلة شرائح'],steps:['اخلطي دبس التمر والزيت والثوم والليمون والتوابل.','ادهني قطع الدجاج بالتتبيلة واتركيها 20 دقيقة في الثلاجة.','ضعي البصل في صينية ورتبي الدجاج فوقه.','غطي الصينية واخبزي على 190 درجة حتى ينضج الدجاج.','ارفعي الغطاء وحمري القطع مع مراقبتها حتى لا يحترق الدبس.'],tips:['يمكن إضافة قليل من الماء إلى قاع الصينية.','تأكدي من وصول حرارة الدجاج الداخلية إلى 74 درجة مئوية.'])}),
   Recipe(id:'iraqi_lamb_bulgur_stuffed_peppers',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:30,cookingMinutes:50,servings:5,translations:{'ar':RecipeTranslation(name:'فلفل محشي بالبرغل واللحم',description:'حبات فلفل تحشى بالبرغل واللحم والأعشاب وتطهى بصلصة الطماطم.',ingredients:['6 حبات فلفل حلو','كوب برغل ناعم','250 غرام لحم مفروم','بصلة مفرومة','حبة طماطم مفرومة','ملعقتان بقدونس','ملعقة معجون طماطم','3 أكواب ماء','ملح وفلفل وبهار'],steps:['اغسلي الفلفل وأزيلي البذور مع إبقاء الحبات سليمة.','اخلطي البرغل واللحم والبصل والطماطم والبقدونس والتوابل.','احشي الفلفل إلى ثلاثة أرباعه دون ضغط الحشوة.','ذوبي معجون الطماطم بالماء واسكبيه في قدر.','رتبي الفلفل واطبخيه مغطى على نار هادئة حتى ينضج الحشو.'],tips:['اتركي فراغاً داخل الحبة لأن البرغل يتمدد.','لا تملئي القدر بالماء فوق منتصف حبات الفلفل.'])}),
   Recipe(id:'iraqi_rice_carrot_raisins',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:30,servings:4,translations:{'ar':RecipeTranslation(name:'تمن بالجزر والزبيب',description:'أرز مفلفل مع الجزر والزبيب والبصل بنكهة خفيفة من القرفة.',ingredients:['كوبان أرز','حبتا جزر مبشورتان خشناً','ربع كوب زبيب','بصلة صغيرة','ملعقتان زيت','3 أكواب ماء','ملح وفلفل','رشة قرفة اختيارية'],steps:['اغسلي الأرز وانقعيه ثم صفيه.','شوحي البصل والجزر بالزيت حتى يلين الجزر.','أضيفي الزبيب والأرز والتوابل وقلبي برفق.','اسكبي الماء واتركيه يغلي.','غطي القدر وخففي النار حتى ينضج الأرز.'],tips:['انقعي الزبيب دقائق إذا كان جافاً جداً.','لا تكثري القرفة حتى لا تطغى على طعم الأرز.'])}),
   Recipe(id:'iraqi_lamb_chickpea_baked_pot',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:55,servings:5,translations:{'ar':RecipeTranslation(name:'صينية اللحم والحمص',description:'صينية من اللحم والحمص المسلوق والطماطم والبصل تطهى في الفرن.',ingredients:['500 غرام لحم مكعبات صغيرة','كوب حمص مسلوق','بصلتان','3 حبات طماطم','ملعقة معجون طماطم','ملعقتان زيت','نصف كوب ماء','ملح وفلفل وبهارات'],steps:['تبلي اللحم بالملح والفلفل والبهارات.','قطعي البصل والطماطم ورتبيها في صينية.','أضيفي اللحم والحمص ومعجون الطماطم المخفف بالماء.','غطي الصينية واخبزي على 190 درجة حتى يطرى اللحم.','ارفعي الغطاء واتركي الصلصة تتكاثف قليلاً.'],tips:['استخدمي حمصاً مسلوقاً مسبقاً.','إذا جف المرق قبل نضج اللحم أضيفي ماء ساخناً.'])}),
-  Recipe(id:'iraqi_baked_carp_lemon',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'سمك الكارب بالليمون في الفرن',description:'قطع كارب تتبل بالليمون والثوم والكمون وتخبز مع شرائح البصل.',ingredients:['سمكة كارب منظفة ومقطعة','عصير ليمونتين','4 فصوص ثوم','بصلة شرائح','ملعقتان زيت','ملح وكمون وكركم وفلفل','نصف كوب ماء'],steps:['جففي السمك واعملي شقوقاً سطحية في القطع.','اخلطي الليمون والثوم والزيت والتوابل.','ادهني السمك بالتتبيلة واتركيه 15 دقيقة في الثلاجة.','رتبي البصل في صينية وضعي السمك فوقه مع الماء.','اخبزي على 190 درجة حتى ينضج السمك ويتفتت بسهولة.'],tips:['لا تطِيلي تتبيل السمك بالليمون.','يعتمد الوقت على حجم القطع وسماكتها.'])}),
-  Recipe(id:'iraqi_eggplant_yogurt_garlic',mealType:'مقبلات',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'باذنجان باللبن والثوم',description:'شرائح باذنجان محمرة تقدم مع اللبن والثوم والنعناع.',ingredients:['حبتا باذنجان','كوبان لبن زبادي','فصا ثوم','ملعقة نعناع يابس','ملعقتان زيت','ملح','ملعقة عصير ليمون'],steps:['قطعي الباذنجان شرائح ورشيه بالملح واتركيه 10 دقائق ثم جففيه.','ادهني الشرائح بقليل من الزيت واشويها أو حمريها في مقلاة.','اخلطي اللبن مع الثوم والملح والليمون.','رتبي الباذنجان في طبق واسكبي خليط اللبن.','رشي النعناع وقدميه بارداً أو بدرجة حرارة الغرفة.'],tips:['الشوي يقلل كمية الزيت المستخدمة.','أضيفي اللبن قبل التقديم حتى لا يخرج ماءه على الطبق.'])}),
-  Recipe(id:'iraqi_tomato_cucumber_onion_salad',mealType:'سلطة',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'سلطة الخيار والطماطم والبصل',description:'سلطة يومية بسيطة من الخضار الطازجة والليمون والسماق.',ingredients:['حبتا طماطم','خيارتان','بصلة صغيرة','ربع كوب بقدونس','عصير ليمونة','ملعقة زيت زيتون','ملح وسماق'],steps:['اغسلي الخضار وجففيها.','قطعي الطماطم والخيار والبصل مكعبات صغيرة.','أضيفي البقدونس.','اخلطي الليمون والزيت والملح والسماق.','اسكبي التتبيلة قبل التقديم مباشرة.'],tips:['قطعي الخضار بحجم متقارب.','لا تضيفي الملح مبكراً حتى لا تذبل السلطة.'])}),
-  Recipe(id:'iraqi_stuffed_pickled_eggplant',mealType:'مخللات',categoryId:'iraqi',preparationMinutes:35,cookingMinutes:10,servings:10,translations:{'ar':RecipeTranslation(name:'طرشي الباذنجان المحشي',description:'حبات باذنجان صغيرة تسلق قليلاً وتحشى بالفلفل والثوم ثم تحفظ بالخل.',ingredients:['كيلوغرام باذنجان صغير','حبتا فلفل أحمر مفروم','4 فصوص ثوم','ملعقتان ملح للحشوة','كوب خل','كوب ماء','ملعقة ملح للمحلول'],steps:['اغسلي الباذنجان واسلقيه دقائق حتى يلين قليلاً دون أن يتهرى.','صفيه واتركيه يبرد ثم افتحي شقاً جانبياً.','اخلطي الفلفل والثوم والملح واحشي الباذنجان.','ضعيه في مرطبان نظيف.','اخلطي الخل والماء والملح واسكبيه حتى يغطي الحبات ثم احفظيه في الثلاجة.'],tips:['لا تفرطي في سلق الباذنجان.','هذا التخليل المنزلي يحفظ مبرداً ولا يعتمد للتخزين خارج الثلاجة.'])}),
+  Recipe(id:'iraqi_baked_carp_lemon',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'سمك الكارب بالليمون في الفرن',description:'قطع كارب تتبل بالليمون والثوم والكمون وتخبز مع شرائح البصل.',ingredients:['سمكة كارب منظفة ومقطعة','عصير ليمونتين','4 فصوص ثوم','بصلة شرائح','ملعقتان زيت','ملح وكمون وكركم وفلفل','نصف كوب ماء'],steps:['جففي السمك واعملي شقوقاً سطحية في القطع.','اخلطي الليمون والثوم والزيت والتوابل.','ادهني السمك بالتتبيلة واتركيه 15 دقيقة في الثلاجة.','رتبي البصل في Recipe(id:'iraqi_eggplant_yogurt_garlic',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:20,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'باذنجان باللبن والثوم',description:'شرائح باذنجان محمرة تقدم مع اللبن والثوم والنعناع.',ingredients:['حبتا باذنجان','كوبان لبن زبادي','فصا ثوم','ملعقة نعناع يابس','ملعقتان زيت','ملح','ملعقة عصير ليمون'],steps:['قطعي الباذنجان شرائح ورشيه بالملح واتركيه 10 دقائق ثم جففيه.','ادهني الشرائح بقليل من الزيت واشويها أو حمريها في مقلاة.','اخلطي اللبن مع الثوم والملح والليمون.','رتبي الباذنجان في طبق واسكبي خليط اللبن.','رشي النعناع وقدميه بارداً أو بدرجة حرارة الغرفة.'],tips:['الشوي يقلل كمية الزيت المستخدمة.','أضيفي اللبن قبل التقديم حتى لا يخرج ماءه على الطبق.']Recipe(id:'iraqi_tomato_cucumber_onion_salad',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:15,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'سلطة الخيار والطماطم والبصل',description:'سلطة يومية بسيطة من الخضار الطازجة والليمون والسماق.',ingredients:['حبتا طماطم','خيارتان','بصلة صغيرة','ربع كوب بقدونس','عصير ليمونة','ملعقة زيت زيتون','ملح وسماق'],steps:['اغسلي الخضار وجففيها.','قطعي الطماطم والخيار والبصل مكعبات صغيرة.','أضيفي البقدونس.','اخلطي الليمون والزيت والملح والسماق.','اسكبي التتبيلة قبل التقديم مباشرة.'],tips:['قطعي الخضار بحجم متقارب.','لا تضيفي الملح مبكراً حتى لا تذبل السلطة.Recipe(id:'iraqi_stuffed_pickled_eggplant',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:35,cookingMinutes:10,servings:10,translations:{'ar':RecipeTranslation(name:'طرشي الباذنجان المحشي',description:'حبات باذنجان صغيرة تسلق قليلاً وتحشى بالفلفل والثوم ثم تحفظ بالخل.',ingredients:['كيلوغرام باذنجان صغير','حبتا فلفل أحمر مفروم','4 فصوص ثوم','ملعقتان ملح للحشوة','كوب خل','كوب ماء','ملعقة ملح للمحلول'],steps:['اغسلي الباذنجان واسلقيه دقائق حتى يلين قليلاً دون أن يتهرى.','صفيه واتركيه يبرد ثم افتحي شقاً جانبياً.','اخلطي الفلفل والثوم والملح واحشي الباذنجان.','ضعيه في مرطبان نظيف.','اخلطي الخل والماء والملح واسكبيه حتى يغطي الحبات ثم احفظيه في الثلاجة.'],tips:['لا تفرطي في سلق الباذنجان.','هذا التخليل المنزلي يحفظ مبرداً ولا يعتمد للتخزين خارج الثلاجة.'])}) نظيف.','اخلطي الخل والماء والملح واسكبيه حتى يغطي الحبات ثم احفظيه في الثلاجة.'],tips:['لا تفرطي في سلق الباذنجان.','هذا التخليل المنزلي يحفظ مبرداً ولا يعتمد للتخزين خارج الثلاجة.'])}),
   Recipe(id:'iraqi_quince_jam',mealType:'مربى',categoryId: 'desserts',preparationMinutes:20,cookingMinutes:55,servings:12,translations:{'ar':RecipeTranslation(name:'مربى السفرجل',description:'مربى من السفرجل والسكر والليمون يتحول لونه تدريجياً إلى الذهبي المحمر.',ingredients:['كيلوغرام سفرجل','700 غرام سكر','عصير ليمونة','4 أكواب ماء','عود قرفة اختياري'],steps:['اغسلي السفرجل وقشريه وأزيلي البذور وقطعيه مكعبات.','ضعيه في الماء واطبخيه حتى يلين جزئياً.','أضيفي السكر وقلبي حتى يذوب.','واصلي الطهي على نار هادئة مع التحريك وإزالة الرغوة.','أضيفي الليمون واطبخي حتى يصبح القوام مناسباً ثم عبئيه في مرطبانات نظيفة.'],tips:['احتفظي بقشور السفرجل وبذوره في قطعة شاش أثناء الطهي إن رغبت بقوام أثخن ثم أزيليها.','اختبري القوام على طبق بارد.'])}),
   Recipe(id:'iraqi_carrot_jam',mealType:'مربى',categoryId: 'desserts',preparationMinutes:15,cookingMinutes:40,servings:10,translations:{'ar':RecipeTranslation(name:'مربى الجزر',description:'مربى منزلي من الجزر المبشور والسكر والليمون بنكهة الهيل.',ingredients:['كيلوغرام جزر','700 غرام سكر','عصير ليمونة','كوب ماء','نصف ملعقة هيل'],steps:['قشري الجزر وابشريه ناعماً.','ضعيه مع الماء والسكر في قدر.','اطبخي على نار هادئة حتى يلين الجزر ويتكاثف الشراب.','أضيفي الليمون والهيل وواصلي الطهي دقائق.','اتركيه يهدأ ثم ضعيه في مرطبانات نظيفة.'],tips:['ابشري الجزر بدرجة متقاربة حتى ينضج بالتساوي.','احفظي المربى مبرداً بعد الفتح.'])}),
   Recipe(id:'iraqi_starch_milk_pudding',mealType:'حلوى',categoryId: 'desserts',preparationMinutes:10,cookingMinutes:15,servings:6,translations:{'ar':RecipeTranslation(name:'حلوى النشا بالحليب',description:'حلوى ناعمة من الحليب والنشا والسكر وماء الورد تقدم باردة.',ingredients:['4 أكواب حليب','4 ملاعق كبيرة نشا','نصف كوب سكر','ملعقة صغيرة ماء ورد','رشة هيل','فستق للتزيين'],steps:['ذوبي النشا في كوب من الحليب البارد.','سخني بقية الحليب مع السكر حتى يذوب.','أضيفي خليط النشا مع التحريك المستمر.','اطبخي حتى يثخن القوام ويصبح ناعماً.','أضيفي ماء الورد والهيل واسكبي في كؤوس ثم برديها.'],tips:['حركي باستمرار لتجنب التكتل.','غطي سطح الحلوى عند التبريد حتى لا تتكون قشرة.'])}),
@@ -3289,8 +3243,7 @@ const List<Recipe> starterRecipes = [
   Recipe(id:'iraqi_date_filled_semolina_cookies',mealType:'حلوى',categoryId: 'desserts',preparationMinutes:30,cookingMinutes:20,servings:16,translations:{'ar':RecipeTranslation(name:'أقراص السميد المحشوة بالتمر',description:'أقراص سميد هشة تحشى بمعجون التمر والهيل وتخبز حتى تكتسب لوناً ذهبياً.',ingredients:['كوبان سميد ناعم','كوب طحين','نصف كوب زبدة مذابة','ربع كوب سكر','نصف كوب حليب تقريباً','250 غرام معجون تمر','نصف ملعقة هيل'],steps:['اخلطي السميد والطحين والسكر.','أضيفي الزبدة وافركي ثم أضيفي الحليب تدريجياً حتى تتكون عجينة قابلة للتشكيل.','امزجي التمر بالهيل وشكليه كرات صغيرة.','خذي قطعة من العجين وافرديها واحشيها بالتمر ثم أغلقيها واضغطيها قرصاً.','اخبزي على 180 درجة حتى تتحمر الأطراف.'],tips:['اتركي العجينة ترتاح 15 دقيقة قبل التشكيل.','لا تكثري الحشو حتى لا تتشقق الأقراص.'])}),
   Recipe(id:'iraqi_cheese_mint_pastries',mealType:'معجنات',categoryId: 'pastries',preparationMinutes:30,cookingMinutes:20,servings:8,translations:{'ar':RecipeTranslation(name:'فطائر الجبن والنعناع',description:'فطائر مخبوزة بعجينة طرية وحشوة الجبن والنعناع.',ingredients:['3 أكواب طحين','ملعقة خميرة','ملعقة سكر','ملعقة صغيرة ملح','ربع كوب زيت','كوب ماء دافئ تقريباً','200 غرام جبن أبيض مفتت','ملعقتان نعناع مفروم'],steps:['اخلطي الخميرة والسكر مع قليل من الماء.','أضيفي الطحين والملح والزيت وبقية الماء واعجني حتى تلين العجينة.','اتركيها تختمر حتى يتضاعف حجمها.','اخلطي الجبن بالنعناع وشكلي الفطائر واحشيها.','اخبزي على 200 درجة حتى تصبح ذهبية.'],tips:['إذا كان الجبن مالحاً انقعيه وصفيه قبل الاستخدام.','أغلقي الحواف جيداً حتى لا تخرج الحشوة.'])}),
   Recipe(id:'iraqi_baked_lamb_rice_patties',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:20,servings:5,translations:{'ar':RecipeTranslation(name:'أقراص الرز باللحم',description:'أقراص من الأرز المطبوخ واللحم المتبل تحمر في المقلاة وتقدم ساخنة.',ingredients:['كوبان أرز مطبوخ بارد','200 غرام لحم مفروم مطبوخ','بيضة','بصلة صغيرة مفرومة ناعماً','ملعقتان بقدونس','ملح وفلفل وبهار','ملعقتان طحين عند الحاجة','زيت للتحمير'],steps:['اخلطي الأرز البارد مع اللحم والبصل والبقدونس.','أضيفي البيضة والتوابل وامزجي حتى يتماسك الخليط.','أضيفي الطحين عند الحاجة فقط.','شكلي أقراصاً متوسطة السماكة.','حمري الأقراص بقليل من الزيت على الجانبين حتى تتماسك وتكتسب لوناً ذهبياً.'],tips:['استخدمي أرزاً بارداً حتى يسهل تشكيل الأقراص.','تأكدي من تسخين الحشوة جيداً عند التقديم.'])}),
-  Recipe(id:'iraqi_lamb_liver_lemon_skewers',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:12,servings:4,translations:{'ar':RecipeTranslation(name:'كبدة الغنم بالليمون',description:'مكعبات كبدة غنم سريعة الطهي مع الثوم والليمون والكمون.',ingredients:['500 غرام كبدة غنم','3 فصوص ثوم','ملعقتان زيت','عصير ليمونة','ملح وفلفل وكمون','بقدونس مفروم'],steps:['نظفي الكبدة وقطعيها مكعبات متساوية وجففيها.','سخني الزيت في مقلاة واسعة.','أضيفي الكبدة وقلبيها حتى تنضج دون تجفيفها.','أضيفي الثوم والكمون والفلفل في الدقائق الأخيرة.','ارفعيها عن النار وأضيفي الملح والليمون والبقدونس.'],tips:['لا تطهي الكبدة مدة طويلة حتى لا تقسو.','اطهيها بأمان حتى تصل إلى درجة النضج المناسبة للأحشاء.'])}),
-  Recipe(id:'iraqi_roasted_pepper_tomato_dip',mealType:'مقبلات',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:25,servings:5,translations:{'ar':RecipeTranslation(name:'غموس الطماطم والفلفل المشوي',description:'غموس دافئ من الطماطم والفلفل المشوي والثوم وزيت الزيتون.',ingredients:['3 حبات طماطم','حبتا فلفل أحمر','فصا ثوم','ملعقتان زيت زيتون','ملح وفلفل','عصير نصف ليمونة'],steps:['اشوي الطماطم والفلفل في الفرن حتى تلين وتتكرمل القشرة.','ضعي الفلفل في وعاء مغطى دقائق ثم أزيلي القشرة والبذور.','قشري الطماطم وصفي السائل الزائد.','افرمي الخضار مع الثوم والزيت والملح.','أضيفي الليمون وقدمي الغموس مع الخبز.'],tips:['يمكن ترك بعض القطع خشنة لقوام ريفي.','صفي الطماطم جيداً حتى لا يصبح الغموس سائلاً.'])}),
+  Recipe(id:'iraqi_lamb_liver_lemon_skewers',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:12,servings:4,translations:{'ar':RecipeTranslation(name:'كبدة الغنم بالليمون',description:'مكعبات كبدة غنم سريعة الطهي مع الثوم والليمون والكمون.',ingredients:['500 غرام كبدة غنم','3 فصوص ثوم','ملعقتان زيت','عصير ليمونة','ملح وفلفل وكمون','بقدونس مفروم'],steps:['نظفي الكبدة وقطعيها مكعبات متساوية وجففيها.','سخني الزيت في مقلاة واسعة.','أضيفي الكبدة وقلبيها حتى تنضج دون تجفيفها.','أضيفي الثوم والكموRecipe(id:'iraqi_roasted_pepper_tomato_dip',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:15,cookingMinutes:25,servings:5,translations:{'ar':RecipeTranslation(name:'غموس الطماطم والفلفل المشوي',description:'غموس دافئ من الطماطم والفلفل المشوي والثوم وزيت الزيتون.',ingredients:['3 حبات طماطم','حبتا فلفل أحمر','فصا ثوم','ملعقتان زيت زيتون','ملح وفلفل','عصير نصف ليمونة'],steps:['اشوي الطماطم والفلفل في الفرن حتى تلين وتتكرمل القشرة.','ضعي الفلفل في وعاء مغطى دقائق ثم أزيلي القشرة والبذور.','قشري الطماطم وصفي السائل الزائد.','افرمي الخضار مع الثوم والزيت والملح.','أضيفي الليمون وقدمي الغموس مع الخبز.'],tips:['يمكن ترك بعض القطع خشنة لقوام ريفي.','صفي الطماطم جيداً حتى لا يصبح الغموس سائلاً.'])})صفي السائل الزائد.','افرمي الخضار مع الثوم والزيت والملح.','أضيفي الليمون وقدمي الغموس مع الخبز.'],tips:['يمكن ترك بعض القطع خشنة لقوام ريفي.','صفي الطماطم جيداً حتى لا يصبح الغموس سائلاً.'])}),
   Recipe(id:'iraqi_lamb_lentil_rice_pot',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:55,servings:5,translations:{'ar':RecipeTranslation(name:'تمن بالعدس واللحم',description:'قدر أرز مع العدس وقطع اللحم والبصل يقدم كوجبة متكاملة.',ingredients:['كوب ونصف أرز','نصف كوب عدس بني','300 غرام لحم مكعبات صغيرة','بصلة','ملعقتان زيت','4 أكواب ماء أو مرق','ملح وفلفل وكمون'],steps:['اسلقي العدس حتى يلين جزئياً ثم صفيه.','اطبخي اللحم مع الماء حتى يقترب من النضج.','شوحي البصل بالزيت وأضيفيه إلى اللحم.','أضيفي الأرز والعدس والتوابل والمرق بكمية مناسبة.','اطبخي على نار هادئة حتى ينضج الأرز واللحم.'],tips:['يمكن سلق العدس واللحم مسبقاً لتقليل وقت الطهي.','راقبي كمية السائل حتى لا يصبح الأرز معجناً.'])}),
 
   Recipe(id:'iraqi_lamb_quince_stew',mealType:'مرق',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:65,servings:5,translations:{'ar':RecipeTranslation(name:'مرق لحم بالسفرجل',description:'مرق شتوي يجمع قطع لحم الغنم بالسفرجل والحامض بنكهة متوازنة.',ingredients:['500 غرام لحم غنم مكعبات','حبتا سفرجل متوسطتان','بصلة كبيرة','ملعقة معجون طماطم','ملعقتان زيت','ملعقة صغيرة بهارات مشكلة','عصير نصف ليمونة','5 أكواب ماء','ملح وفلفل'],steps:['حمري البصل بالزيت حتى يذبل ثم أضيفي اللحم وقلبيه.','أضيفي الماء والملح واتركي اللحم حتى يقترب من النضج.','أضيفي معجون الطماطم والبهارات.','قشري السفرجل وقطعيه مكعبات كبيرة وأضيفيه إلى القدر.','اطبخي على نار هادئة حتى يلين السفرجل وينضج اللحم.','أضيفي عصير الليمون واضبطي الملح قبل التقديم.'],tips:['أضيفي السفرجل في النصف الأخير حتى لا يتهرى.','وازني حموضة الليمون بحسب حلاوة السفرجل.'])}),
@@ -3333,10 +3286,7 @@ const List<Recipe> starterRecipes = [
   Recipe(id:'iraqi_fish_coriander_sauce',mealType:'طبق سمك',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:25,servings:4,translations:{'ar':RecipeTranslation(name:'سمك بصلصة الكزبرة والثوم',description:'سمك يطهى بصلصة خضراء من الكزبرة والثوم والليمون.',ingredients:['700 غرام فيليه سمك','حزمة كزبرة خضراء','4 فصوص ثوم','عصير ليمونتين','ملعقتان زيت','نصف كوب ماء','ملح وكمون وفلفل','فلفل أخضر اختياري'],steps:['افرمي الكزبرة والثوم والفلفل الأخضر.','سخني الزيت وقلبي خليط الكزبرة دقيقة حتى تفوح رائحته.','أضيفي الماء والكمون والملح واتركي الصلصة تغلي قليلاً.','ضعي السمك في الصلصة وغطي المقلاة حتى ينضج.','أضيفي عصير الليمون وقدميه مباشرة.'],tips:['لا تطهي السمك أكثر من اللازم حتى لا يتفتت.','يمكن استخدام سمك نهري منزوع الشوك أو فيليه أبيض.'])}),
   Recipe(id:'iraqi_lamb_chard_bulgur',mealType:'طبق برغل',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:55,servings:5,translations:{'ar':RecipeTranslation(name:'برغل بالسلق واللحم',description:'برغل خشن يطهى بمرق اللحم مع السلق المفروم والبصل.',ingredients:['كوبان برغل خشن','300 غرام لحم مكعبات','حزمة سلق','بصلة','ملعقتان زيت','4 أكواب مرق لحم','ملح وفلفل وكمون'],steps:['اسلقي اللحم حتى يطرى واحتفظي بالمرق.','شوحي البصل بالزيت وأضيفي اللحم.','أضيفي سيقان السلق المفرومة أولاً ثم الأوراق.','أضيفي البرغل المغسول والمرق الساخن والبهارات.','غطي القدر واطبخي على نار هادئة حتى ينضج البرغل ويتشرب المرق.'],tips:['افرمي السلق خشناً حتى يحتفظ بقوامه.','أضيفي المرق بالتدريج إذا احتاج البرغل إلى سائل إضافي.'])}),
   Recipe(id:'iraqi_rice_chicken_tomato_baked',mealType:'صينية أرز',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:55,servings:5,translations:{'ar':RecipeTranslation(name:'صينية الرز بالدجاج والطماطم',description:'أرز متبل يخبز في الفرن مع الدجاج والطماطم والبصل في صينية واحدة.',ingredients:['كوبان أرز','700 غرام دجاج قطع','3 حبات طماطم','بصلة شرائح','ملعقة معجون طماطم','3 أكواب مرق دجاج ساخن','3 ملاعق زيت','ملح وفلفل وكركم وبهار'],steps:['اغسلي الأرز وانقعيه ثم صفيه.','تبلي الدجاج بالملح والبهارات.','وزعي الأرز في صينية وأضيفي البصل والطماطم ومعجون الطماطم.','اسكبي المرق الساخن وقلبي المكونات برفق.','رتبي الدجاج فوق الأرز وغطي الصينية بورق ألمنيوم.','اخبزي على 190 درجة حتى ينضج الأرز والدجاج ثم حمري الوجه.'],tips:['تأكدي من كفاية السائل قبل تغطية الصينية.','إذا تحمر الدجاج مبكراً غطيه مجدداً حتى يكتمل نضج الأرز.'])}),
-  Recipe(id:'iraqi_roasted_eggplant_tomato_soup',mealType:'شوربة',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'شوربة الباذنجان والطماطم المشوية',description:'شوربة ناعمة من الباذنجان والطماطم المشويين مع الثوم والمرق.',ingredients:['حبتا باذنجان','3 حبات طماطم','بصلة','فصا ثوم','4 أكواب مرق خضار أو دجاج','ملعقتان زيت','ملح وفلفل وكمون','ملعقة لبن للتقديم اختيارية'],steps:['اشوي الباذنجان والطماطم في الفرن حتى يطرى اللب ويتكرمل السطح.','قشري الباذنجان والطماطم وأزيلي القشور القاسية.','شوحي البصل والثوم بالزيت.','أضيفي اللب المشوي والمرق والبهارات واتركي الخليط يغلي عشر دقائق.','اخلطي الشوربة بالخلاط حتى تصبح ناعمة ثم أعيدي تسخينها.'],tips:['اتركي الخضار تبرد قليلاً قبل تقشيرها.','خففي القوام بمرق ساخن حسب الرغبة.'])}),
-  Recipe(id:'iraqi_sesame_date_bread_pudding',mealType:'حلو شعبي',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'فتة الخبز بالدبس والسمسم',description:'حلو شعبي بسيط من الخبز المحمص ودبس التمر والسمسم.',ingredients:['رغيف خبز تنور','ثلث كوب دبس تمر','ملعقتان طحينية','ملعقتان سمسم محمص','ملعقة سمن','رشة هيل'],steps:['قطعي الخبز مربعات وحمصيه في الفرن أو المقلاة حتى يقرمش.','سخني السمن وأضيفي دبس التمر والهيل على نار هادئة.','أضيفي الطحينية وامزجي حتى تتجانس الصلصة.','اسكبي الخليط فوق الخبز وقلبي حتى يتغطى.','زيني بالسمسم وقدميه دافئاً.'],tips:['أضيفي الصلصة تدريجياً حتى لا يصبح الخبز رخواً.','يمكن تقديم السمسم جانباً ليحافظ على قرمشته.'])}),
-  Recipe(id:'iraqi_pickled_celery_turnip',mealType:'مخللات',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:5,servings:10,translations:{'ar':RecipeTranslation(name:'طرشي الشلغم والكرفس',description:'مخلل منزلي مقرمش من الشلغم والجزر وأعواد الكرفس في محلول ملحي وخل.',ingredients:['4 حبات شلغم','حبتا جزر','4 أعواد كرفس','3 أكواب ماء','كوب خل أبيض','ملعقتان ملح خشن','ملعقة سكر','فصا ثوم','شرائح شمندر للون اختيارية'],steps:['اغسلي الخضار وقشري الشلغم والجزر وقطعيها أصابع.','ضعي الخضار والثوم في مرطبان زجاجي نظيف.','اغلي الماء مع الملح والسكر ثم ارفعيه عن النار وأضيفي الخل.','اتركي المحلول يبرد قليلاً ثم اسكبيه حتى يغمر الخضار تماماً.','أغلقي المرطبان واحفظيه في الثلاجة حتى يتخلل.'],tips:['استخدمي مرطباناً نظيفاً وجافاً واغمري الخضار بالكامل.','يحفظ في الثلاجة ويستخدم بملعقة نظيفة.'])}),
-  Recipe(id:'iraqi_herbed_yogurt_cucumber',mealType:'سلطة جانبية',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'سلطة الخيار باللبن والنعناع',description:'سلطة باردة من الخيار واللبن والنعناع تقدم إلى جانب الأرز والمرق.',ingredients:['كوبان لبن زبادي','حبتا خيار','ملعقة نعناع يابس أو حفنة طازجة','فص ثوم صغير اختياري','ملح','ملعقة ماء بارد عند الحاجة'],steps:['اغسلي الخيار وقطعيه مكعبات صغيرة.','اخفقي اللبن حتى يصبح ناعماً.','أضيفي الخيار والنعناع والملح والثوم إن رغبت.','خففي بالماء البارد إذا كان القوام كثيفاً.','بردي السلطة وقدميها مباشرة.'],tips:['أضيفي الملح قبل التقديم بقليل حتى لا يخرج الخيار ماءه.','يمكن استخدام النعناع الطازج المفروم لنكهة أخف.'])}),
+  Recipe(id:'iraqi_roasted_eggplant_tomato_soup',mealType:'شوربة',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'شوربة الباذنجان والطماطم المشوية',description:'شوربة ناعمة من الباذنجان والطماطم المشويين مع الثوم والمرق.',ingredients:['حبتا باذنجان','3 حبات طماطم','بصلة','فصا ثوم','4 أكواب مرق خضار أو دجاج','ملعقتان زيت','ملح وفلفل وكمون','ملعقة لبن للتقديم اختيارية'],steps:['اشوي الباذنجان والطماطم في الفرن حتى يطرى اللب ويتكرمل السطح.','قشري الباذنجان والطماطم وأزيلي القشور القاسية.','شوحي البصل والثوم بالزيت.','أضيفي اللب الRecipe(id:'iraqi_sesame_date_bread_pudding',mealType: 'حلويات',categoryId: 'desserts',preparationMinutes:15,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'فتة الخبز بالدبس والسمسم',description:'حلو شعبي بسيط من الخبز المحمص ودبس التمر والسمسم.',ingredients:['رغيف خبز تنور','ثلث كوب دبس تمر','ملعقتان طحينية','ملعقتان سمسم محمص','ملعقة سمن','رشة هيل'],steps:['قطعي الخبز مربعات وحمصيه في الفرن أو المقلاة حتى يقرمش.','سخني السمن وأضيفي دبس التمر والهيل على نار هادئة.','أضيفي الطحينية وامزجي حتى تتجانس الصلصة.','اسكبي الخليط فوق الخبز وقلبي حتى يتغطى.','زيني بالسمسم وقدميه دافئاً.'],tips:['أضيفي الصلصة تدريجياً حتى لا يصبح الخبز رخواً.','يمكن تقديم السمسم جانباً ليحافظ على قرمشته.'])})جRecipe(id:'iraqi_pickled_celery_turnip',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:20,cookingMinutes:5,servings:10,translations:{'ar':RecipeTranslation(name:'طرشي الشلغم والكرفس',description:'مخلل منزلي مقرمش من الشلغم والجزر وأعواد الكرفس في محلول ملحي وخل.',ingredients:['4 حبات شلغم','حبتا جزر','4 أعواد كرفس','3 أكواب ماء','كوب خل أبيض','ملعقتان ملح خشن','ملعقة سكر','فصا ثوم','شرائح شمندر للون اختيارية'],steps:['اغسلي الخضار وقشري الشلغم والجزر وقطعيها أصابع.','ضعي الخضار والثوم في مرطبان زجاجي نظيف.','اغلي الماء مع الملح والسكر ثم ارفعيه عن النار وأضيفي الخل.','اتركي المحلول يبرد قليلاً ثم اسكبيه حتى يغمر الخضار تماماً.','أغلقي المرطبان واحفظيه في الثلاجة حتى يتخلل.'],tips:['استخدمي مرطباناً نظيفاً وجافاً واغمري الخضار بالكامل.','يحفظ في الثلاجة ويستخدم بملعقة نظيفة.']Recipe(id:'iraqi_herbed_yogurt_cucumber',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:15,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'سلطة الخيار باللبن والنعناع',description:'سلطة باردة من الخيار واللبن والنعناع تقدم إلى جانب الأرز والمرق.',ingredients:['كوبان لبن زبادي','حبتا خيار','ملعقة نعناع يابس أو حفنة طازجة','فص ثوم صغير اختياري','ملح','ملعقة ماء بارد عند الحاجة'],steps:['اغسلي الخيار وقطعيه مكعبات صغيرة.','اخفقي اللبن حتى يصبح ناعماً.','أضيفي الخيار والنعناع والملح والثوم إن رغبت.','خففي بالماء البارد إذا كان القوام كثيفاً.','بردي السلطة وقدميها مباشرة.'],tips:['أضيفي الملح قبل التقديم بقليل حتى لا يخرج الخيار ماءه.','يمكن استخدام النعناع الطازج المفروم لنكهة أخف.'])})لح والثوم إن رغبت.','خففي بالماء البارد إذا كان القوام كثيفاً.','بردي السلطة وقدميها مباشرة.'],tips:['أضيفي الملح قبل التقديم بقليل حتى لا يخرج الخيار ماءه.','يمكن استخدام النعناع الطازج المفروم لنكهة أخف.'])}),
   Recipe(id:'iraqi_baqilla_dried_lime_rice',mealType:'طبق أرز',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'تمن الباقلاء باللومي',description:'أرز مع الباقلاء الخضراء ونكهة اللومي المجفف العطرية.',ingredients:['كوبان أرز','كوب باقلاء خضراء','بصلة صغيرة','حبتا لومي مجفف','ملعقتان زيت','3 أكواب ماء أو مرق','ملح وفلفل وكركم'],steps:['اغسلي الأرز وانقعيه ثم صفيه.','شوحي البصل بالزيت وأضيفي الباقلاء.','أضيفي اللومي المثقوب والبهارات والماء واتركي المرق يغلي.','أضيفي الأرز وقلبي مرة واحدة.','غطي القدر وخففي النار حتى ينضج الأرز ويتشرب السائل.','أزيلي اللومي قبل التقديم إذا رغبت.'],tips:['استخدمي لومي معتدل المرارة ولا تكسريه داخل الأرز.','يمكن سلق الباقلاء الكبيرة مسبقاً لدقائق.'])}),
   Recipe(id:'iraqi_lamb_rice_eggplant',mealType:'طبق أرز',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:60,servings:5,translations:{'ar':RecipeTranslation(name:'تمن باللحم والباذنجان',description:'أرز متبل يقدم مع لحم مطبوخ وشرائح باذنجان محمرة ومرق مركز.',ingredients:['كوبان أرز','400 غرام لحم غنم','حبة باذنجان كبيرة','بصلة','ملعقتان زيت','3 أكواب مرق لحم','ملح وفلفل وبهارات أرز','ملعقة عصير ليمون'],steps:['اسلقي اللحم مع البصل والبهارات حتى يطرى واحتفظي بالمرق.','قطعي الباذنجان شرائح واشويه أو حمريه ثم صفيه.','اطبخي الأرز بمرق اللحم حتى ينضج.','رتبي الأرز في طبق التقديم وضعي اللحم والباذنجان فوقه.','رشي قليلاً من المرق المركز وعصير الليمون وقدميه.'],tips:['اشوي الباذنجان لتخفيف الزيت.','قدمي المرق جانباً حتى يضيف كل شخص الكمية التي يحبها.'])}),
 
@@ -3378,12 +3328,8 @@ const List<Recipe> starterRecipes = [
   Recipe(id:'iraqi_kubba_lentil_soup',mealType:'كبة',categoryId:'iraqi',preparationMinutes:45,cookingMinutes:40,servings:5,translations:{'ar':RecipeTranslation(name:'كبة العدس',description:'كرات كبة صغيرة من عجينة العدس والبرغل تطهى في شوربة متبلة.',ingredients:['كوب عدس أحمر','كوب برغل ناعم','بصلة صغيرة','ملعقة معجون طماطم','ملعقة زيت','6 أكواب ماء أو مرق','ملح وكمون وكركم','بقدونس مفروم'],steps:['اغسلي العدس واطبخيه بالماء حتى يلين.','أضيفي البرغل إلى العدس الساخن وغطيه حتى يتشرب السائل.','اهرسي الخليط واعجنيه مع الملح والكمون حتى يصبح قابلاً للتشكيل.','شكلي كرات صغيرة أو أقراصاً بحجم اللقمة.','حضري شوربة من البصل ومعجون الطماطم والمرق والبهارات.','أضيفي قطع الكبة إلى الشوربة الهادئة واطبخي حتى تتماسك وتنضج.'],tips:['لا تجعلي الشوربة تغلي بقوة بعد إضافة الكبة.','إذا كانت العجينة رخوة أضيفي قليلاً من البرغل الناعم.'])}),
   Recipe(id:'iraqi_kubba_bulgur_baked',mealType:'كبة',categoryId:'iraqi',preparationMinutes:45,cookingMinutes:35,servings:6,translations:{'ar':RecipeTranslation(name:'كبة البرغل بالصينية',description:'طبقتان من عجينة البرغل المحشوة باللحم والبصل تفرد في صينية وتخبز حتى تتحمر.',ingredients:['كوبان برغل ناعم','300 غرام لحم مفروم للعجينة','250 غرام لحم مفروم للحشوة','بصلتان مفرومتان','ملعقة بقدونس','ملعقتان زيت أو سمن','ملح وفلفل وبهارات','ماء بارد للعجن'],steps:['انقعي البرغل دقائق قليلة ثم صفيه جيداً.','اعجني البرغل مع لحم العجينة والملح والبهارات حتى يتماسك.','اطبخي لحم الحشوة مع البصل والبهارات حتى يجف ثم أضيفي البقدونس.','قسمي العجينة إلى نصفين وافردي النصف الأول في صينية مدهونة.','وزعي الحشوة ثم غطيها بالنصف الثاني من العجينة.','قطعي الوجه معينات وادهنيه بالزيت واخبزي على 190 درجة حتى يتحمر.'],tips:['بللي اليدين بالماء البارد أثناء فرد العجينة.','لا تجعلي الطبقات سميكة حتى تنضج بالتساوي.'])}),
   Recipe(id:'iraqi_lamb_sheep_head_broth',mealType:'طبق تراثي',categoryId:'iraqi',preparationMinutes:35,cookingMinutes:180,servings:4,translations:{'ar':RecipeTranslation(name:'مرق رأس الغنم',description:'طبق تراثي يطهى فيه رأس الغنم المنظف جيداً مع البصل والبهارات حتى يطرى اللحم.',ingredients:['رأس غنم منظف ومجهز من جزار موثوق','بصلتان','4 فصوص ثوم','ورقتا غار','ملعقة بهارات مشكلة','ملح وفلفل','ماء كافٍ للتغطية','ليمون للتقديم'],steps:['تأكدي من تنظيف الرأس وتجهيزه جيداً لدى الجزار واغسليه.','ضعيه في قدر كبير واغمريه بالماء واتركيه يغلي.','أزيلي الرغوة ثم أضيفي البصل والثوم وورق الغار والبهارات.','اطبخي على نار هادئة حتى يطرى اللحم تماماً وينفصل بسهولة.','أضيفي الملح في المرحلة الأخيرة وقدميه مع المرق والليمون.'],tips:['يتطلب هذا الطبق تنظيفاً دقيقاً ووقت طهي طويلاً.','استخدمي قدراً واسعاً وراقبي مستوى الماء خلال الطهي.'])}),
-  Recipe(id:'iraqi_lamb_liver_onion_pan',mealType:'طبق جانبي',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:12,servings:3,translations:{'ar':RecipeTranslation(name:'كبدة الغنم بالبصل',description:'شرائح كبدة غنم تطهى سريعاً مع البصل والفلفل والبهارات وتقدم ساخنة.',ingredients:['500 غرام كبدة غنم طازجة','بصلتان شرائح','فلفل أخضر حلو','فصا ثوم','ملعقتان زيت','ملح وفلفل وكمون','عصير نصف ليمونة'],steps:['نظفي الكبدة من الأغشية وقطعيها شرائح متساوية وجففيها.','سخني الزيت وشوحي البصل والفلفل حتى يلين.','أضيفي الثوم ثم الكبدة على نار متوسطة مرتفعة.','قلبي حتى تنضج الكبدة تماماً دون إفراط في الطهي.','تبلي بالملح والكمون وأضيفي الليمون وقدميها فوراً.'],tips:['قطعي الكبدة بأحجام متساوية لضمان النضج.','لا تضيفي الملح مبكراً حتى لا تفقد كثيراً من عصارتها.'])}),
-  Recipe(id:'iraqi_samoon_home_bread',mealType:'خبز',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:18,servings:8,translations:{'ar':RecipeTranslation(name:'صمون بيتي',description:'خبز طري بقشرة خفيفة يحضر بعجينة مختمرة ويخبز في فرن حار.',ingredients:['4 أكواب طحين','ملعقة كبيرة خميرة فورية','ملعقة كبيرة سكر','ملعقة صغيرة ملح','ربع كوب زيت','كوب ونصف ماء دافئ تقريباً','ملعقة حليب بودرة اختيارية'],steps:['اخلطي الخميرة والسكر مع قليل من الماء الدافئ واتركيها حتى تنشط.','اخلطي الطحين والملح ثم أضيفي الزيت والخميرة والماء تدريجياً.','اعجني حتى تحصلي على عجينة ناعمة ومرنة.','غطي العجينة واتركيها تختمر حتى يتضاعف حجمها.','قسميها وشكلي أرغفة الصمون واتركيها ترتاح 15 دقيقة.','اخبزي في فرن محمى على 220 درجة حتى تنتفخ وتتحمر بخفة.'],tips:['أضيفي الماء تدريجياً لأن امتصاص الطحين يختلف.','لا تتركي الصمون يغمق كثيراً إذا رغبت بقشرة طرية.'])}),
-  Recipe(id:'iraqi_araq_bread_tandoor_style',mealType:'خبز',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:15,servings:6,translations:{'ar':RecipeTranslation(name:'خبز عروك بالفرن',description:'أقراص خبز رقيقة محشوة بالبصل والأعشاب والبهارات، مستوحاة من خبز العروك المنزلي.',ingredients:['3 أكواب طحين','ملعقة صغيرة خميرة','ملعقة صغيرة سكر','ملعقة صغيرة ملح','بصلة مفرومة ناعماً','ربع كوب بقدونس','ملعقة حبة البركة أو سمسم','ملعقتان زيت','كوب ماء دافئ تقريباً'],steps:['اخلطي الخميرة والسكر مع قليل من الماء واتركيها تنشط.','اخلطي الطحين والملح والبصل والبقدونس والحبة السوداء.','أضيفي الخميرة والزيت والماء واعجني حتى تتكون عجينة لينة.','غطي العجينة واتركيها تختمر 30 إلى 40 دقيقة.','قسميها أقراصاً وافرديها بسماكة متوسطة.','اخبزيها في فرن حار حتى تنضج وتكتسب لوناً خفيفاً.'],tips:['اجعلي البصل ناعماً حتى لا يمزق العجينة.','يمكن دهن الوجه بقليل من الماء ورش السمسم قبل الخبز.'])}),
-  Recipe(id:'iraqi_baked_fish_tomato_onion',mealType:'سمك',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'سمك بالفرن مع الطماطم والبصل',description:'سمك كامل أو شرائح يخبز مع الطماطم والبصل والليمون والثوم.',ingredients:['سمكة كاملة منظفة نحو كيلوغرام أو 4 شرائح','3 حبات طماطم شرائح','بصلتان شرائح','3 فصوص ثوم','3 ملاعق زيت','عصير ليمونة','ملح وفلفل وكمون وكزبرة ناشفة','نصف كوب ماء'],steps:['اغسلي السمك وجففيه واعملي شقوقاً سطحية إذا كان كاملاً.','اخلطي الزيت والليمون والثوم والبهارات وادهني السمك.','رتبي الطماطم والبصل في صينية وضعي السمك فوقها.','أضيفي الماء وغطي الصينية واخبزي على 190 درجة حتى ينضج السمك.','ارفعي الغطاء دقائق قليلة لتحمير الوجه وقدميه مع الليمون.'],tips:['لا تطيلي خبز السمك حتى لا يجف.','تختلف المدة بحسب حجم السمكة وسماكة القطع.'])}),
-  Recipe(id:'iraqi_cucumber_yogurt_dill',mealType:'سلطة',categoryId:'iraqi',preparationMinutes:10,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'خيار باللبن والشبت',description:'طبق جانبي بارد من الخيار واللبن والشبت والثوم يقدم إلى جانب الأرز والمرق.',ingredients:['كوبان لبن زبادي','حبتا خيار','ملعقة شبت مفروم','فص ثوم مهروس','ملح','رشة نعناع يابس','ملعقة ماء بارد عند الحاجة'],steps:['اغسلي الخيار وقطعيه مكعبات صغيرة أو ابشريه وصفي سائله.','اخفقي اللبن حتى يصبح ناعماً.','أضيفي الخيار والشبت والثوم والملح والنعناع.','خففي بقليل من الماء البارد إذا كان القوام كثيفاً.','برديه 15 دقيقة وقدميه.'],tips:['صفي الخيار إذا أردت قواماً كثيفاً.','أضيفي الثوم تدريجياً حتى لا يطغى على طعم اللبن.'])}),
-  Recipe(id:'iraqi_roasted_eggplant_garlic_dip',mealType:'مقبلات',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:30,servings:4,translations:{'ar':RecipeTranslation(name:'متبل الباذنجان العراقي',description:'باذنجان مشوي يهرس مع اللبن والطحينة والثوم والليمون ويقدم بارداً.',ingredients:['حبتا باذنجان كبيرتان','نصف كوب لبن زبادي','ملعقة طحينة','فص ثوم مهروس','ملعقة عصير ليمون','ملح','ملعقة زيت زيتون','بقدونس للتزيين'],steps:['اثقبي الباذنجان واشويه في الفرن أو على اللهب حتى يطرى تماماً.','اتركيه يبرد ثم قشريه وصفي اللب من السوائل الزائدة.','اهرسي اللب بالشوكة واخلطيه باللبن والطحينة والثوم والليمون.','تبلي بالملح وانقليه إلى طبق التقديم.','زيني بزيت الزيتون والبقدونس وقدميه بارداً.'],tips:['الشوي على اللهب يمنح نكهة مدخنة.','صفي الباذنجان جيداً حتى لا يصبح المتبل سائلاً.'])}),
+  Recipe(id:'iraqi_lamb_liver_onion_pan',mealType:'طبق جانبي',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:12,servings:3,translations:{'ar':RecipeTranslation(name:'كبدة الغنم بالبصل',description:'شرائح كبدة غنم تطهى سريعاً مع البصل والفلفل والبهارات وتقدم ساخنة.',ingredients:['500 غرام كبدة غنم طازجة','بصلتان شرائح','فلفل أخضر حلو','فصا ثوم','ملعقتان زيت','ملح وفلفل وكمون','عصير نصف ليمونة'],steps:['نظفي الكبدة من الأغشية وقطعيها شرائح متساوية وجففيها.','سخني الزيت وشوحي البصل والفلفل حتى يلين.','أضيفي الثوم ثم الكبدة على نار متوسطة مرتفعة.','Recipe(id:'iraqi_samoon_home_bread',mealType: 'معجنات',categoryId: 'pastries',preparationMinutes:25,cookingMinutes:18,servings:8,translations:{'ar':RecipeTranslation(name:'صمون بيتي',description:'خبز طري بقشرة خفيفة يحضر بعجينة مختمرة ويخبز في فرن حار.',ingredients:['4 أكواب طحين','ملعقة كبيرة خميرة فورية','ملعقة كبيرة سكر','ملعقة صغيرة ملح','ربع كوب زيت','كوب ونصف ماء دافئ تقريباً','ملعقة حليب بودرة اختيارية'],steps:['اخلطي الخميرة والسكر مع قليل من الماء الدافئ واتركيها حتى تنشط.','اخلطي الطحين والملح ثم أضيفي الزيت والخميرة والماء تدريجياً.','اعجني حتى تحصلي على عجينة ناعمة ومرنة.','غطي العجينة واتركيها تختمر حتى يتضاعف حجمها.','قسميها وشكلي أرغفة الصمون واتركيها ترتاح 15 دقيقة.','اخبزي في فرن محمى على 220 درجة حتى تنتفخ وتتحمر بخفة.'],tips:['أضيفي الماء تدريجياً لأن امتصاص الطحين يختلف.','لا تتركي الصمون يغمق كثيراً إذا رغبت بقشرة طرية.'Recipe(id:'iraqi_araq_bread_tandoor_style',mealType: 'معجنات',categoryId: 'pastries',preparationMinutes:25,cookingMinutes:15,servings:6,translations:{'ar':RecipeTranslation(name:'خبز عروك بالفرن',description:'أقراص خبز رقيقة محشوة بالبصل والأعشاب والبهارات، مستوحاة من خبز العروك المنزلي.',ingredients:['3 أكواب طحين','ملعقة صغيرة خميرة','ملعقة صغيرة سكر','ملعقة صغيرة ملح','بصلة مفرومة ناعماً','ربع كوب بقدونس','ملعقة حبة البركة أو سمسم','ملعقتان زيت','كوب ماء دافئ تقريباً'],steps:['اخلطي الخميرة والسكر مع قليل من الماء واتركيها تنشط.','اخلطي الطحين والملح والبصل والبقدونس والحبة السوداء.','أضيفي الخميرة والزيت والماء واعجني حتى تتكون عجينة لينة.','غطي العجينة واتركيها تختمر 30 إلى 40 دقيقة.','قسميها أقراصاً وافرديها بسماكة متوسطة.','اخبزيها في فرن حار حتى تنضج وتكتسب لوناً خفيفاً.'],tips:['اجعلي البصل ناعماً حتى لا يمزق العجينة.','يمكن دهن الوجه بقليل من الماء ورش السمسم قبل الخبز.'])})تمر 30 إلى 40 دقيقة.','قسميها أقراصاً وافرديها بسماكة متوسطة.','اخبزيها في فرن حار حتى تنضج وتكتسب لوناً خفيفاً.'],tips:['اجعلي البصل ناعماً حتى لا يمزق العجينة.','يمكن دهن الوجه بقليل من الماء ورش السمسم قبل الخبز.'])}),
+  Recipe(id:'iraqi_baked_fish_tomato_onion',mealType:'سمك',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'سمك بالفرن مع الطماطم والبصل',description:'سمك كامل أو شرائح يخبز مع الطماطم والبصل والليمون والثوم.',ingredients:['سمكة كاملة منظفة نحو كيلوغرام أو 4 شرائح','3 حبات طماطم شرائح','بصلتان شرائح','3 فصوص ثوم','3 ملاعق زيت','عصير ليمونة','ملح وفلفل وكمون وكزبرة ناشفة','نصف كوب ماء'],steps:['اغسلي السمك وجففيه واعملي شقوقاً سطحية إذا كان كاملاً.','اخلطي الزيت والليمون والثوم والبهارات وادهني السمك.','رتبي الطماطم والبصل في صينية وضعيRecipe(id:'iraqi_cucumber_yogurt_dill',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:10,cookingMinutes:0,servings:4,translations:{'ar':RecipeTranslation(name:'خيار باللبن والشبت',description:'طبق جانبي بارد من الخيار واللبن والشبت والثوم يقدم إلى جانب الأرز والمرق.',ingredients:['كوبان لبن زبادي','حبتا خيار','ملعقة شبت مفروم','فص ثوم مهروس','ملح','رشة نعناع يابس','ملعقة ماء بارد عند الحاجة'],steps:['اغسلي الخيار وقطعيه مكعبات صغيرة أو ابشريه وصفي سائله.','اخفقي اللبن حتى يصبح ناعماً.','أضيفي الخيار والشبت والثوم والملح والنعناع.','خففي بقليل من الماء البارد إذا كان القوام كثيفاً.','برديه 15 دقيقة وقدميه.'],tips:['صفي الخيار إذا أردت قواماً كثيفاً.','أضيفي الثوم تدريجياً حتى لا يطغى على طعم اللبن.Recipe(id:'iraqi_roasted_eggplant_garlic_dip',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:15,cookingMinutes:30,servings:4,translations:{'ar':RecipeTranslation(name:'متبل الباذنجان العراقي',description:'باذنجان مشوي يهرس مع اللبن والطحينة والثوم والليمون ويقدم بارداً.',ingredients:['حبتا باذنجان كبيرتان','نصف كوب لبن زبادي','ملعقة طحينة','فص ثوم مهروس','ملعقة عصير ليمون','ملح','ملعقة زيت زيتون','بقدونس للتزيين'],steps:['اثقبي الباذنجان واشويه في الفرن أو على اللهب حتى يطرى تماماً.','اتركيه يبرد ثم قشريه وصفي اللب من السوائل الزائدة.','اهرسي اللب بالشوكة واخلطيه باللبن والطحينة والثوم والليمون.','تبلي بالملح وانقليه إلى طبق التقديم.','زيني بزيت الزيتون والبقدونس وقدميه بارداً.'],tips:['الشوي على اللهب يمنح نكهة مدخنة.','صفي الباذنجان جيداً حتى لا يصبح المتبل سائلاً.'])})رسي اللب بالشوكة واخلطيه باللبن والطحينة والثوم والليمون.','تبلي بالملح وانقليه إلى طبق التقديم.','زيني بزيت الزيتون والبقدونس وقدميه بارداً.'],tips:['الشوي على اللهب يمنح نكهة مدخنة.','صفي الباذنجان جيداً حتى لا يصبح المتبل سائلاً.'])}),
 
   Recipe(id:'iraqi_quzi_lamb_rice',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:35,cookingMinutes:150,servings:6,translations:{'ar':RecipeTranslation(name:'قوزي اللحم بالأرز',description:'لحم غنم مطهو ببطء يقدم فوق أرز متبل ويزين بالمكسرات والزبيب.',ingredients:['كيلوغرام ونصف لحم غنم مع العظم','3 أكواب أرز بسمتي','بصلتان','هيل وقرفة وورق غار','زبيب ولوز محمص','ملح وفلفل وبهارات'],steps:['اسلقي اللحم مع البصل والهيل والقرفة والغار حتى يطرى واحتفظي بالمرق.','ادهني اللحم بالزيت والبهارات ثم حمريه في الفرن.','اطهي الأرز بمرق اللحم المصفى حتى ينضج.','حمري الزبيب والمكسرات وقدميها فوق الأرز مع اللحم.'],tips:['اطهي اللحم على نار هادئة حتى يصبح طرياً.','اضبطي كمية المرق بحسب نوع الأرز.'])}),
   Recipe(id:'iraqi_kebab_orook',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'كباب عروق',description:'أقراص من اللحم المفروم والبصل والأعشاب والطحين تقلى حتى تنضج وتتحمر.',ingredients:['500 غرام لحم مفروم','بصلة مفرومة','حزمة بقدونس','حبة طماطم صغيرة مصفاة','بيضة ونصف كوب طحين','ملح وفلفل وكمون وزيت'],steps:['اخلطي اللحم مع البصل والبقدونس والطماطم والبيضة والتوابل.','أضيفي الطحين تدريجياً حتى يتماسك الخليط.','شكلي أقراصاً متوسطة السماكة.','اقليها على نار متوسطة حتى تنضج وتتحمر من الجانبين.'],tips:['لا تكثري الطحين حتى لا تصبح الأقراص قاسية.','اقلي قرصاً تجريبياً واضبطي التماسك.'])}),
@@ -3402,8 +3348,7 @@ const List<Recipe> starterRecipes = [
   Recipe(id:'eastern_syrian_mujaddara',mealType:'طبق أرز',categoryId:'eastern',preparationMinutes:15,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'مجدرة',description:'طبق شامي معروف من العدس والأرز أو البرغل، يقدم مع البصل المحمر.',ingredients:['كوب عدس بني','كوب أرز','بصلتان كبيرتان','ملعقة صغيرة كمون','3 ملاعق زيت','ملح وفلفل'],steps:['اغسلي العدس واسلقيه حتى يلين جزئياً.','أضيفي الأرز المغسول والكمون والملح وماءً مناسباً.','اطهي على نار هادئة حتى ينضج العدس والأرز.','حمري البصل بالزيت حتى يصبح ذهبياً.','قدمي المجدرة مزينة بالبصل المحمر.'],tips:['لا تتركي العدس يتهرى قبل إضافة الأرز.','قدميها مع اللبن أو السلطة.'])}),
   Recipe(id:'iraqi_lamb_leek_chicken_stew',mealType:'مرق',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:55,servings:4,translations:{'ar':RecipeTranslation(name:'مرق الكراث بالدجاج',description:'مرق دجاج مطهو مع الكراث والطماطم والثوم حتى تتجانس النكهات.',ingredients:['500 غرام دجاج','3 أعواد كراث','بصلة','حبتا طماطم','ملعقة معجون طماطم','ثوم وملح وفلفل وزيت'],steps:['اسلقي الدجاج مع البصل حتى يقترب من النضج.','قطعي الكراث إلى حلقات واغسليه جيداً.','حمري الثوم بالزيت ثم أضيفي الطماطم ومعجون الطماطم.','أضيفي الدجاج ومرقه والكراث والتوابل.','اطهي على نار هادئة حتى يطرى الكراث وينضج الدجاج.'],tips:['اغسلي الكراث جيداً لإزالة التراب بين طبقاته.','أضيفي الكراث بعد أن يقترب الدجاج من النضج.'])}),
   Recipe(id:'iraqi_lamb_okra_dried',mealType:'مرق',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:80,servings:5,translations:{'ar':RecipeTranslation(name:'مرق البامية اليابسة باللحم',description:'مرق من البامية المجففة واللحم والطماطم والثوم.',ingredients:['500 غرام لحم غنم','كوب بامية مجففة','حبتا طماطم','ملعقتان معجون طماطم','بصلة و3 فصوص ثوم','ملح وفلفل وبهارات وزيت'],steps:['اغسلي البامية المجففة وانقعيها في ماء فاتر ثم صفيها.','اسلقي اللحم مع البصل حتى يطرى واحتفظي بالمرق.','حمري الثوم وأضيفي الطماطم ومعجون الطماطم.','أضيفي اللحم ومرقه والبامية والتوابل.','اتركي المرق على نار هادئة حتى تلين البامية وتتجانس النكهات.'],tips:['لا تطولي نقع البامية حتى لا تفقد قوامها.','أضيفي الماء الساخن عند الحاجة.'])}),
-  Recipe(id:'iraqi_lamb_lemon_chard_tashreeb',mealType:'تشريب',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:70,servings:5,translations:{'ar':RecipeTranslation(name:'تشريب اللحم بالسلق',description:'قطع لحم مطهوة بمرق السلق والليمون تقدم فوق الخبز العراقي.',ingredients:['600 غرام لحم غنم','حزمة سلق','بصلة','حبتا طماطم','ملعقة معجون طماطم','عصير ليمونة وثوم','خبز للتقديم'],steps:['اسلقي اللحم مع البصل حتى يطرى واحتفظي بالمرق.','أضيفي الطماطم ومعجون الطماطم والثوم إلى المرق.','أضيفي السلق واتركيه يذبل وينضج.','أعيدي اللحم وأضيفي عصير الليمون والتوابل.','قطعي الخبز في طبق عميق واسكبي فوقه المرق واللحم والسلق.'],tips:['أضيفي الليمون تدريجياً واضبطي الحموضة.','اسكبي المرق على الخبز قبل التقديم مباشرة.'])}),
-  Recipe(id:'iraqi_eggplant_araq_pan',mealType:'طبق جانبي',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'عروق الباذنجان',description:'أقراص منزلية من الباذنجان المبشور والبصل والأعشاب والطحين تقلى حتى تتحمر.',ingredients:['حبتا باذنجان','بصلة مفرومة','حزمة بقدونس','بيضة','نصف كوب طحين','ملح وفلفل وكمون وزيت'],steps:['ابشري الباذنجان واعصريه برفق من الماء الزائد.','اخلطيه مع البصل والبقدونس والبيضة والتوابل.','أضيفي الطحين تدريجياً حتى يتماسك الخليط.','شكلي أقراصاً صغيرة واقليها حتى تتحمر وتنضج.'],tips:['لا تجعلي الخليط سائلاً؛ أضيفي الطحين تدريجياً.','اقلي قرصاً تجريبياً واضبطي التماسك.'])}),
+  Recipe(id:'iraqi_lamb_lemon_chard_tashreeb',mealType:'تشريب',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:70,servings:5,translations:{'ar':RecipeTranslation(name:'تشريب اللحم بالسلق',description:'قطع لحم مطهوة بمرق السلق والليمون تقدم فوق الخبز العراقي.',ingredients:['600 غرام لحم غنم','حزمة سلق','بصلة','حبتا طماطم','ملعقة معجون طماطم','عصير ليمونة وثوم','خبز للتقديم'],steps:['اسلقي اللحم مع البصل حتى يطرى واحتفظي بالمرق.','أضيفي الطماطم ومعجون الطماطم والثوم إلىRecipe(id:'iraqi_eggplant_araq_pan',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:15,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'عروق الباذنجان',description:'أقراص منزلية من الباذنجان المبشور والبصل والأعشاب والطحين تقلى حتى تتحمر.',ingredients:['حبتا باذنجان','بصلة مفرومة','حزمة بقدونس','بيضة','نصف كوب طحين','ملح وفلفل وكمون وزيت'],steps:['ابشري الباذنجان واعصريه برفق من الماء الزائد.','اخلطيه مع البصل والبقدونس والبيضة والتوابل.','أضيفي الطحين تدريجياً حتى يتماسك الخليط.','شكلي أقراصاً صغيرة واقليها حتى تتحمر وتنضج.'],tips:['لا تجعلي الخليط سائلاً؛ أضيفي الطحين تدريجياً.','اقلي قرصاً تجريبياً واضبطي التماسك.'])})اء الزائد.','اخلطيه مع البصل والبقدونس والبيضة والتوابل.','أضيفي الطحين تدريجياً حتى يتماسك الخليط.','شكلي أقراصاً صغيرة واقليها حتى تتحمر وتنضج.'],tips:['لا تجعلي الخليط سائلاً؛ أضيفي الطحين تدريجياً.','اقلي قرصاً تجريبياً واضبطي التماسك.'])}),
   Recipe(id:'iraqi_lamb_carrot_chicken_stew',mealType:'مرق',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:50,servings:4,translations:{'ar':RecipeTranslation(name:'مرق الجزر بالدجاج',description:'مرق منزلي من الجزر والدجاج والطماطم مع نكهة خفيفة من البهارات.',ingredients:['500 غرام دجاج','3 حبات جزر','بصلة','حبتا طماطم','ملعقة معجون طماطم','ثوم وملح وفلفل وزيت'],steps:['اسلقي الدجاج مع البصل حتى يقترب من النضج.','قطعي الجزر إلى قطع متوسطة.','حمري الثوم ثم أضيفي الطماطم ومعجون الطماطم.','أضيفي الدجاج ومرقه والجزر والتوابل.','اطهي على نار هادئة حتى ينضج الجزر والدجاج ويتماسك المرق.'],tips:['قطعي الجزر بأحجام متقاربة.','لا تضيفي الجزر مبكراً جداً حتى لا يتهرى.'])}),
   Recipe(id:'iraqi_stuffed_zucchini_rice_meat',mealType:'محاشي',categoryId:'iraqi',preparationMinutes:35,cookingMinutes:55,servings:5,translations:{'ar':RecipeTranslation(name:'كوسا محشي بالأرز واللحم',description:'حبات كوسا مفرغة تحشى بالأرز واللحم المتبل وتطهى بمرق الطماطم حتى تنضج.',ingredients:['كيلوغرام كوسا صغيرة','كوب أرز مغسول','250 غرام لحم مفروم','بصلة مفرومة','ملعقة معجون طماطم','عصير ليمونة','ملح وفلفل وبهار','ملعقتان زيت'],steps:['اغسلي الكوسا وأفرغي لبها بحذر مع ترك جدار متماسك.','اخلطي الأرز واللحم والبصل والبهارات والزيت.','احشي الكوسا إلى ثلاثة أرباعها فقط.','حضري مرقاً من الماء ومعجون الطماطم والملح والليمون.','رصي الكوسا واسكبي المرق حولها ثم اطهي بهدوء حتى تنضج.'],tips:['لا تملئي الكوسا بالكامل لأن الأرز يتمدد.','اجعلي النار هادئة بعد بدء الغليان.'])}),
   Recipe(id:'iraqi_stuffed_eggplant_rice_meat',mealType:'محاشي',categoryId:'iraqi',preparationMinutes:35,cookingMinutes:60,servings:5,translations:{'ar':RecipeTranslation(name:'باذنجان محشي بالأرز واللحم',description:'حبات باذنجان صغيرة محشوة بخليط الأرز واللحم وتطهى بصلصة الطماطم الحامضة.',ingredients:['كيلوغرام باذنجان صغير','كوب أرز','250 غرام لحم مفروم','بصلة مفرومة','ملعقة معجون طماطم','حبتا طماطم مبشورتان','عصير ليمون','ملح وفلفل وبهار وزيت'],steps:['أفرغي الباذنجان بحذر بعد إزالة جزء من الرأس.','اخلطي الأرز واللحم والبصل والبهارات وقليلاً من الزيت.','احشي الحبات دون ضغط الحشوة.','اخلطي الطماطم ومعجونها والماء والملح والليمون لتحضير المرق.','ضعي الباذنجان في القدر واطهيه بهدوء حتى ينضج الأرز.'],tips:['اختاري حبات صغيرة متقاربة الحجم.','اتركي مساحة لتمدد الأرز داخل الحبات.'])}),
@@ -3417,17 +3362,14 @@ const List<Recipe> starterRecipes = [
   Recipe(id:'iraqi_chicken_potato_stew',mealType:'مرق',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:45,servings:4,translations:{'ar':RecipeTranslation(name:'مرق البطاطا بالدجاج',description:'مرق يومي من الدجاج والبطاطا في صلصة طماطم متبلة.',ingredients:['500 غرام دجاج','3 حبات بطاطا','بصلة','حبتا طماطم','ملعقة معجون طماطم','ثوم وملح وفلفل وكركم','ملعقتان زيت'],steps:['اسلقي الدجاج مع البصل حتى يقترب من النضج.','قشري البطاطا وقطعيها مكعبات كبيرة.','حمري الثوم والطماطم ومعجون الطماطم بالزيت.','أضيفي الدجاج ومرقه والبطاطا والبهارات.','اطهي حتى تنضج البطاطا والدجاج ويتكاثف المرق.'],tips:['قطعي البطاطا بحجم متقارب.','لا تحركي المرق بقوة بعد إضافة البطاطا.'])}),
   Recipe(id:'iraqi_fluffy_rice_ghee',mealType:'طبق أرز',categoryId:'iraqi',preparationMinutes:10,cookingMinutes:30,servings:4,translations:{'ar':RecipeTranslation(name:'تمن مفلفل بالدهن الحر',description:'أرز عراقي أبيض مفلفل يطهى بالماء والملح ويعطر بالدهن الحر.',ingredients:['كوبان أرز طويل الحبة','3 أكواب ماء تقريباً','ملعقة صغيرة ملح','ملعقتان دهن حر أو سمن'],steps:['اغسلي الأرز وانقعيه 15 دقيقة ثم صفيه.','اغلي الماء مع الملح وأضيفي الأرز.','اطهي حتى يتشرب معظم الماء وتظهر ثقوب على السطح.','خففي النار جداً وغطي القدر حتى ينضج الأرز.','أضيفي الدهن الحر وقلبي بخفة قبل التقديم.'],tips:['تختلف كمية الماء باختلاف نوع الأرز.','اتركي الأرز يرتاح خمس دقائق قبل تفليفه.'])}),
   Recipe(id:'iraqi_chicken_rice_raisins',mealType:'طبق أرز',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:40,servings:5,translations:{'ar':RecipeTranslation(name:'تمن بالدجاج والزبيب',description:'أرز متبل يقدم مع الدجاج المطهو والزبيب المحمر لمذاق متوازن.',ingredients:['دجاجة مقطعة','كوبان أرز','نصف كوب زبيب','بصلة','ملعقة زيت','ملح وفلفل وقرفة وهيل','ملعقة سمن'],steps:['اسلقي الدجاج مع البصل والبهارات حتى ينضج واحتفظي بالمرق.','اطهي الأرز بمرق الدجاج حتى ينضج.','اغسلي الزبيب وانقعيه دقائق ثم صفيه.','حمري الزبيب بالسمن على نار هادئة حتى ينتفخ.','قدمي الأرز مع الدجاج والزبيب.'],tips:['لا تطيلي تحمير الزبيب لأنه يحترق بسرعة.','يمكن إضافة لوز محمص للتزيين.'])}),
-  Recipe(id:'iraqi_lamb_chickpea_rice',mealType:'طبق أرز',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:55,servings:5,translations:{'ar':RecipeTranslation(name:'تمن باللحم والحمص',description:'أرز مطهو بمرق اللحم والحمص مع بهارات دافئة يقدم كطبق رئيسي.',ingredients:['400 غرام لحم غنم','كوبان أرز','كوب حمص مسلوق','بصلة','ملعقة معجون طماطم','ملح وفلفل وبهار وقرفة','ملعقتان زيت'],steps:['اسلقي اللحم مع البصل حتى يطرى واحتفظي بالمرق.','حمري معجون الطماطم بالزيت وأضيفي الحمص والبهارات.','أضيفي اللحم وقليلاً من مرقه واتركي المكونات تتجانس.','اطهي الأرز بمرق اللحم حتى ينضج.','قدمي الأرز مع خليط اللحم والحمص.'],tips:['استخدمي حمصاً مسلوقاً طرياً غير مهروس.','وازني كمية المرق حتى لا يصبح الأرز معجناً.'])}),
-  Recipe(id:'iraqi_potato_herb_arook',mealType:'مقبلات',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'عروق البطاطا بالأعشاب',description:'أقراص منزلية من البطاطا المهروسة والبصل والبقدونس والبيض تقلى حتى تصبح ذهبية.',ingredients:['حبتا بطاطا كبيرتان مسلوقتان','بصلة صغيرة مفرومة','نصف حزمة بقدونس','بيضتان','3 ملاعق طحين','ملح وفلفل وكركم','زيت للقلي'],steps:['اهرسي البطاطا المسلوقة واتركيها تبرد.','أضيفي البصل والبقدونس والبيض والبهارات.','أضيفي الطحين تدريجياً حتى يتماسك الخليط.','شكلي أقراصاً صغيرة واقليها على نار متوسطة.','حمري الأقراص من الجانبين وضعيها على ورق ماص.'],tips:['لا تكثري الطحين حتى لا تصبح الأقراص قاسية.','بللي اليدين بقليل من الماء عند التشكيل.'])}),
-  Recipe(id:'iraqi_vegetable_herb_arook',mealType:'مقبلات',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'عروق الخضرة',description:'أقراص من الخضرة المفرومة والبصل والبيض والطحين تقلى حتى تتماسك وتتحمر.',ingredients:['حزمة بقدونس','نصف حزمة كرفس أو شبت','بصلة كبيرة','بيضتان','نصف كوب طحين','ملح وفلفل وكركم','زيت للقلي'],steps:['اغسلي الخضرة وجففيها ثم افرميها ناعماً.','اخلطي الخضرة مع البصل والبيض والبهارات.','أضيفي الطحين تدريجياً حتى تحصلي على خليط متماسك.','ضعي مقدار ملعقة كبيرة في الزيت الساخن وافرديه قليلاً.','اقلي الأقراص على الجانبين حتى تنضج.'],tips:['جففي الخضرة جيداً حتى لا يصبح الخليط مائياً.','اقلي على نار متوسطة كي تنضج الأقراص من الداخل.'])}),
+  Recipe(id:'iraqi_lamb_chickpea_rice',mealType:'طبق أرز',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:55,servings:5,translations:{'ar':RecipeTranslation(name:'تمن باللحم والحمص',description:'أرز مطهو بمرق اللحم والحمص مع بهارات دافئة يقدم كطبق رئيسي.',ingredients:['400 غرام لحم غنم','كوبان أرز','كوب حمص مسلوق','بصلة','ملعقة معجون طماطم','ملح وفلفل وبهار وقرفة','ملعقتان زيت'],steps:['اسلقي اللحم مع البصل حتى يطرى واحتفظي بالمرق.','حمري معجون الطماطم بالزيت Recipe(id:'iraqi_potato_herb_arook',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:20,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'عروق البطاطا بالأعشاب',description:'أقراص منزلية من البطاطا المهروسة والبصل والبقدونس والبيض تقلى حتى تصبح ذهبية.',ingredients:['حبتا بطاطا كبيرتان مسلوقتان','بصلة صغيرة مفرومة','نصف حزمة بقدونس','بيضتان','3 ملاعق طحين','ملح وفلفل وكركم','زيت للقلي'],steps:['اهرسي البطاطا المسلوقة واتركيها تبرد.','أضيفي البصل والبقدونس والبيض والبهارات.','أضيفي الطحين تدريجياً حتى يتماسك الخليط.','شكلي أقراصاً صغيرة واقليها على نار متوسطة.','حمري الأقراص من الجانبين وضعيها على ورق ماص.'],tips:['لا تكثري الطحين حتى لا تصبح الأقراص قاسية.','بللي اليدين بقليل من الماء عند التشكيل.']Recipe(id:'iraqi_vegetable_herb_arook',mealType: 'مقبلات',categoryId: 'appetizers',preparationMinutes:20,cookingMinutes:20,servings:4,translations:{'ar':RecipeTranslation(name:'عروق الخضرة',description:'أقراص من الخضرة المفرومة والبصل والبيض والطحين تقلى حتى تتماسك وتتحمر.',ingredients:['حزمة بقدونس','نصف حزمة كرفس أو شبت','بصلة كبيرة','بيضتان','نصف كوب طحين','ملح وفلفل وكركم','زيت للقلي'],steps:['اغسلي الخضرة وجففيها ثم افرميها ناعماً.','اخلطي الخضرة مع البصل والبيض والبهارات.','أضيفي الطحين تدريجياً حتى تحصلي على خليط متماسك.','ضعي مقدار ملعقة كبيرة في الزيت الساخن وافرديه قليلاً.','اقلي الأقراص على الجانبين حتى تنضج.'],tips:['جففي الخضرة جيداً حتى لا يصبح الخليط مائياً.','اقلي على نار متوسطة كي تنضج الأقراص من الداخل.'])})ت.','أضيفي الطحين تدريجياً حتى تحصلي على خليط متماسك.','ضعي مقدار ملعقة كبيرة في الزيت الساخن وافرديه قليلاً.','اقلي الأقراص على الجانبين حتى تنضج.'],tips:['جففي الخضرة جيداً حتى لا يصبح الخليط مائياً.','اقلي على نار متوسطة كي تنضج الأقراص من الداخل.'])}),
   Recipe(id:'iraqi_chickpea_herb_omelette',mealType:'فطور',categoryId:'iraqi',preparationMinutes:10,cookingMinutes:12,servings:3,translations:{'ar':RecipeTranslation(name:'عجة الحمص والبصل',description:'عجة منزلية من الحمص المسلوق والبيض والبصل والأعشاب تطهى حتى تتماسك.',ingredients:['كوب حمص مسلوق ومصفى','4 بيضات','بصلة صغيرة مفرومة','ملعقتان بقدونس مفروم','ملعقة طحين','ملح وفلفل وكمون','ملعقة زيت'],steps:['اهرسي نصف كمية الحمص واتركي النصف الآخر حباً كاملاً.','اخفقي البيض مع الطحين والملح والفلفل والكمون.','أضيفي الحمص والبصل والبقدونس وامزجي.','اسكبي الخليط في مقلاة ساخنة مدهونة بالزيت.','غطي المقلاة واطهي على نار هادئة ثم اقلبي العجة حتى تنضج.'],tips:['يمكن تقسيم العجة إلى أقراص صغيرة لتسهيل قلبها.','لا ترفعي الحرارة حتى ينضج الوسط.'])}),
   Recipe(id:'iraqi_lamb_tongue_broth',mealType:'شوربة',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:100,servings:4,translations:{'ar':RecipeTranslation(name:'شوربة لسان الغنم',description:'شوربة من لسان الغنم المطهو ببطء مع البصل والبهارات والخضار.',ingredients:['لسان غنم منظف','بصلة','جزرة','عود كرفس','ورقتا غار','ملح وفلفل وهيل','عصير ليمون'],steps:['اغسلي اللسان واسلقيه دقائق ثم تخلصي من ماء السلق الأول.','أضيفي ماءً جديداً والبصل والجزر والكرفس والبهارات.','اطهي على نار هادئة حتى يطرى اللسان تماماً.','ارفعي اللسان وقشري جلده الخارجي ثم قطعيه شرائح.','أعيدي الشرائح إلى المرق واضبطي الملح وقدمي مع الليمون.'],tips:['قد يحتاج اللسان إلى وقت أطول بحسب حجمه.','صفي المرق قبل إعادته إلى القدر.'])}),
   Recipe(id:'iraqi_sour_rice_meat_soup',mealType:'شوربة',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:40,servings:4,translations:{'ar':RecipeTranslation(name:'شوربة الرز الحامضة باللحم',description:'شوربة من الأرز وقطع اللحم مع الليمون المجفف أو عصير الليمون.',ingredients:['250 غرام لحم مكعبات صغيرة','نصف كوب أرز','بصلة صغيرة','ملعقة معجون طماطم','حبة لومي مجفف مثقوبة','ملح وفلفل وكركم','عصير نصف ليمونة'],steps:['اسلقي اللحم مع البصل حتى يقترب من النضج.','أضيفي معجون الطماطم والبهارات واللومي.','اغسلي الأرز وأضيفيه إلى المرق.','اطهي على نار هادئة حتى ينضج الأرز واللحم.','أضيفي عصير الليمون تدريجياً واضبطي الطعم.'],tips:['ابدئي بكمية قليلة من عصير الليمون ثم زيدي حسب الرغبة.','أزيلي اللومي إذا أصبحت نكهته قوية.'])}),
   Recipe(id:'iraqi_bulgur_chicken_soup',mealType:'شوربة',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'شوربة البرغل بالدجاج',description:'شوربة مشبعة من البرغل الناعم والدجاج والبصل والطماطم بمرق متبل.',ingredients:['300 غرام دجاج','نصف كوب برغل ناعم','بصلة مفرومة','حبة طماطم','ملعقة معجون طماطم','ملح وفلفل وكمون','ملعقة زيت'],steps:['اسلقي الدجاج مع البصل حتى ينضج ثم فتتيه.','حمري الطماطم ومعجونها بالزيت والبهارات.','أضيفي مرق الدجاج والبرغل المغسول.','اطهي حتى يلين البرغل ثم أعيدي الدجاج إلى القدر.','اتركي الشوربة دقائق حتى تتجانس وقدميها ساخنة.'],tips:['أضيفي الماء الساخن إذا أصبحت الشوربة كثيفة جداً.','اغسلي البرغل سريعاً وصفيه قبل الاستخدام.'])}),
   Recipe(id:'iraqi_roasted_fish_coriander',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'سمك بالفرن بالكزبرة والثوم',description:'سمك يتبل بالكزبرة والثوم والليمون ويخبز حتى ينضج.',ingredients:['كيلوغرام سمك منظف','4 فصوص ثوم','نصف حزمة كزبرة خضراء','عصير ليمونتين','3 ملاعق زيت','ملح وفلفل وكمون','بصلة شرائح'],steps:['جففي السمك واعملي شقوقاً سطحية إذا كان كاملاً.','افرمي الكزبرة والثوم واخلطيهما مع الليمون والزيت والبهارات.','ادهني السمك بالتتبيلة واتركيه 20 دقيقة.','ضعي البصل في صينية ورتبي السمك فوقه.','اخبزي على 200 درجة حتى ينضج السمك ويتحمر.'],tips:['لا تطيلي الخَبز حتى لا يجف السمك.','تأكدي من انفصال اللحم بسهولة عن الشوك عند النضج.'])}),
   Recipe(id:'iraqi_tomato_onion_fish_pan',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:25,servings:4,translations:{'ar':RecipeTranslation(name:'سمك بالطماطم والبصل في المقلاة',description:'شرائح سمك تطهى فوق طبقة من البصل والطماطم والثوم والليمون.',ingredients:['600 غرام شرائح سمك','بصلتان شرائح','3 حبات طماطم','3 فصوص ثوم','عصير ليمونة','ملح وفلفل وكمون','ملعقتان زيت'],steps:['تبلي السمك بالملح والفلفل والكمون والليمون.','سخني الزيت وقلبي البصل حتى يلين.','أضيفي الثوم والطماطم واتركيها حتى تبدأ بالتسبك.','رتبي شرائح السمك فوق الصلصة وغطي المقلاة.','اطهي بهدوء حتى ينضج السمك دون تفتيته.'],tips:['اختاري شرائح متماسكة من سمك قليل الشوك.','لا تقلبي السمك كثيراً أثناء الطهي.'])}),
-  Recipe(id:'iraqi_sesame_kaak',mealType:'معجنات',categoryId:'pastries',preparationMinutes:25,cookingMinutes:20,servings:8,translations:{'ar':RecipeTranslation(name:'كعك بالسمسم',description:'أقراص خبز طرية على شكل حلقات أو بيضوية تغطى بالسمسم وتخبز حتى تتحمر.',ingredients:['3 أكواب طحين','ملعقة كبيرة خميرة فورية','ملعقة سكر','ملعقة صغيرة ملح','3 ملاعق زيت','كوب ماء دافئ تقريباً','نصف كوب سمسم','ملعقة دبس مخففة بالماء'],steps:['اخلطي الخميرة والسكر مع قليل من الماء واتركيها حتى تنشط.','امزجي الطحين والملح ثم أضيفي الزيت والخميرة والماء تدريجياً.','اعجني حتى تحصلي على عجينة طرية واتركيها تختمر.','قسمي العجينة وشكليها حلقات أو أقراصاً بيضوية.','ادهني السطح بخليط الدبس المخفف ورشي السمسم.','اخبزي في فرن محمى على 200 درجة حتى يصبح الكعك ذهبياً.'],tips:['أضيفي الماء تدريجياً فقد تختلف حاجة الطحين.','لا تكثري الدبس حتى لا يغمق السطح بسرعة.'])}),
-  Recipe(id:'iraqi_tawa_sesame_bread',mealType:'خبز',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:15,servings:6,translations:{'ar':RecipeTranslation(name:'خبز الطاوة بالسمسم',description:'خبز منزلي يخبز على الطاوة ويزين بالسمسم ويقدم مع الأجبان والقيمر.',ingredients:['3 أكواب طحين','ملعقة صغيرة خميرة','ملعقة صغيرة سكر','نصف ملعقة ملح','ملعقتان زيت','كوب ماء دافئ تقريباً','ملعقتان سمسم'],steps:['اخلطي الطحين والخميرة والسكر والملح.','أضيفي الزيت والماء تدريجياً واعجني حتى تتكون عجينة لينة.','غطي العجينة واتركيها ترتاح نصف ساعة.','قسميها كرات وافردي كل كرة إلى قرص متوسط السماكة.','رشي السمسم واضغطيه بخفة على العجين.','اخبزي الأقراص على طاوة ساخنة مع التقليب حتى تنضج.'],tips:['لا تجعلي الطاوة شديدة الحرارة حتى لا يحترق الخبز.','غطي الخبز بعد الخَبز ليبقى طرياً.'])}),
+  Recipe(id:'iraqi_sesame_kaak',mealType:'معجنات',categoryId:'pastries',preparationMinutes:25,cookingMinutes:20,servings:8,translations:{'ar':RecipeTranslation(name:'كعك بالسمسم',description:'أقراص خبز طرية على شكل حلقات أو بيضوية تغطى بالسمسم وتخبز حتى تتحمر.',ingredients:['3 أكواب طحين','ملعقة كبيرة خميرة فورية','ملعقة سكر','ملعقة صغيرة ملح','3 ملاعق زيت','كوب ماء دافئ تقريباً','نصف كوب سمسم','ملعقة دبس مخففة بالماء'],steps:['اخلطي الخميرة والسكر مع قليل من الماء واتركيها حتى تنشط.','امزجي الطحين والملح ثم أضيفي الزيت والخميرة والماء تدريجياً.','اعجني حتى تحصلي على عجينة طرية واتركيهRecipe(id:'iraqi_tawa_sesame_bread',mealType: 'معجنات',categoryId: 'pastries',preparationMinutes:20,cookingMinutes:15,servings:6,translations:{'ar':RecipeTranslation(name:'خبز الطاوة بالسمسم',description:'خبز منزلي يخبز على الطاوة ويزين بالسمسم ويقدم مع الأجبان والقيمر.',ingredients:['3 أكواب طحين','ملعقة صغيرة خميرة','ملعقة صغيرة سكر','نصف ملعقة ملح','ملعقتان زيت','كوب ماء دافئ تقريباً','ملعقتان سمسم'],steps:['اخلطي الطحين والخميرة والسكر والملح.','أضيفي الزيت والماء تدريجياً واعجني حتى تتكون عجينة لينة.','غطي العجينة واتركيها ترتاح نصف ساعة.','قسميها كرات وافردي كل كرة إلى قرص متوسط السماكة.','رشي السمسم واضغطيه بخفة على العجين.','اخبزي الأقراص على طاوة ساخنة مع التقليب حتى تنضج.'],tips:['لا تجعلي الطاوة شديدة الحرارة حتى لا يحترق الخبز.','غطي الخبز بعد الخَبز ليبقى طرياً.'])})ركيها ترتاح نصف ساعة.','قسميها كرات وافردي كل كرة إلى قرص متوسط السماكة.','رشي السمسم واضغطيه بخفة على العجين.','اخبزي الأقراص على طاوة ساخنة مع التقليب حتى تنضج.'],tips:['لا تجعلي الطاوة شديدة الحرارة حتى لا يحترق الخبز.','غطي الخبز بعد الخَبز ليبقى طرياً.'])}),
   Recipe(id:'iraqi_chicken_lomi_rice',mealType:'طبق أرز',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:40,servings:5,translations:{'ar':RecipeTranslation(name:'تمن بالدجاج واللومي',description:'أرز مطهو بمرق الدجاج واللومي المجفف مع قطع الدجاج وبهارات خفيفة.',ingredients:['دجاجة مقطعة','كوبان أرز','بصلة','حبتا لومي مجفف مثقوبتان','ملح وفلفل وهيل وقرفة','ملعقتان زيت'],steps:['اسلقي الدجاج مع البصل والبهارات حتى يقترب من النضج.','حمري الأرز قليلاً بالزيت ثم أضيفي مرق الدجاج.','أضيفي اللومي المثقوب واضبطي الملح.','اطهي الأرز على نار هادئة حتى ينضج ويتفلفل.','قدمي الأرز مع قطع الدجاج المسلوقة أو المحمرة.'],tips:['استخدمي اللومي باعتدال حتى لا تطغى حموضته.','يمكن تحمير الدجاج بالفرن قبل التقديم.'])}),
   Recipe(id:'iraqi_fish_kebab_oven',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:25,cookingMinutes:25,servings:4,translations:{'ar':RecipeTranslation(name:'كباب السمك بالفرن',description:'كباب من السمك المفروم مع البصل والأعشاب والبهارات يشكل أصابع ويخبز.',ingredients:['600 غرام سمك منزوع الشوك','بصلة صغيرة مبشورة ومصفاة','نصف حزمة بقدونس','ملعقتان بقسماط','بيضة','ملح وفلفل وكمون','ملعقة زيت'],steps:['افرمي السمك جيداً وجففيه من السوائل الزائدة.','اخلطي السمك مع البصل والبقدونس والبيض والبقسماط والبهارات.','ضعي الخليط في الثلاجة 15 دقيقة ليتماسك.','شكلي الخليط أصابع أو أقراصاً وادهنيها بقليل من الزيت.','اخبزي على 200 درجة مع التقليب مرة حتى تنضج وتتحمر.'],tips:['استخدمي سمكاً قليل الشوك وتأكدي من إزالة الشوك تماماً.','إذا كان الخليط رخواً أضيفي قليلاً من البقسماط.'])}),
 ];
