@@ -1833,7 +1833,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'eastern_tabbouleh',
-    categoryId: 'eastern',
+    categoryId: 'eastern', countryId: 'lebanon',
     preparationMinutes: 20,
     cookingMinutes: 0,
     servings: 4,
@@ -1849,7 +1849,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'eastern_baba_ghanoush',
-    categoryId: 'eastern',
+    categoryId: 'eastern', countryId: 'lebanon',
     preparationMinutes: 15,
     cookingMinutes: 30,
     servings: 4,
@@ -1865,7 +1865,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'eastern_shish_tawook',
-    categoryId: 'eastern',
+    categoryId: 'eastern', countryId: 'turkey',
     preparationMinutes: 20,
     cookingMinutes: 15,
     servings: 4,
@@ -2273,7 +2273,7 @@ const List<Recipe> starterRecipes = [
   ),
 
   Recipe(
-    id: 'eastern_shakshuka', categoryId: 'eastern',
+    id: 'eastern_shakshuka', categoryId: 'eastern', countryId: 'tunisia',
     preparationMinutes: 10, cookingMinutes: 20, servings: 3,
     translations: {'ar': RecipeTranslation(
       name: 'شكشوكة', description: 'بيض مطهو في صلصة الطماطم والفلفل مع الكمون والأعشاب، يقدم ساخناً مع الخبز.',
@@ -2283,7 +2283,7 @@ const List<Recipe> starterRecipes = [
     )},
   ),
   Recipe(
-    id: 'eastern_mujaddara_bulgur', categoryId: 'eastern',
+    id: 'eastern_mujaddara_bulgur', categoryId: 'eastern', countryId: 'syria',
     preparationMinutes: 15, cookingMinutes: 35, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: 'مجدرة البرغل', description: 'طبق شرقي من العدس والبرغل يعلوه بصل مكرمل ويقدم مع اللبن أو السلطة.',
@@ -2293,7 +2293,7 @@ const List<Recipe> starterRecipes = [
     )},
   ),
   Recipe(
-    id: 'eastern_chicken_fatteh', categoryId: 'eastern',
+    id: 'eastern_chicken_fatteh', categoryId: 'eastern', countryId: 'syria',
     preparationMinutes: 20, cookingMinutes: 30, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: 'فتة الدجاج', description: 'طبقات من الخبز المحمص والأرز والدجاج مع صلصة اللبن والطحينية والمكسرات.',
@@ -3307,7 +3307,7 @@ const List<Recipe> starterRecipes = [
   Recipe(id:'iraqi_chicken_roasted_spiced',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:55,servings:4,translations:{'ar':RecipeTranslation(name:'دجاج محمر بالبهارات',description:'دجاج متبل بالثوم والليمون والبهارات ثم يشوى في الفرن حتى يصبح ذهبي اللون.',ingredients:['دجاجة مقطعة أو كاملة','3 ملاعق زيت','عصير ليمونة','4 فصوص ثوم','بابريكا وكركم','ملح وفلفل وبصلة'],steps:['اخلطي الزيت والليمون والثوم والبهارات والملح.','ادهني الدجاج بالتتبيلة واتركيه في الثلاجة نصف ساعة.','ضعي البصل في صينية ورتبي الدجاج فوقه.','غطي الصينية واخبزي على 190 درجة حتى يقترب من النضج.','ارفعي الغطاء وحمري الدجاج مع التأكد من نضجه الكامل.'],tips:['لا تستخدمي تتبيلة الدجاج النيئ كصلصة إلا بعد غليها جيداً.','تأكدي من نضج الدجاج من الداخل.'])}),
   Recipe(id:'iraqi_lamb_bulgur_kubba',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:45,cookingMinutes:30,servings:5,translations:{'ar':RecipeTranslation(name:'كبة البرغل المسلوقة',description:'كبة من عجينة البرغل المحشوة باللحم والبصل وتطهى في الماء أو المرق.',ingredients:['كوبان برغل ناعم','300 غرام لحم مفروم للحشوة','بصلة','ملعقة زيت','ملح وفلفل وكمون','ماء بارد للعجن'],steps:['انقعي البرغل ثم صفيه واعجنيه حتى يصبح متماسكاً.','حمري البصل وأضيفي اللحم والبهارات حتى تنضج الحشوة.','افتحي قطعة من عجينة البرغل وضعي الحشوة في الوسط.','أغلقي العجينة وشكليها بيضاوية.','اسلقي حبات الكبة بهدوء حتى تطفو وتنضج ثم ارفعيها برفق.'],tips:['لا تجعلي قشرة الكبة سميكة.','اختبري حبة واحدة أولاً للتأكد من تماسك العجينة.'])}),
   Recipe(id:'iraqi_lamb_rice_stuffed_cabbage',mealType:'طبق رئيسي',categoryId:'iraqi',preparationMinutes:50,cookingMinutes:75,servings:6,translations:{'ar':RecipeTranslation(name:'ملفوف محشي بالأرز واللحم',description:'أوراق ملفوف مسلوقة تحشى بالأرز واللحم والتوابل وتطهى بمرق الليمون والطماطم.',ingredients:['رأس ملفوف متوسط','كوبان أرز','250 غرام لحم مفروم','بصلة','حبتا طماطم ومعجون طماطم','عصير ليمونة وبهارات'],steps:['افصلي أوراق الملفوف واسلقيها حتى تلين ثم صفيها.','اخلطي الأرز واللحم والبصل والطماطم والتوابل.','ضعي الحشوة في كل ورقة ولفيها مع ترك مساحة لتمدد الأرز.','رتبي اللفائف في قدر وأضيفي الماء ومعجون الطماطم والليمون.','اطهي على نار هادئة حتى ينضج الأرز واللحم والملفوف.'],tips:['أزيلي الجزء السميك من عرق الورقة لتسهيل اللف.','لا تكثري الحشوة حتى لا تنفتح اللفائف.'])}),
-  Recipe(id:'eastern_syrian_mujaddara',mealType:'طبق أرز',categoryId:'eastern',preparationMinutes:15,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'مجدرة',description:'طبق شامي معروف من العدس والأرز أو البرغل، يقدم مع البصل المحمر.',ingredients:['كوب عدس بني','كوب أرز','بصلتان كبيرتان','ملعقة صغيرة كمون','3 ملاعق زيت','ملح وفلفل'],steps:['اغسلي العدس واسلقيه حتى يلين جزئياً.','أضيفي الأرز المغسول والكمون والملح وماءً مناسباً.','اطهي على نار هادئة حتى ينضج العدس والأرز.','حمري البصل بالزيت حتى يصبح ذهبياً.','قدمي المجدرة مزينة بالبصل المحمر.'],tips:['لا تتركي العدس يتهرى قبل إضافة الأرز.','قدميها مع اللبن أو السلطة.'])}),
+  Recipe(id:'eastern_syrian_mujaddara',mealType:'طبق أرز',categoryId: 'eastern', countryId: 'syria',preparationMinutes:15,cookingMinutes:35,servings:4,translations:{'ar':RecipeTranslation(name:'مجدرة',description:'طبق شامي معروف من العدس والأرز أو البرغل، يقدم مع البصل المحمر.',ingredients:['كوب عدس بني','كوب أرز','بصلتان كبيرتان','ملعقة صغيرة كمون','3 ملاعق زيت','ملح وفلفل'],steps:['اغسلي العدس واسلقيه حتى يلين جزئياً.','أضيفي الأرز المغسول والكمون والملح وماءً مناسباً.','اطهي على نار هادئة حتى ينضج العدس والأرز.','حمري البصل بالزيت حتى يصبح ذهبياً.','قدمي المجدرة مزينة بالبصل المحمر.'],tips:['لا تتركي العدس يتهرى قبل إضافة الأرز.','قدميها مع اللبن أو السلطة.'])}),
   Recipe(id:'iraqi_lamb_leek_chicken_stew',mealType:'مرق',categoryId:'iraqi',preparationMinutes:15,cookingMinutes:55,servings:4,translations:{'ar':RecipeTranslation(name:'مرق الكراث بالدجاج',description:'مرق دجاج مطهو مع الكراث والطماطم والثوم حتى تتجانس النكهات.',ingredients:['500 غرام دجاج','3 أعواد كراث','بصلة','حبتا طماطم','ملعقة معجون طماطم','ثوم وملح وفلفل وزيت'],steps:['اسلقي الدجاج مع البصل حتى يقترب من النضج.','قطعي الكراث إلى حلقات واغسليه جيداً.','حمري الثوم بالزيت ثم أضيفي الطماطم ومعجون الطماطم.','أضيفي الدجاج ومرقه والكراث والتوابل.','اطهي على نار هادئة حتى يطرى الكراث وينضج الدجاج.'],tips:['اغسلي الكراث جيداً لإزالة التراب بين طبقاته.','أضيفي الكراث بعد أن يقترب الدجاج من النضج.'])}),
   Recipe(id:'iraqi_lamb_okra_dried',mealType:'مرق',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:80,servings:5,translations:{'ar':RecipeTranslation(name:'مرق البامية اليابسة باللحم',description:'مرق من البامية المجففة واللحم والطماطم والثوم.',ingredients:['500 غرام لحم غنم','كوب بامية مجففة','حبتا طماطم','ملعقتان معجون طماطم','بصلة و3 فصوص ثوم','ملح وفلفل وبهارات وزيت'],steps:['اغسلي البامية المجففة وانقعيها في ماء فاتر ثم صفيها.','اسلقي اللحم مع البصل حتى يطرى واحتفظي بالمرق.','حمري الثوم وأضيفي الطماطم ومعجون الطماطم.','أضيفي اللحم ومرقه والبامية والتوابل.','اتركي المرق على نار هادئة حتى تلين البامية وتتجانس النكهات.'],tips:['لا تطولي نقع البامية حتى لا تفقد قوامها.','أضيفي الماء الساخن عند الحاجة.'])}),
   Recipe(id:'iraqi_lamb_lemon_chard_tashreeb',mealType:'تشريب',categoryId:'iraqi',preparationMinutes:20,cookingMinutes:70,servings:5,translations:{'ar':RecipeTranslation(name:'تشريب اللحم بالسلق',description:'قطع لحم مطهوة بمرق السلق والليمون تقدم فوق الخبز العراقي.',ingredients:['600 غرام لحم غنم','حزمة سلق','بصلة','حبتا طماطم','ملعقة معجون طماطم','عصير ليمونة وثوم','خبز للتقديم'],steps:['اسلقي اللحم مع البصل حتى يطرى واحتفظي بالمرق.','أضيفي الطماطم ومعجون الطماطم والثوم إلى المرق.','أضيفي السلق واتركيه يذبل وينضج.','أعيدي اللحم وأضيفي عصير الليمون والتوابل.','قطعي الخبز في طبق عميق واسكبي فوقه المرق واللحم والسلق.'],tips:['أضيفي الليمون تدريجياً واضبطي الحموضة.','اسكبي المرق على الخبز قبل التقديم مباشرة.'])}),
