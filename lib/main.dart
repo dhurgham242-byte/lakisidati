@@ -497,12 +497,17 @@ class _EasternCuisinePageState extends State<EasternCuisinePage> {
       ..sort((a, b) => a.translationFor(widget.locale.languageCode)!.name
           .compareTo(b.translationFor(widget.locale.languageCode)!.name));
 
-    const countryOrder = ['syria', 'lebanon', 'turkey', 'tunisia', 'unassigned'];
+    const countryOrder = ['syria', 'lebanon', 'palestine', 'jordan', 'egypt', 'morocco', 'tunisia', 'turkey', 'iran', 'unassigned'];
     const countryNames = {
       'syria': 'أكلات سورية',
       'lebanon': 'أكلات لبنانية',
-      'turkey': 'أكلات تركية',
+      'palestine': 'أكلات فلسطينية',
+      'jordan': 'أكلات أردنية',
+      'egypt': 'أكلات مصرية',
+      'morocco': 'أكلات مغربية',
       'tunisia': 'أكلات تونسية',
+      'turkey': 'أكلات تركية',
+      'iran': 'أكلات إيرانية',
       'unassigned': 'وصفات بانتظار توثيق بلدها',
     };
     final groups = <String, List<Recipe>>{};
