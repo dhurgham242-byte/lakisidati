@@ -315,14 +315,23 @@ class _HomeScreenState extends State<HomeScreen> {
                       .where((recipe) => recipe.categoryId == item.id)
                       .toList();
                   Navigator.of(context).push(MaterialPageRoute(
-                    builder: (_) => CategoryRecipesPage(
-                      title: item.name,
-                      recipes: categoryRecipes,
-                      locale: widget.locale,
-                      favorites: _favorites,
-                      onRecipeTap: _openRecipe,
-                      onFavoriteTap: _toggleFavorite,
-                    ),
+                    builder: (_) => item.id == 'eastern'
+                        ? EasternCuisinePage(
+                            title: item.name,
+                            recipes: categoryRecipes,
+                            locale: widget.locale,
+                            favorites: _favorites,
+                            onRecipeTap: _openRecipe,
+                            onFavoriteTap: _toggleFavorite,
+                          )
+                        : CategoryRecipesPage(
+                            title: item.name,
+                            recipes: categoryRecipes,
+                            locale: widget.locale,
+                            favorites: _favorites,
+                            onRecipeTap: _openRecipe,
+                            onFavoriteTap: _toggleFavorite,
+                          ),
                   ));
                 },
                 child: Container(
@@ -411,6 +420,126 @@ class _HomeScreenState extends State<HomeScreen> {
     const SizedBox(height: 28),
     Center(child: Text(strings.founder, textAlign: TextAlign.center, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700))),
   ]);
+}
+
+class EasternCuisinePage extends StatefulWidget {
+  const EasternCuisinePage({
+    super.key,
+    required this.title,
+    required this.recipes,
+    required this.locale,
+    required this.favorites,
+    required this.onRecipeTap,
+    required this.onFavoriteTap,
+  });
+
+  final String title;
+  final List<Recipe> recipes;
+  final Locale locale;
+  final Set<String> favorites;
+  final ValueChanged<Recipe> onRecipeTap;
+  final ValueChanged<Recipe> onFavoriteTap;
+
+  @override
+  State<EasternCuisinePage> createState() => _EasternCuisinePageState();
+}
+
+class _EasternCuisinePageState extends State<EasternCuisinePage> {
+  String _query = '';
+
+  @override
+  Widget build(BuildContext context) {
+    final query = _query.trim().toLowerCase();
+    final filtered = widget.recipes.where((recipe) {
+      final data = recipe.translationFor(widget.locale.languageCode)!;
+      return query.isEmpty ||
+          data.name.toLowerCase().contains(query) ||
+          data.description.toLowerCase().contains(query) ||
+          data.ingredients.any((item) => item.toLowerCase().contains(query));
+    }).toList()
+      ..sort((a, b) => a.translationFor(widget.locale.languageCode)!.name
+          .compareTo(b.translationFor(widget.locale.languageCode)!.name));
+
+    const countryOrder = ['syria', 'lebanon', 'turkey', 'tunisia', 'unassigned'];
+    const countryNames = {
+      'syria': 'أكلات سورية',
+      'lebanon': 'أكلات لبنانية',
+      'turkey': 'أكلات تركية',
+      'tunisia': 'أكلات تونسية',
+      'unassigned': 'وصفات بانتظار توثيق بلدها',
+    };
+    final groups = <String, List<Recipe>>{};
+    for (final recipe in filtered) {
+      final country = recipe.countryId ?? 'unassigned';
+      (groups[country] ??= []).add(recipe);
+    }
+
+    return Scaffold(
+      appBar: AppBar(
+        title: Text(widget.title, style: const TextStyle(color: _forest, fontWeight: FontWeight.w800)),
+        backgroundColor: _cream,
+      ),
+      body: Column(
+        children: [
+          Padding(
+            padding: const EdgeInsets.fromLTRB(18, 16, 18, 10),
+            child: TextField(
+              onChanged: (value) => setState(() => _query = value),
+              textInputAction: TextInputAction.search,
+              decoration: InputDecoration(
+                hintText: _text(widget.locale, 'searchInSection'),
+                prefixIcon: const Icon(Icons.search, color: _gold),
+                suffixIcon: _query.isEmpty
+                    ? null
+                    : IconButton(
+                        tooltip: _text(widget.locale, 'clearSearch'),
+                        onPressed: () => setState(() => _query = ''),
+                        icon: const Icon(Icons.close),
+                      ),
+                filled: true,
+                fillColor: Colors.white,
+                border: OutlineInputBorder(
+                  borderRadius: BorderRadius.circular(17),
+                  borderSide: BorderSide(color: _gold.withValues(alpha: .45)),
+                ),
+              ),
+            ),
+          ),
+          Expanded(
+            child: filtered.isEmpty
+                ? _EmptyMessage(message: _text(widget.locale, 'emptySearch'))
+                : ListView(
+                    padding: const EdgeInsets.fromLTRB(18, 8, 18, 24),
+                    children: [
+                      for (final country in countryOrder)
+                        if (groups[country]?.isNotEmpty ?? false) ...[
+                          Padding(
+                            padding: const EdgeInsetsDirectional.only(top: 12, bottom: 8),
+                            child: Text(
+                              countryNames[country]!,
+                              style: const TextStyle(color: _forest, fontSize: 17, fontWeight: FontWeight.w800),
+                            ),
+                          ),
+                          for (var i = 0; i < groups[country]!.length; i++)
+                            Padding(
+                              padding: const EdgeInsets.only(bottom: 8),
+                              child: _RecipeTile(
+                                recipe: groups[country]![i],
+                                locale: widget.locale,
+                                isFavorite: widget.favorites.contains(groups[country]![i].id),
+                                onTap: () => widget.onRecipeTap(groups[country]![i]),
+                                onFavoriteTap: () => widget.onFavoriteTap(groups[country]![i]),
+                                sequenceNumber: i + 1,
+                              ),
+                            ),
+                        ],
+                    ],
+                  ),
+          ),
+        ],
+      ),
+    );
+  }
 }
 
 class CategoryRecipesPage extends StatefulWidget {
