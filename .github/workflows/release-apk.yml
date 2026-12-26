@@ -6,6 +6,7 @@ on:
     branches: [main]
     paths:
       - ".github/workflows/release-apk.yml"
+      - "lib/main.dart"
     tags:
       - "v*"
 
