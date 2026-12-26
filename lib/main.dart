@@ -7,7 +7,9 @@ import 'models/recipe.dart';
 
 const Color _forest = Color(0xFF0E563F);
 const Color _rose = Color(0xFFD6AD55);
-const Color _cream = Color(0xFFFFF9ED);
+const Color _cream = Color(0xFFE9E4D9);
+const Color _surface = Color(0xFFF5F0E6);
+const Color _muted = Color(0xFF46534C);
 const Color _gold = Color(0xFFD6AD55);
 
 const List<Locale> _supportedLocales = [
@@ -181,7 +183,23 @@ class _LakiSidatiAppState extends State<LakiSidatiApp> {
       theme: ThemeData(
         useMaterial3: true,
         scaffoldBackgroundColor: _cream,
-        cardTheme: const CardThemeData(color: Colors.white, elevation: 1),
+        appBarTheme: const AppBarTheme(backgroundColor: _cream, foregroundColor: _forest, elevation: 0),
+        textTheme: const TextTheme(
+          bodyLarge: TextStyle(color: _muted, height: 1.5),
+          bodyMedium: TextStyle(color: _muted, height: 1.45),
+          bodySmall: TextStyle(color: _muted),
+        ),
+        inputDecorationTheme: const InputDecorationTheme(
+          filled: true, fillColor: _surface,
+          hintStyle: TextStyle(color: _muted),
+          labelStyle: TextStyle(color: _forest),
+        ),
+        navigationBarTheme: const NavigationBarThemeData(
+          backgroundColor: _surface,
+          indicatorColor: Color(0xFFDCE6DD),
+          labelTextStyle: WidgetStatePropertyAll(TextStyle(color: _forest, fontWeight: FontWeight.w600)),
+        ),
+        cardTheme: const CardThemeData(color: _surface, elevation: 1),
         colorScheme: ColorScheme.fromSeed(
           seedColor: _forest, primary: _forest, secondary: _gold, surface: _cream,
         ),
@@ -317,7 +335,7 @@ class _HomeScreenState extends State<HomeScreen> {
           decoration: InputDecoration(
             hintText: strings.searchHint,
             prefixIcon: const Icon(Icons.search, color: _rose),
-            filled: true, fillColor: Colors.white,
+            filled: true, fillColor: _surface,
             border: OutlineInputBorder(borderRadius: BorderRadius.circular(16), borderSide: BorderSide.none),
           ),
         ),
@@ -332,7 +350,7 @@ class _HomeScreenState extends State<HomeScreen> {
             final item = categories[index];
             final count = _availableRecipes.where((recipe) => recipe.categoryId == item.id).length;
             return Material(
-              color: Colors.white, borderRadius: BorderRadius.circular(18),
+              color: _surface, borderRadius: BorderRadius.circular(18),
               child: InkWell(
                 borderRadius: BorderRadius.circular(18),
                 onTap: () {
@@ -366,7 +384,7 @@ class _HomeScreenState extends State<HomeScreen> {
                     Icon(item.icon, color: _rose, size: 28),
                     const SizedBox(height: 7),
                     Text(item.name, textAlign: TextAlign.center, style: const TextStyle(color: _forest, fontWeight: FontWeight.w700)),
-                    Text('$count', style: const TextStyle(color: Colors.black54, fontSize: 12)),
+                    
                   ]),
                 ),
               ),
@@ -409,7 +427,7 @@ class _HomeScreenState extends State<HomeScreen> {
           hintText: strings.searchHint,
           prefixIcon: const Icon(Icons.search, color: _rose),
           filled: true,
-          fillColor: Colors.white,
+          fillColor: _surface,
           border: OutlineInputBorder(
             borderRadius: BorderRadius.circular(16),
             borderSide: BorderSide.none,
@@ -511,90 +529,133 @@ class _EasternCuisinePageState extends State<EasternCuisinePage> {
       ..sort((a, b) => a.translationFor(widget.locale.languageCode)!.name
           .compareTo(b.translationFor(widget.locale.languageCode)!.name));
 
-    const countryOrder = ['syria', 'lebanon', 'palestine', 'jordan', 'egypt', 'saudi', 'yemen', 'morocco', 'tunisia', 'turkey', 'iran', 'unassigned'];
+    const countryOrder = [
+      'syria', 'lebanon', 'palestine', 'jordan', 'egypt', 'saudi',
+      'yemen', 'morocco', 'tunisia', 'turkey', 'iran', 'unassigned',
+    ];
     const countryNames = {
-      'syria': 'أكلات سورية',
-      'lebanon': 'أكلات لبنانية',
-      'palestine': 'أكلات فلسطينية',
-      'jordan': 'أكلات أردنية',
-      'egypt': 'أكلات مصرية',
-      'saudi': 'أكلات سعودية',
-      'yemen': 'أكلات يمنية',
-      'morocco': 'أكلات مغربية',
-      'tunisia': 'أكلات تونسية',
-      'turkey': 'أكلات تركية',
-      'iran': 'أكلات إيرانية',
-      'unassigned': 'وصفات بانتظار توثيق بلدها',
+      'syria': 'سورية',
+      'lebanon': 'لبنان',
+      'palestine': 'فلسطين',
+      'jordan': 'الأردن',
+      'egypt': 'مصر',
+      'saudi': 'السعودية',
+      'yemen': 'اليمن',
+      'morocco': 'المغرب',
+      'tunisia': 'تونس',
+      'turkey': 'تركيا',
+      'iran': 'إيران',
+      'unassigned': 'بانتظار توثيق البلد',
     };
-    final groups = <String, List<Recipe>>{};
-    for (final recipe in filtered) {
-      final country = recipe.countryId ?? 'unassigned';
-      (groups[country] ??= []).add(recipe);
-    }
+    final countries = countryOrder
+        .where((country) => widget.recipes.any(
+            (recipe) => (recipe.countryId ?? 'unassigned') == country))
+        .toList();
+    if (countries.isEmpty) countries.add('unassigned');
 
-    return Scaffold(
-      appBar: AppBar(
-        title: Text(widget.title, style: const TextStyle(color: _forest, fontWeight: FontWeight.w800)),
-        backgroundColor: _cream,
-      ),
-      body: Column(
-        children: [
-          Padding(
-            padding: const EdgeInsets.fromLTRB(18, 16, 18, 10),
-            child: TextField(
-              onChanged: (value) => setState(() => _query = value),
-              textInputAction: TextInputAction.search,
-              decoration: InputDecoration(
-                hintText: _text(widget.locale, 'searchInSection'),
-                prefixIcon: const Icon(Icons.search, color: _gold),
-                suffixIcon: _query.isEmpty
-                    ? null
-                    : IconButton(
-                        tooltip: _text(widget.locale, 'clearSearch'),
-                        onPressed: () => setState(() => _query = ''),
-                        icon: const Icon(Icons.close),
-                      ),
-                filled: true,
-                fillColor: Colors.white,
-                border: OutlineInputBorder(
-                  borderRadius: BorderRadius.circular(17),
-                  borderSide: BorderSide(color: _gold.withValues(alpha: .45)),
+    return DefaultTabController(
+      length: countries.length,
+      child: Scaffold(
+        appBar: AppBar(
+          title: Text(widget.title,
+              style: const TextStyle(color: _forest, fontWeight: FontWeight.w800)),
+          backgroundColor: _cream,
+          bottom: TabBar(
+            isScrollable: true,
+            tabAlignment: TabAlignment.start,
+            labelColor: _forest,
+            unselectedLabelColor: _muted,
+            indicatorColor: _gold,
+            indicatorWeight: 3,
+            labelStyle: const TextStyle(fontWeight: FontWeight.w800, fontSize: 14),
+            tabs: countries
+                .map((country) => Tab(text: countryNames[country] ?? country))
+                .toList(),
+          ),
+        ),
+        body: Column(
+          children: [
+            Padding(
+              padding: const EdgeInsets.fromLTRB(18, 14, 18, 8),
+              child: TextField(
+                onChanged: (value) => setState(() => _query = value),
+                textInputAction: TextInputAction.search,
+                decoration: InputDecoration(
+                  hintText: _text(widget.locale, 'searchInSection'),
+                  prefixIcon: const Icon(Icons.search, color: _gold),
+                  suffixIcon: _query.isEmpty
+                      ? null
+                      : IconButton(
+                          tooltip: _text(widget.locale, 'clearSearch'),
+                          onPressed: () => setState(() => _query = ''),
+                          icon: const Icon(Icons.close),
+                        ),
+                  filled: true,
+                  fillColor: _surface,
+                  border: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(16),
+                    borderSide: BorderSide(color: _gold.withValues(alpha: .5)),
+                  ),
+                  enabledBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(16),
+                    borderSide: BorderSide(color: _gold.withValues(alpha: .5)),
+                  ),
+                  focusedBorder: OutlineInputBorder(
+                    borderRadius: BorderRadius.circular(16),
+                    borderSide: const BorderSide(color: _forest, width: 1.5),
+                  ),
                 ),
               ),
             ),
-          ),
-          Expanded(
-            child: filtered.isEmpty
-                ? _EmptyMessage(message: _text(widget.locale, 'emptySearch'))
-                : ListView(
-                    padding: const EdgeInsets.fromLTRB(18, 8, 18, 24),
+            Expanded(
+              child: TabBarView(
+                children: countries.map((country) {
+                  final recipes = filtered
+                      .where((recipe) =>
+                          (recipe.countryId ?? 'unassigned') == country)
+                      .toList();
+                  return Column(
                     children: [
-                      for (final country in countryOrder)
-                        if (groups[country]?.isNotEmpty ?? false) ...[
-                          Padding(
-                            padding: const EdgeInsetsDirectional.only(top: 12, bottom: 8),
-                            child: Text(
-                              countryNames[country]!,
-                              style: const TextStyle(color: _forest, fontSize: 17, fontWeight: FontWeight.w800),
-                            ),
+                      Padding(
+                        padding: const EdgeInsetsDirectional.fromSTEB(20, 7, 20, 5),
+                        child: Align(
+                          alignment: AlignmentDirectional.centerStart,
+                          child: Text(
+                            '${recipes.length} ${_text(widget.locale, 'recipeCountLabel')}',
+                            style: const TextStyle(
+                                color: _forest, fontWeight: FontWeight.w800),
                           ),
-                          for (var i = 0; i < groups[country]!.length; i++)
-                            Padding(
-                              padding: const EdgeInsets.only(bottom: 8),
-                              child: _RecipeTile(
-                                recipe: groups[country]![i],
-                                locale: widget.locale,
-                                isFavorite: _favorites.contains(groups[country]![i].id),
-                                onTap: () => widget.onRecipeTap(groups[country]![i]),
-                                onFavoriteTap: () => _toggleFavorite(groups[country]![i]),
-                                sequenceNumber: i + 1,
+                        ),
+                      ),
+                      Expanded(
+                        child: recipes.isEmpty
+                            ? _EmptyMessage(
+                                message: _text(widget.locale, 'emptySearch'))
+                            : ListView.separated(
+                                padding: const EdgeInsets.fromLTRB(18, 5, 18, 24),
+                                itemCount: recipes.length,
+                                separatorBuilder: (_, __) =>
+                                    const SizedBox(height: 8),
+                                itemBuilder: (context, index) {
+                                  final recipe = recipes[index];
+                                  return _RecipeTile(
+                                    recipe: recipe,
+                                    locale: widget.locale,
+                                    isFavorite: _favorites.contains(recipe.id),
+                                    onTap: () => widget.onRecipeTap(recipe),
+                                    onFavoriteTap: () => _toggleFavorite(recipe),
+                                    sequenceNumber: index + 1,
+                                  );
+                                },
                               ),
-                            ),
-                        ],
+                      ),
                     ],
-                  ),
-          ),
-        ],
+                  );
+                }).toList(),
+              ),
+            ),
+          ],
+        ),
       ),
     );
   }
@@ -762,7 +823,7 @@ class _RecipeTile extends StatelessWidget {
   Widget build(BuildContext context) {
     final data = recipe.translationFor(locale.languageCode)!;
     return Card(
-      color: Colors.white,
+      color: _surface,
       margin: EdgeInsets.zero,
       shape: RoundedRectangleBorder(
         borderRadius: BorderRadius.circular(15),
@@ -850,7 +911,7 @@ class _RecipeDetailsPageState extends State<RecipeDetailsPage> {
           children: [
             Text(
               _text(locale, 'measureNote'),
-              style: const TextStyle(color: Colors.black54, height: 1.45),
+              style: const TextStyle(color: _muted, height: 1.5),
             ),
             const SizedBox(height: 12),
             ...data.ingredients.map((item) => _Bullet(text: item)),
@@ -924,7 +985,7 @@ class _EmptyMessage extends StatelessWidget {
     child: Column(children: [
       const Icon(Icons.menu_book_outlined, color: _rose, size: 42),
       const SizedBox(height: 12),
-      Text(message, textAlign: TextAlign.center, style: const TextStyle(color: Colors.black54)),
+      Text(message, textAlign: TextAlign.center, style: const TextStyle(color: _muted)),
     ]),
   );
 }
