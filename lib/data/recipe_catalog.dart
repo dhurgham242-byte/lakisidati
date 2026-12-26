@@ -1879,23 +1879,7 @@ const List<Recipe> starterRecipes = [
       ),
     },
   ),
-  Recipe(
-    id: 'eastern_mujaddara',
-    categoryId: 'eastern',
-    preparationMinutes: 15,
-    cookingMinutes: 35,
-    servings: 4,
-    translations: {
-      'ar': RecipeTranslation(
-        name: 'مجدرة',
-        description: 'طبق شرقي من العدس والأرز مع بصل محمر.',
-        ingredients: ['كوب عدس بني', 'كوب أرز مغسول', '3 بصلات كبيرة شرائح', '3 ملاعق زيت', 'ملح وكمون', '3 أكواب ماء تقريباً'],
-        steps: ['اسلقي العدس في الماء حتى يقترب من النضج.', 'أضيفي الأرز والملح والكمون والماء عند الحاجة.', 'غطي القدر واطهي على نار هادئة حتى ينضج الأرز والعدس.', 'حمري البصل بالزيت حتى يصبح ذهبياً داكناً.', 'قدمي المجدرة مع البصل المحمر واللبن.'],
-        tips: ['راقبي كمية الماء بحسب نوع الأرز.', 'حمري البصل على مهل للحصول على لون ونكهة غنيين.'],
-      ),
-    },
-  ),
-  Recipe(
+    Recipe(
     id: 'dessert_basbousa',
     categoryId: 'desserts',
     preparationMinutes: 15,
@@ -3127,15 +3111,7 @@ const List<Recipe> starterRecipes = [
       steps: ["صفي اللوبيا واغسليها.","اسلقي اللحم حتى يقترب من النضج.","أضيفي اللوبيا واطبخي حتى تلين جزئياً.","حمري البصل والطماطم والمعجون والبهارات ثم أضيفيها للقدر.","اطبخي حتى تنضج اللوبيا واللحم ويتكاثف المرق."], tips: ["تأكدي من طراوة اللوبيا قبل التقديم.","يمكن إعدادها دون لحم."],
     )},
   ),
-  Recipe(
-    id: 'iraqi_kahi_pastry', mealType: 'معجنات', categoryId: 'pastries',
-    preparationMinutes: 45, cookingMinutes: 25, servings: 6,
-    translations: {'ar': RecipeTranslation(
-      name: "كاهي", description: "رقائق عجين مورقة تُخبز حتى تصبح ذهبية وتقدم مع القيمر والدبس.", ingredients: ["3 أكواب دقيق","ملعقة صغيرة ملح","كوب ماء فاتر تقريباً","200 غرام زبدة أو سمن","ملعقة صغيرة سكر"],
-      steps: ["اخلطي الدقيق والملح والسكر وأضيفي الماء واعجني حتى تلين العجينة.","غطيها واتركيها ترتاح 30 دقيقة.","قسميها وافردي كل قطعة رقيقة وادهنيها بالزبدة.","اطوي العجين طبقات ثم افرديه برفق.","اخبزيه على 220 درجة حتى ينتفخ ويصبح ذهبياً."], tips: ["راحة العجين تسهل الفرد.","يقدم ساخناً مع القيمر أو الدبس."],
-    )},
-  ),
-  Recipe(
+    Recipe(
     id: 'iraqi_fish_tomato_stew', mealType: 'طبق رئيسي', categoryId: 'iraqi',
     preparationMinutes: 20, cookingMinutes: 30, servings: 4,
     translations: {'ar': RecipeTranslation(
@@ -3159,15 +3135,7 @@ const List<Recipe> starterRecipes = [
       steps: ["قطعي الباذنجان ورشيه بالملح ثم جففيه.","حمريه بالزيت على دفعات ثم ارفعيه.","شوحي البصل والثوم وأضيفي الطماطم والبهارات.","أعيدي الباذنجان واطبخي حتى تتسبك الصلصة.","زيني بالبقدونس وقدميه."], tips: ["يمكن شوي الباذنجان بدلاً من قليه.","لا تضيفي ماء كثيراً."],
     )},
   ),
-  Recipe(
-    id: 'iraqi_pickled_turnip', mealType: 'مقبلات', categoryId: 'appetizers',
-    preparationMinutes: 20, cookingMinutes: 0, servings: 10,
-    translations: {'ar': RecipeTranslation(
-      name: "طرشي الشلغم", description: "مخلل شلغم يحفظ في محلول ملحي وخل.", ingredients: ["1 كغم شلغم","حبة شمندر صغيرة","4 أكواب ماء مغلي ومبرّد","نصف كوب خل أبيض 5%","ملعقتان كبيرتان ملح تخليل"],
-      steps: ["اغسلي الشلغم وقشريه وقطعيه أصابع.","ضعيه مع الشمندر في مرطبان نظيف.","ذوبي الملح في الماء المبرد ثم أضيفي الخل.","اسكبي المحلول حتى يغمر الخضار وأغلقي المرطبان.","احفظيه في الثلاجة واستخدمي ملعقة نظيفة."], tips: ["احفظي المخلل مبرداً.","يجب أن تبقى الخضار مغمورة بالمحلول."],
-    )},
-  ),
-  Recipe(
+    Recipe(
     id: 'iraqi_tomato_chili_salsa', mealType: 'مقبلات', categoryId: 'appetizers',
     preparationMinutes: 10, cookingMinutes: 15, servings: 6,
     translations: {'ar': RecipeTranslation(
@@ -3207,23 +3175,7 @@ const List<Recipe> starterRecipes = [
       steps: ["شوحي البصل والجزر والبطاطا بالزيت.","أضيفي العدس والماء والكمون واتركيه يغلي.","خففي النار واطبخي حتى تلين المكونات.","اخلطي الشوربة حتى تصبح ناعمة أو اتركيها خشنة.","اضبطي الملح وقدميها مع الليمون."], tips: ["أضيفي ماء ساخناً إذا كثف القوام.","تزين بالخبز المحمص."],
     )},
   ),
-  Recipe(
-    id: 'iraqi_burghul_tomato_pilaf', mealType: 'طبق رئيسي', categoryId: 'iraqi',
-    preparationMinutes: 15, cookingMinutes: 30, servings: 4,
-    translations: {'ar': RecipeTranslation(
-      name: "برغل بالطماطم", description: "برغل مطبوخ بصلصة الطماطم والبصل والبهارات كطبق منزلي بسيط.", ingredients: ["كوبان برغل خشن","بصلتان","3 طماطم مبشورة","ملعقة معجون طماطم","ملعقتان زيت","ملح وكمون","3 أكواب ماء ساخن"],
-      steps: ["اغسلي البرغل وصفيه.","شوحي البصل بالزيت حتى يذبل.","أضيفي الطماطم والمعجون والكمون واطبخي حتى تتسبك.","أضيفي البرغل وقلبيه حتى يتغطى بالصلصة.","اسكبي الماء وغطي القدر حتى ينضج البرغل."], tips: ["اضبطي الماء حسب نوع البرغل.","يقدم مع اللبن أو السلطة."],
-    )},
-  ),
-  Recipe(
-    id: 'iraqi_iraq_style_chard_rice', mealType: 'طبق رئيسي', categoryId: 'iraqi',
-    preparationMinutes: 15, cookingMinutes: 35, servings: 4,
-    translations: {'ar': RecipeTranslation(
-      name: "تمن بالسلق", description: "أرز مطبوخ مع السلق والبصل والأعشاب بطبق منزلي بسيط.", ingredients: ["كوبان أرز","حزمة سلق مفرومة","بصلة","فص ثوم","ملعقتان زيت","ملح وفلفل","3 أكواب ماء"],
-      steps: ["اغسلي الأرز وانقعيه ثم صفيه.","شوحي البصل والثوم وأضيفي السلق حتى يذبل.","أضيفي الأرز والملح وقلبي برفق.","اسكبي الماء واتركيه يغلي ثم خففي النار وغطي القدر.","اطبخي حتى ينضج الأرز واتركيه يرتاح قبل التقديم."], tips: ["أضيفي السلق على دفعات إذا كان حجمه كبيراً.","يقدم مع اللبن."],
-    )},
-  ),
-  Recipe(
+      Recipe(
     id: 'iraqi_sour_rice_soup', mealType: 'شوربة', categoryId: 'iraqi',
     preparationMinutes: 15, cookingMinutes: 40, servings: 5,
     translations: {'ar': RecipeTranslation(
