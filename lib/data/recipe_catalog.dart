@@ -569,8 +569,8 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_kubba_halab',
-    mealType: 'مقبلات',
-    categoryId: 'appetizers',
+    mealType: 'أكلات شعبية',
+    categoryId: 'iraqi',
     preparationMinutes: 55,
     cookingMinutes: 25,
     servings: 6,
@@ -997,8 +997,8 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_red_lentil_kubba',
-    mealType: 'مقبلات',
-    categoryId: 'appetizers',
+    mealType: 'أكلات شعبية',
+    categoryId: 'iraqi',
     preparationMinutes: 40,
     cookingMinutes: 20,
     servings: 6,
@@ -1031,8 +1031,8 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_chickpea_tahini',
-    mealType: 'مقبلات',
-    categoryId: 'appetizers',
+    mealType: 'أكلات شعبية',
+    categoryId: 'iraqi',
     preparationMinutes: 10,
     cookingMinutes: 15,
     servings: 4,
@@ -1254,8 +1254,8 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_rice_kubba',
-    mealType: 'مقبلات',
-    categoryId: 'appetizers',
+    mealType: 'أكلات شعبية',
+    categoryId: 'iraqi',
     preparationMinutes: 50,
     cookingMinutes: 20,
     servings: 6,
@@ -1663,8 +1663,8 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'iraqi_fried_kubba_bulgur',
-    categoryId: 'appetizers',
-    mealType: 'مقبلات',
+    categoryId: 'iraqi',
+    mealType: 'أكلات شعبية',
     preparationMinutes: 50,
     cookingMinutes: 20,
     servings: 6,
@@ -1945,7 +1945,7 @@ const List<Recipe> starterRecipes = [
   ),
   Recipe(
     id: 'appetizer_grape_leaves',
-    categoryId: 'appetizers',
+    categoryId: 'eastern',
     preparationMinutes: 35,
     cookingMinutes: 50,
     servings: 6,
@@ -2122,7 +2122,7 @@ const List<Recipe> starterRecipes = [
     )},
   ),
   Recipe(
-    id: 'iraqi_kubbat_potato', mealType: 'مقبلات', categoryId: 'appetizers',
+    id: 'iraqi_kubbat_potato', mealType: 'أكلات شعبية', categoryId: 'iraqi',
     preparationMinutes: 45, cookingMinutes: 20, servings: 6,
     translations: {'ar': RecipeTranslation(
       name: 'كبة البطاطا', description: 'أقراص بطاطا محشوة باللحم والبصل ومقلية حتى تصبح ذهبية.',
@@ -2152,7 +2152,7 @@ const List<Recipe> starterRecipes = [
     )},
   ),
   Recipe(
-    id: 'iraqi_mashawi_tomato', mealType: 'مقبلات', categoryId: 'appetizers',
+    id: 'iraqi_mashawi_tomato', mealType: 'أطباق خضار', categoryId: 'iraqi',
     preparationMinutes: 10, cookingMinutes: 15, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: 'طماطم مشوية بالدهن', description: 'طماطم مشوية مع البصل والدهن والثوم والتوابل.',
@@ -2983,7 +2983,7 @@ const List<Recipe> starterRecipes = [
     )},
   ),
     Recipe(
-    id: 'iraqi_chickpea_fritters', mealType: 'مقبلات', categoryId: 'appetizers',
+    id: 'iraqi_chickpea_fritters', mealType: 'أكلات شعبية', categoryId: 'iraqi',
     preparationMinutes: 20, cookingMinutes: 15, servings: 6,
     translations: {'ar': RecipeTranslation(
       name: 'فلافل الحمص العراقية', description: 'أقراص حمص منقوع مطحون مع الأعشاب والثوم تقلى حتى تصبح مقرمشة.',
@@ -3109,7 +3109,7 @@ const List<Recipe> starterRecipes = [
     )},
   ),
   Recipe(
-    id: 'iraqi_eggplant_tomato_pan', mealType: 'مقبلات', categoryId: 'appetizers',
+    id: 'iraqi_eggplant_tomato_pan', mealType: 'أطباق خضار', categoryId: 'iraqi',
     preparationMinutes: 15, cookingMinutes: 25, servings: 4,
     translations: {'ar': RecipeTranslation(
       name: "باذنجان بالطماطم", description: "باذنجان مطهو مع الطماطم والثوم والبصل حتى تتجانس النكهات.", ingredients: ["حبتا باذنجان","3 حبات طماطم","بصلة","3 فصوص ثوم","ملعقتان زيت","ملح وفلفل وكمون","بقدونس"],
@@ -3141,7 +3141,7 @@ const List<Recipe> starterRecipes = [
     )},
   ),
           Recipe(
-    id: 'iraqi_sour_rice_soup', mealType: 'شوربة', categoryId: 'iraqi',
+    id: 'iraqi_sour_rice_soup', mealType: 'شوربات', categoryId: 'eastern',
     preparationMinutes: 15, cookingMinutes: 40, servings: 5,
     translations: {'ar': RecipeTranslation(
       name: "شوربة الرز والحامض", description: "شوربة خفيفة من الأرز والحمص والليمون والخضار.", ingredients: ["نصف كوب أرز","نصف كوب حمص مسلوق","بصلة","جزرة","عصير ليمون","ملعقة زيت","ملح وفلفل","6 أكواب مرق"],
