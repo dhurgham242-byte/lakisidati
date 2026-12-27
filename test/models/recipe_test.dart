@@ -134,6 +134,7 @@ void main() {
         'desserts',
         'appetizers',
         'pastries',
+        'beverages',
       };
       for (final recipe in starterRecipes) {
         expect(categories, contains(recipe.categoryId), reason: recipe.id);
@@ -143,11 +144,11 @@ void main() {
       }
     });
 
-    test('catalogue has the expected complete coverage across the five active sections', () {
+    test('catalogue has the expected complete coverage across the six active sections', () {
       expect(starterRecipes.length, greaterThanOrEqualTo(221));
-      const categories = ['iraqi', 'eastern', 'desserts', 'pastries', 'appetizers'];
+      const categories = ['iraqi', 'eastern', 'desserts', 'pastries', 'appetizers', 'beverages'];
       for (final category in categories) {
-        expect(starterRecipes.where((recipe) => recipe.categoryId == category).length, greaterThanOrEqualTo(category == 'iraqi' ? 185 : 9),
+        expect(starterRecipes.where((recipe) => recipe.categoryId == category).length, greaterThanOrEqualTo(category == 'iraqi' ? 185 : category == 'beverages' ? 1 : 9),
             reason: 'The $category section must contain recipes');
       }
     });
